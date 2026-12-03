@@ -1,0 +1,64 @@
+{
+  "stroke_infarction_phecodeX_only": {
+    "scenario": "stroke_infarction_phecodeX_only",
+    "extra_admissions_total": 4852,
+    "n_distinct_qualifying_codes": 36,
+    "icd9_extra_admissions": 0,
+    "icd10_extra_admissions": 4852,
+    "mixed_extra_admissions": 0,
+    "class_summary": {
+      "Sequelae / late effects of cerebrovascular disease": {
+        "n_admissions_nonexclusive": 4852,
+        "pct_of_extra": 100.0
+      }
+    }
+  },
+  "stroke_infarction_ccsr_only": {
+    "scenario": "stroke_infarction_ccsr_only",
+    "extra_admissions_total": 945,
+    "n_distinct_qualifying_codes": 46,
+    "icd9_extra_admissions": 123,
+    "icd10_extra_admissions": 822,
+    "mixed_extra_admissions": 0,
+    "class_summary": {
+      "NIH Stroke Scale (R29.7xx) severity score codes without I63": {
+        "n_admissions_nonexclusive": 790,
+        "pct_of_extra": 83.5978835978836
+      },
+      "Intraoperative / postprocedural cerebrovascular infarction": {
+        "n_admissions_nonexclusive": 159,
+        "pct_of_extra": 16.825396825396826
+      }
+    }
+  },
+  "afib_aligned_ccsr_only": {
+    "scenario": "afib_aligned_ccsr_only",
+    "extra_admissions_total": 16208,
+    "n_distinct_qualifying_codes": 20,
+    "icd9_extra_admissions": 9760,
+    "icd10_extra_admissions": 6448,
+    "mixed_extra_admissions": 0,
+    "class_summary": {
+      "Other / unspecified cardiac dysrhythmia": {
+        "n_admissions_nonexclusive": 7915,
+        "pct_of_extra": 48.83390918065153
+      },
+      "Ventricular tachycardia / fibrillation / flutter": {
+        "n_admissions_nonexclusive": 3525,
+        "pct_of_extra": 21.74851924975321
+      },
+      "Supraventricular tachycardia (SVT)": {
+        "n_admissions_nonexclusive": 3185,
+        "pct_of_extra": 19.650789733464954
+      },
+      "Premature beats / ectopic depolarization (PAC/PVC)": {
+        "n_admissions_nonexclusive": 1285,
+        "pct_of_extra": 7.928183613030602
+      },
+      "Sick sinus syndrome / sinoatrial node dysfunction": {
+        "n_admissions_nonexclusive": 970,
+        "pct_of_extra": 5.9846989141164855
+      }
+    }
+  }
+}

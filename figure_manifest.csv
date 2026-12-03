@@ -1,0 +1,8 @@
+figure,placement,claim,input,formats,source_data_directory
+Fig1_mapping_landscape,Main,Overall admission-set agreement and cohort-size shift across 19 phenotypes,pairwise_mapping_metrics.csv,PDF; SVG; TIFF (600 dpi); PNG (300 dpi),source_data/
+Fig2_disagreement_mechanisms,Main,"Exploratory structural/semantic associations, BH-adjusted",taxonomy_instability_data.csv; taxonomy_instability_association_bh_fdr.csv,PDF; SVG; TIFF (600 dpi); PNG (300 dpi),source_data/
+Fig3_downstream_clinical_impact,Main,Patient-clustered clinical contrasts and descriptive standardized differences,focus_clustered_effects.csv; downstream_smd_vs_native.csv,PDF; SVG; TIFF (600 dpi); PNG (300 dpi),source_data/
+Fig4_stroke_sensitivity_and_drivers,Main,Stroke boundary sensitivity and residual grouping differences,stroke_boundary_metrics.csv; stroke_boundary_code_drivers.csv,PDF; SVG; TIFF (600 dpi); PNG (300 dpi),source_data/
+Fig5_eicu_external_validation,Main,Definition-conditional cross-database replication and clustered endpoints,cross_dataset_concordance.csv; stroke_boundary_rank_sensitivity.csv; stroke_boundary_site_metrics.csv; focus_clustered_effects.csv,PDF; SVG; TIFF (600 dpi); PNG (300 dpi),source_data/
+FigS1_era_stratified_agreement,Supplement,Era-stratified agreement for all phenotype-path combinations,pairwise_mapping_metrics.csv,PDF; SVG; TIFF (600 dpi); PNG (300 dpi),source_data/
+FigS2_full_standardized_differences,Supplement,Full standardized-difference heatmap,downstream_smd_vs_native.csv,PDF; SVG; TIFF (600 dpi); PNG (300 dpi),source_data/

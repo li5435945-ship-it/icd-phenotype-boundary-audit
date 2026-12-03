@@ -1,0 +1,4 @@
+alternative,dataset,definition,analysis_unit,n_native,n_alternative,intersection,union,only_native,only_alternative,jaccard,legacy_native_removed,new_native_added
+gem_forward,MIMIC,infarction_specific,overall,9022,9022,9022,9022,0,0,1.0,2995,0
+phecode,MIMIC,infarction_specific,overall,9022,13874,9022,13874,0,4852,0.6502811013406372,2995,0
+ccsr,MIMIC,infarction_specific,overall,9022,9967,9022,9967,0,945,0.9051871174877094,2995,0

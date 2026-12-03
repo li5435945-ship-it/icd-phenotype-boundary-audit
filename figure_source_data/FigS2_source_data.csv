@@ -1,0 +1,351 @@
+phenotype_id,phenotype,path,cohort_n,measure,level,smd_vs_native,feature
+ami,Acute myocardial infarction,ccsr,16537,age,,0.0,age
+ami,Acute myocardial infarction,ccsr,16537,charlson_quan,,0.0,charlson_quan
+ami,Acute myocardial infarction,ccsr,16537,diagnosis_count,,0.0,diagnosis_count
+ami,Acute myocardial infarction,ccsr,16537,female,,0.0,female
+ami,Acute myocardial infarction,ccsr,16537,hospital_los_days,,0.0,hospital_los_days
+ami,Acute myocardial infarction,ccsr,16537,hospital_mortality,,0.0,hospital_mortality
+ami,Acute myocardial infarction,ccsr,16537,icu_admission,,0.0,icu_admission
+ami,Acute myocardial infarction,ccsr,16537,icu_mortality,,0.0,icu_mortality
+ami,Acute myocardial infarction,ccsr,16537,race_group,Asian,0.0,race: Asian
+ami,Acute myocardial infarction,ccsr,16537,race_group,Black,0.0,race: Black
+ami,Acute myocardial infarction,ccsr,16537,race_group,Hispanic_or_Latino,0.0,race: Hispanic or Latino
+ami,Acute myocardial infarction,ccsr,16537,race_group,Other_or_unknown,0.0,race: Other or unknown
+ami,Acute myocardial infarction,ccsr,16537,race_group,White,0.0,race: White
+ami,Acute myocardial infarction,ccsr,16537,readmission_30d,,0.0,readmission_30d
+ami,Acute myocardial infarction,gem_fbm,16537,age,,0.0,age
+ami,Acute myocardial infarction,gem_fbm,16537,charlson_quan,,0.0,charlson_quan
+ami,Acute myocardial infarction,gem_fbm,16537,diagnosis_count,,0.0,diagnosis_count
+ami,Acute myocardial infarction,gem_fbm,16537,female,,0.0,female
+ami,Acute myocardial infarction,gem_fbm,16537,hospital_los_days,,0.0,hospital_los_days
+ami,Acute myocardial infarction,gem_fbm,16537,hospital_mortality,,0.0,hospital_mortality
+ami,Acute myocardial infarction,gem_fbm,16537,icu_admission,,0.0,icu_admission
+ami,Acute myocardial infarction,gem_fbm,16537,icu_mortality,,0.0,icu_mortality
+ami,Acute myocardial infarction,gem_fbm,16537,race_group,Asian,0.0,race: Asian
+ami,Acute myocardial infarction,gem_fbm,16537,race_group,Black,0.0,race: Black
+ami,Acute myocardial infarction,gem_fbm,16537,race_group,Hispanic_or_Latino,0.0,race: Hispanic or Latino
+ami,Acute myocardial infarction,gem_fbm,16537,race_group,Other_or_unknown,0.0,race: Other or unknown
+ami,Acute myocardial infarction,gem_fbm,16537,race_group,White,0.0,race: White
+ami,Acute myocardial infarction,gem_fbm,16537,readmission_30d,,0.0,readmission_30d
+ami,Acute myocardial infarction,gem_forward,16537,age,,0.0,age
+ami,Acute myocardial infarction,gem_forward,16537,charlson_quan,,0.0,charlson_quan
+ami,Acute myocardial infarction,gem_forward,16537,diagnosis_count,,0.0,diagnosis_count
+ami,Acute myocardial infarction,gem_forward,16537,female,,0.0,female
+ami,Acute myocardial infarction,gem_forward,16537,hospital_los_days,,0.0,hospital_los_days
+ami,Acute myocardial infarction,gem_forward,16537,hospital_mortality,,0.0,hospital_mortality
+ami,Acute myocardial infarction,gem_forward,16537,icu_admission,,0.0,icu_admission
+ami,Acute myocardial infarction,gem_forward,16537,icu_mortality,,0.0,icu_mortality
+ami,Acute myocardial infarction,gem_forward,16537,race_group,Asian,0.0,race: Asian
+ami,Acute myocardial infarction,gem_forward,16537,race_group,Black,0.0,race: Black
+ami,Acute myocardial infarction,gem_forward,16537,race_group,Hispanic_or_Latino,0.0,race: Hispanic or Latino
+ami,Acute myocardial infarction,gem_forward,16537,race_group,Other_or_unknown,0.0,race: Other or unknown
+ami,Acute myocardial infarction,gem_forward,16537,race_group,White,0.0,race: White
+ami,Acute myocardial infarction,gem_forward,16537,readmission_30d,,0.0,readmission_30d
+ami,Acute myocardial infarction,native,16537,age,,0.0,age
+ami,Acute myocardial infarction,native,16537,charlson_quan,,0.0,charlson_quan
+ami,Acute myocardial infarction,native,16537,diagnosis_count,,0.0,diagnosis_count
+ami,Acute myocardial infarction,native,16537,female,,0.0,female
+ami,Acute myocardial infarction,native,16537,hospital_los_days,,0.0,hospital_los_days
+ami,Acute myocardial infarction,native,16537,hospital_mortality,,0.0,hospital_mortality
+ami,Acute myocardial infarction,native,16537,icu_admission,,0.0,icu_admission
+ami,Acute myocardial infarction,native,16537,icu_mortality,,0.0,icu_mortality
+ami,Acute myocardial infarction,native,16537,race_group,Asian,0.0,race: Asian
+ami,Acute myocardial infarction,native,16537,race_group,Black,0.0,race: Black
+ami,Acute myocardial infarction,native,16537,race_group,Hispanic_or_Latino,0.0,race: Hispanic or Latino
+ami,Acute myocardial infarction,native,16537,race_group,Other_or_unknown,0.0,race: Other or unknown
+ami,Acute myocardial infarction,native,16537,race_group,White,0.0,race: White
+ami,Acute myocardial infarction,native,16537,readmission_30d,,0.0,readmission_30d
+ami,Acute myocardial infarction,phecode,16509,age,,0.0002473205472183,age
+ami,Acute myocardial infarction,phecode,16509,charlson_quan,,-7.583896271572749e-05,charlson_quan
+ami,Acute myocardial infarction,phecode,16509,diagnosis_count,,0.0002419245577027,diagnosis_count
+ami,Acute myocardial infarction,phecode,16509,female,,-0.0002837591184553,female
+ami,Acute myocardial infarction,phecode,16509,hospital_los_days,,0.0004181710391725,hospital_los_days
+ami,Acute myocardial infarction,phecode,16509,hospital_mortality,,0.0003360000007166,hospital_mortality
+ami,Acute myocardial infarction,phecode,16509,icu_admission,,0.0006072690897634,icu_admission
+ami,Acute myocardial infarction,phecode,16509,icu_mortality,,7.885171347293525e-05,icu_mortality
+ami,Acute myocardial infarction,phecode,16509,race_group,Asian,0.0002662324363216,race: Asian
+ami,Acute myocardial infarction,phecode,16509,race_group,Black,0.0003918633633585,race: Black
+ami,Acute myocardial infarction,phecode,16509,race_group,Hispanic_or_Latino,-0.0006583746210797,race: Hispanic or Latino
+ami,Acute myocardial infarction,phecode,16509,race_group,Other_or_unknown,0.0007234230922734,race: Other or unknown
+ami,Acute myocardial infarction,phecode,16509,race_group,White,-0.0006462687748315,race: White
+ami,Acute myocardial infarction,phecode,16509,readmission_30d,,-0.0007554362465052,readmission_30d
+ckd,Chronic kidney disease,ccsr,83442,age,,-0.0034490703330467,age
+ckd,Chronic kidney disease,ccsr,83442,charlson_quan,,-0.0023110283172385,charlson_quan
+ckd,Chronic kidney disease,ccsr,83442,diagnosis_count,,0.0006697931387987,diagnosis_count
+ckd,Chronic kidney disease,ccsr,83442,female,,0.0010377678598826,female
+ckd,Chronic kidney disease,ccsr,83442,hospital_los_days,,0.0021316418374338,hospital_los_days
+ckd,Chronic kidney disease,ccsr,83442,hospital_mortality,,0.0008972798363781,hospital_mortality
+ckd,Chronic kidney disease,ccsr,83442,icu_admission,,0.0004068253061848,icu_admission
+ckd,Chronic kidney disease,ccsr,83442,icu_mortality,,0.0012582682988849,icu_mortality
+ckd,Chronic kidney disease,ccsr,83442,race_group,Asian,0.000247125382456,race: Asian
+ckd,Chronic kidney disease,ccsr,83442,race_group,Black,-0.0005589477596123,race: Black
+ckd,Chronic kidney disease,ccsr,83442,race_group,Hispanic_or_Latino,0.0003112557447085,race: Hispanic or Latino
+ckd,Chronic kidney disease,ccsr,83442,race_group,Other_or_unknown,0.0001390622065435,race: Other or unknown
+ckd,Chronic kidney disease,ccsr,83442,race_group,White,0.0001855612389027,race: White
+ckd,Chronic kidney disease,ccsr,83442,readmission_30d,,0.0001995984146096,readmission_30d
+ckd,Chronic kidney disease,gem_fbm,82860,age,,0.0,age
+ckd,Chronic kidney disease,gem_fbm,82860,charlson_quan,,0.0,charlson_quan
+ckd,Chronic kidney disease,gem_fbm,82860,diagnosis_count,,0.0,diagnosis_count
+ckd,Chronic kidney disease,gem_fbm,82860,female,,0.0,female
+ckd,Chronic kidney disease,gem_fbm,82860,hospital_los_days,,0.0,hospital_los_days
+ckd,Chronic kidney disease,gem_fbm,82860,hospital_mortality,,0.0,hospital_mortality
+ckd,Chronic kidney disease,gem_fbm,82860,icu_admission,,0.0,icu_admission
+ckd,Chronic kidney disease,gem_fbm,82860,icu_mortality,,0.0,icu_mortality
+ckd,Chronic kidney disease,gem_fbm,82860,race_group,Asian,0.0,race: Asian
+ckd,Chronic kidney disease,gem_fbm,82860,race_group,Black,0.0,race: Black
+ckd,Chronic kidney disease,gem_fbm,82860,race_group,Hispanic_or_Latino,0.0,race: Hispanic or Latino
+ckd,Chronic kidney disease,gem_fbm,82860,race_group,Other_or_unknown,0.0,race: Other or unknown
+ckd,Chronic kidney disease,gem_fbm,82860,race_group,White,0.0,race: White
+ckd,Chronic kidney disease,gem_fbm,82860,readmission_30d,,0.0,readmission_30d
+ckd,Chronic kidney disease,gem_forward,82860,age,,0.0,age
+ckd,Chronic kidney disease,gem_forward,82860,charlson_quan,,0.0,charlson_quan
+ckd,Chronic kidney disease,gem_forward,82860,diagnosis_count,,0.0,diagnosis_count
+ckd,Chronic kidney disease,gem_forward,82860,female,,0.0,female
+ckd,Chronic kidney disease,gem_forward,82860,hospital_los_days,,0.0,hospital_los_days
+ckd,Chronic kidney disease,gem_forward,82860,hospital_mortality,,0.0,hospital_mortality
+ckd,Chronic kidney disease,gem_forward,82860,icu_admission,,0.0,icu_admission
+ckd,Chronic kidney disease,gem_forward,82860,icu_mortality,,0.0,icu_mortality
+ckd,Chronic kidney disease,gem_forward,82860,race_group,Asian,0.0,race: Asian
+ckd,Chronic kidney disease,gem_forward,82860,race_group,Black,0.0,race: Black
+ckd,Chronic kidney disease,gem_forward,82860,race_group,Hispanic_or_Latino,0.0,race: Hispanic or Latino
+ckd,Chronic kidney disease,gem_forward,82860,race_group,Other_or_unknown,0.0,race: Other or unknown
+ckd,Chronic kidney disease,gem_forward,82860,race_group,White,0.0,race: White
+ckd,Chronic kidney disease,gem_forward,82860,readmission_30d,,0.0,readmission_30d
+ckd,Chronic kidney disease,native,82860,age,,0.0,age
+ckd,Chronic kidney disease,native,82860,charlson_quan,,0.0,charlson_quan
+ckd,Chronic kidney disease,native,82860,diagnosis_count,,0.0,diagnosis_count
+ckd,Chronic kidney disease,native,82860,female,,0.0,female
+ckd,Chronic kidney disease,native,82860,hospital_los_days,,0.0,hospital_los_days
+ckd,Chronic kidney disease,native,82860,hospital_mortality,,0.0,hospital_mortality
+ckd,Chronic kidney disease,native,82860,icu_admission,,0.0,icu_admission
+ckd,Chronic kidney disease,native,82860,icu_mortality,,0.0,icu_mortality
+ckd,Chronic kidney disease,native,82860,race_group,Asian,0.0,race: Asian
+ckd,Chronic kidney disease,native,82860,race_group,Black,0.0,race: Black
+ckd,Chronic kidney disease,native,82860,race_group,Hispanic_or_Latino,0.0,race: Hispanic or Latino
+ckd,Chronic kidney disease,native,82860,race_group,Other_or_unknown,0.0,race: Other or unknown
+ckd,Chronic kidney disease,native,82860,race_group,White,0.0,race: White
+ckd,Chronic kidney disease,native,82860,readmission_30d,,0.0,readmission_30d
+ckd,Chronic kidney disease,phecode,83436,age,,-0.0033608405001156,age
+ckd,Chronic kidney disease,phecode,83436,charlson_quan,,-0.0022828793210158,charlson_quan
+ckd,Chronic kidney disease,phecode,83436,diagnosis_count,,0.0007207633449787,diagnosis_count
+ckd,Chronic kidney disease,phecode,83436,female,,0.0009758974509913,female
+ckd,Chronic kidney disease,phecode,83436,hospital_los_days,,0.0021167566291922,hospital_los_days
+ckd,Chronic kidney disease,phecode,83436,hospital_mortality,,0.0009120003284295,hospital_mortality
+ckd,Chronic kidney disease,phecode,83436,icu_admission,,0.000444831470088,icu_admission
+ckd,Chronic kidney disease,phecode,83436,icu_mortality,,0.0012582682988849,icu_mortality
+ckd,Chronic kidney disease,phecode,83436,race_group,Asian,0.0001874246228139,race: Asian
+ckd,Chronic kidney disease,phecode,83436,race_group,Black,-0.0005487907825823,race: Black
+ckd,Chronic kidney disease,phecode,83436,race_group,Hispanic_or_Latino,0.0002730653253196,race: Hispanic or Latino
+ckd,Chronic kidney disease,phecode,83436,race_group,Other_or_unknown,0.0001583645415614,race: Other or unknown
+ckd,Chronic kidney disease,phecode,83436,race_group,White,0.0002046251038054,race: White
+ckd,Chronic kidney disease,phecode,83436,readmission_30d,,0.0002437166018182,readmission_30d
+copd,Chronic obstructive pulmonary disease,ccsr,50901,age,,-0.0231731736522699,age
+copd,Chronic obstructive pulmonary disease,ccsr,50901,charlson_quan,,-0.0272935579082225,charlson_quan
+copd,Chronic obstructive pulmonary disease,ccsr,50901,diagnosis_count,,-0.0304480487598268,diagnosis_count
+copd,Chronic obstructive pulmonary disease,ccsr,50901,female,,0.0309815918425415,female
+copd,Chronic obstructive pulmonary disease,ccsr,50901,hospital_los_days,,-0.012826495326705,hospital_los_days
+copd,Chronic obstructive pulmonary disease,ccsr,50901,hospital_mortality,,-0.0085794702320839,hospital_mortality
+copd,Chronic obstructive pulmonary disease,ccsr,50901,icu_admission,,-0.0076543464344176,icu_admission
+copd,Chronic obstructive pulmonary disease,ccsr,50901,icu_mortality,,-0.0087686906520072,icu_mortality
+copd,Chronic obstructive pulmonary disease,ccsr,50901,race_group,Asian,0.002902847356398,race: Asian
+copd,Chronic obstructive pulmonary disease,ccsr,50901,race_group,Black,0.028022016138945,race: Black
+copd,Chronic obstructive pulmonary disease,ccsr,50901,race_group,Hispanic_or_Latino,0.0248955908715309,race: Hispanic or Latino
+copd,Chronic obstructive pulmonary disease,ccsr,50901,race_group,Other_or_unknown,-0.0079733385006583,race: Other or unknown
+copd,Chronic obstructive pulmonary disease,ccsr,50901,race_group,White,-0.0271524867011222,race: White
+copd,Chronic obstructive pulmonary disease,ccsr,50901,readmission_30d,,0.0010344333396044,readmission_30d
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,age,,-0.0231548430216212,age
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,charlson_quan,,-0.0272764402236059,charlson_quan
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,diagnosis_count,,-0.030431328286888,diagnosis_count
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,female,,0.0310014256067376,female
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,hospital_los_days,,-0.012823040123147,hospital_los_days
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,hospital_mortality,,-0.0085836373041873,hospital_mortality
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,icu_admission,,-0.0076661614178138,icu_admission
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,icu_mortality,,-0.0087686906520072,icu_mortality
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,race_group,Asian,0.0029002872878762,race: Asian
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,race_group,Black,0.0280144663625282,race: Black
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,race_group,Hispanic_or_Latino,0.0248921476861639,race: Hispanic or Latino
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,race_group,Other_or_unknown,-0.0079788233667906,race: Other or unknown
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,race_group,White,-0.0271412147639133,race: White
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,readmission_30d,,0.0010718899401932,readmission_30d
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,age,,-0.0231548430216212,age
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,charlson_quan,,-0.0272764402236059,charlson_quan
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,diagnosis_count,,-0.030431328286888,diagnosis_count
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,female,,0.0310014256067376,female
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,hospital_los_days,,-0.012823040123147,hospital_los_days
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,hospital_mortality,,-0.0085836373041873,hospital_mortality
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,icu_admission,,-0.0076661614178138,icu_admission
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,icu_mortality,,-0.0087686906520072,icu_mortality
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,race_group,Asian,0.0029002872878762,race: Asian
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,race_group,Black,0.0280144663625282,race: Black
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,race_group,Hispanic_or_Latino,0.0248921476861639,race: Hispanic or Latino
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,race_group,Other_or_unknown,-0.0079788233667906,race: Other or unknown
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,race_group,White,-0.0271412147639133,race: White
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,readmission_30d,,0.0010718899401932,readmission_30d
+copd,Chronic obstructive pulmonary disease,native,45379,age,,0.0,age
+copd,Chronic obstructive pulmonary disease,native,45379,charlson_quan,,0.0,charlson_quan
+copd,Chronic obstructive pulmonary disease,native,45379,diagnosis_count,,0.0,diagnosis_count
+copd,Chronic obstructive pulmonary disease,native,45379,female,,0.0,female
+copd,Chronic obstructive pulmonary disease,native,45379,hospital_los_days,,0.0,hospital_los_days
+copd,Chronic obstructive pulmonary disease,native,45379,hospital_mortality,,0.0,hospital_mortality
+copd,Chronic obstructive pulmonary disease,native,45379,icu_admission,,0.0,icu_admission
+copd,Chronic obstructive pulmonary disease,native,45379,icu_mortality,,0.0,icu_mortality
+copd,Chronic obstructive pulmonary disease,native,45379,race_group,Asian,0.0,race: Asian
+copd,Chronic obstructive pulmonary disease,native,45379,race_group,Black,0.0,race: Black
+copd,Chronic obstructive pulmonary disease,native,45379,race_group,Hispanic_or_Latino,0.0,race: Hispanic or Latino
+copd,Chronic obstructive pulmonary disease,native,45379,race_group,Other_or_unknown,0.0,race: Other or unknown
+copd,Chronic obstructive pulmonary disease,native,45379,race_group,White,0.0,race: White
+copd,Chronic obstructive pulmonary disease,native,45379,readmission_30d,,0.0,readmission_30d
+copd,Chronic obstructive pulmonary disease,phecode,49145,age,,-0.0258658192883622,age
+copd,Chronic obstructive pulmonary disease,phecode,49145,charlson_quan,,-0.0185695124661545,charlson_quan
+copd,Chronic obstructive pulmonary disease,phecode,49145,diagnosis_count,,-0.0267984225613504,diagnosis_count
+copd,Chronic obstructive pulmonary disease,phecode,49145,female,,0.022793004692757,female
+copd,Chronic obstructive pulmonary disease,phecode,49145,hospital_los_days,,-0.0148674157566936,hospital_los_days
+copd,Chronic obstructive pulmonary disease,phecode,49145,hospital_mortality,,-0.0077163343241236,hospital_mortality
+copd,Chronic obstructive pulmonary disease,phecode,49145,icu_admission,,-0.0064376314026247,icu_admission
+copd,Chronic obstructive pulmonary disease,phecode,49145,icu_mortality,,-0.0074292198060904,icu_mortality
+copd,Chronic obstructive pulmonary disease,phecode,49145,race_group,Asian,-0.0107332717329043,race: Asian
+copd,Chronic obstructive pulmonary disease,phecode,49145,race_group,Black,0.0271123273615264,race: Black
+copd,Chronic obstructive pulmonary disease,phecode,49145,race_group,Hispanic_or_Latino,0.0242397644623013,race: Hispanic or Latino
+copd,Chronic obstructive pulmonary disease,phecode,49145,race_group,Other_or_unknown,-0.0043713054059404,race: Other or unknown
+copd,Chronic obstructive pulmonary disease,phecode,49145,race_group,White,-0.0244088964052972,race: White
+copd,Chronic obstructive pulmonary disease,phecode,49145,readmission_30d,,0.0029087352879072,readmission_30d
+hf,Heart failure,ccsr,80965,age,,-0.0002924516860252,age
+hf,Heart failure,ccsr,80965,charlson_quan,,-0.0012049590431599,charlson_quan
+hf,Heart failure,ccsr,80965,diagnosis_count,,-0.0007803303584504,diagnosis_count
+hf,Heart failure,ccsr,80965,female,,0.0005161709015023,female
+hf,Heart failure,ccsr,80965,hospital_los_days,,1.906863014349846e-05,hospital_los_days
+hf,Heart failure,ccsr,80965,hospital_mortality,,0.0001527471635,hospital_mortality
+hf,Heart failure,ccsr,80965,icu_admission,,0.0003825611760135,icu_admission
+hf,Heart failure,ccsr,80965,icu_mortality,,-0.0001924073988314,icu_mortality
+hf,Heart failure,ccsr,80965,race_group,Asian,0.0005698161710986,race: Asian
+hf,Heart failure,ccsr,80965,race_group,Black,-0.000646804809985,race: Black
+hf,Heart failure,ccsr,80965,race_group,Hispanic_or_Latino,-0.0001526853364268,race: Hispanic or Latino
+hf,Heart failure,ccsr,80965,race_group,Other_or_unknown,0.0003740444996378,race: Other or unknown
+hf,Heart failure,ccsr,80965,race_group,White,0.0002098816213456,race: White
+hf,Heart failure,ccsr,80965,readmission_30d,,9.42776126047548e-05,readmission_30d
+hf,Heart failure,gem_fbm,80762,age,,5.283947744605681e-05,age
+hf,Heart failure,gem_fbm,80762,charlson_quan,,1.2974655676230112e-05,charlson_quan
+hf,Heart failure,gem_fbm,80762,diagnosis_count,,2.790364737866581e-05,diagnosis_count
+hf,Heart failure,gem_fbm,80762,female,,5.2669520424861605e-05,female
+hf,Heart failure,gem_fbm,80762,hospital_los_days,,1.4054213552752582e-05,hospital_los_days
+hf,Heart failure,gem_fbm,80762,hospital_mortality,,4.557794101102773e-05,hospital_mortality
+hf,Heart failure,gem_fbm,80762,icu_admission,,2.4186834084893565e-05,icu_admission
+hf,Heart failure,gem_fbm,80762,icu_mortality,,0.0001053376549108,icu_mortality
+hf,Heart failure,gem_fbm,80762,race_group,Asian,-7.269438055291105e-06,race: Asian
+hf,Heart failure,gem_fbm,80762,race_group,Black,-2.2649038641334926e-05,race: Black
+hf,Heart failure,gem_fbm,80762,race_group,Hispanic_or_Latino,-1.0921993967884753e-05,race: Hispanic or Latino
+hf,Heart failure,gem_fbm,80762,race_group,Other_or_unknown,3.368537923251776e-05,race: Other or unknown
+hf,Heart failure,gem_fbm,80762,race_group,White,6.773564249671254e-06,race: White
+hf,Heart failure,gem_fbm,80762,readmission_30d,,3.807463329135107e-05,readmission_30d
+hf,Heart failure,gem_forward,80762,age,,5.283947744605681e-05,age
+hf,Heart failure,gem_forward,80762,charlson_quan,,1.2974655676230112e-05,charlson_quan
+hf,Heart failure,gem_forward,80762,diagnosis_count,,2.790364737866581e-05,diagnosis_count
+hf,Heart failure,gem_forward,80762,female,,5.2669520424861605e-05,female
+hf,Heart failure,gem_forward,80762,hospital_los_days,,1.4054213552752582e-05,hospital_los_days
+hf,Heart failure,gem_forward,80762,hospital_mortality,,4.557794101102773e-05,hospital_mortality
+hf,Heart failure,gem_forward,80762,icu_admission,,2.4186834084893565e-05,icu_admission
+hf,Heart failure,gem_forward,80762,icu_mortality,,0.0001053376549108,icu_mortality
+hf,Heart failure,gem_forward,80762,race_group,Asian,-7.269438055291105e-06,race: Asian
+hf,Heart failure,gem_forward,80762,race_group,Black,-2.2649038641334926e-05,race: Black
+hf,Heart failure,gem_forward,80762,race_group,Hispanic_or_Latino,-1.0921993967884753e-05,race: Hispanic or Latino
+hf,Heart failure,gem_forward,80762,race_group,Other_or_unknown,3.368537923251776e-05,race: Other or unknown
+hf,Heart failure,gem_forward,80762,race_group,White,6.773564249671254e-06,race: White
+hf,Heart failure,gem_forward,80762,readmission_30d,,3.807463329135107e-05,readmission_30d
+hf,Heart failure,native,80758,age,,0.0,age
+hf,Heart failure,native,80758,charlson_quan,,0.0,charlson_quan
+hf,Heart failure,native,80758,diagnosis_count,,0.0,diagnosis_count
+hf,Heart failure,native,80758,female,,0.0,female
+hf,Heart failure,native,80758,hospital_los_days,,0.0,hospital_los_days
+hf,Heart failure,native,80758,hospital_mortality,,0.0,hospital_mortality
+hf,Heart failure,native,80758,icu_admission,,0.0,icu_admission
+hf,Heart failure,native,80758,icu_mortality,,0.0,icu_mortality
+hf,Heart failure,native,80758,race_group,Asian,0.0,race: Asian
+hf,Heart failure,native,80758,race_group,Black,0.0,race: Black
+hf,Heart failure,native,80758,race_group,Hispanic_or_Latino,0.0,race: Hispanic or Latino
+hf,Heart failure,native,80758,race_group,Other_or_unknown,0.0,race: Other or unknown
+hf,Heart failure,native,80758,race_group,White,0.0,race: White
+hf,Heart failure,native,80758,readmission_30d,,0.0,readmission_30d
+hf,Heart failure,phecode,80933,age,,3.3283846325399674e-05,age
+hf,Heart failure,phecode,80933,charlson_quan,,-0.0005626257116259,charlson_quan
+hf,Heart failure,phecode,80933,diagnosis_count,,-0.0006716514151838,diagnosis_count
+hf,Heart failure,phecode,80933,female,,0.0006653494412152,female
+hf,Heart failure,phecode,80933,hospital_los_days,,0.000146596301326,hospital_los_days
+hf,Heart failure,phecode,80933,hospital_mortality,,0.0002432907197856,hospital_mortality
+hf,Heart failure,phecode,80933,icu_admission,,0.0002446486886119,icu_admission
+hf,Heart failure,phecode,80933,icu_mortality,,3.151873821832521e-05,icu_mortality
+hf,Heart failure,phecode,80933,race_group,Asian,0.0005421270390641,race: Asian
+hf,Heart failure,phecode,80933,race_group,Black,-0.0004008012749645,race: Black
+hf,Heart failure,phecode,80933,race_group,Hispanic_or_Latino,-0.0001830783263512,race: Hispanic or Latino
+hf,Heart failure,phecode,80933,race_group,Other_or_unknown,0.0001528548415321,race: Other or unknown
+hf,Heart failure,phecode,80933,race_group,White,0.0001558866825364,race: White
+hf,Heart failure,phecode,80933,readmission_30d,,0.0002419983397577,readmission_30d
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,age,,-0.0604579727374439,age
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,charlson_quan,,0.066493506781106,charlson_quan
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,diagnosis_count,,0.0808078404458842,diagnosis_count
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,female,,0.0320456181755624,female
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,hospital_los_days,,0.102300877551101,hospital_los_days
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,hospital_mortality,,0.0827941557820167,hospital_mortality
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,icu_admission,,0.1633991503269741,icu_admission
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,icu_mortality,,0.0316191390628688,icu_mortality
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,race_group,Asian,0.0328083117767223,race: Asian
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,race_group,Black,0.0539355590171444,race: Black
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,race_group,Hispanic_or_Latino,0.0170146588537802,race: Hispanic or Latino
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,race_group,Other_or_unknown,0.05644640864895,race: Other or unknown
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,race_group,White,-0.0985783838637118,race: White
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,readmission_30d,,-0.0225757236864394,readmission_30d
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,age,,0.0410363084542199,age
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,charlson_quan,,-0.0054218087917795,charlson_quan
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,diagnosis_count,,0.0253305978796933,diagnosis_count
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,female,,-0.0279048802636005,female
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,hospital_los_days,,-0.049538652910515,hospital_los_days
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,hospital_mortality,,-0.0479422946967113,hospital_mortality
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,icu_admission,,-0.0689603600133577,icu_admission
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,icu_mortality,,-0.0264183496880359,icu_mortality
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,race_group,Asian,0.0013543617806102,race: Asian
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,race_group,Black,-0.0230969338049847,race: Black
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,race_group,Hispanic_or_Latino,-0.004522625619731,race: Hispanic or Latino
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,race_group,Other_or_unknown,-0.0195768100025617,race: Other or unknown
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,race_group,White,0.0316345366053994,race: White
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,readmission_30d,,0.0128969048067398,readmission_30d
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,age,,-0.0562300183795305,age
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,charlson_quan,,0.072807608685769,charlson_quan
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,diagnosis_count,,0.0587887615554826,diagnosis_count
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,female,,0.0361624539193504,female
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,hospital_los_days,,0.0935265415918194,hospital_los_days
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,hospital_mortality,,0.0694699793729557,hospital_mortality
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,icu_admission,,0.1112659991204861,icu_admission
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,icu_mortality,,0.0318829038530304,icu_mortality
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,race_group,Asian,0.0284403362943581,race: Asian
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,race_group,Black,0.0618854048721003,race: Black
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,race_group,Hispanic_or_Latino,0.0152569019411844,race: Hispanic or Latino
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,race_group,Other_or_unknown,0.0502680154268499,race: Other or unknown
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,race_group,White,-0.0974542358182954,race: White
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,readmission_30d,,-0.0274321427244562,readmission_30d
+i_stroke,Cerebral infarction (ischemic stroke),native,12017,age,,0.0,age
+i_stroke,Cerebral infarction (ischemic stroke),native,12017,charlson_quan,,0.0,charlson_quan
+i_stroke,Cerebral infarction (ischemic stroke),native,12017,diagnosis_count,,0.0,diagnosis_count
+i_stroke,Cerebral infarction (ischemic stroke),native,12017,female,,0.0,female
+i_stroke,Cerebral infarction (ischemic stroke),native,12017,hospital_los_days,,0.0,hospital_los_days
+i_stroke,Cerebral infarction (ischemic stroke),native,12017,hospital_mortality,,0.0,hospital_mortality
+i_stroke,Cerebral infarction (ischemic stroke),native,12017,icu_admission,,0.0,icu_admission
+i_stroke,Cerebral infarction (ischemic stroke),native,12017,icu_mortality,,0.0,icu_mortality
+i_stroke,Cerebral infarction (ischemic stroke),native,12017,race_group,Asian,0.0,race: Asian
+i_stroke,Cerebral infarction (ischemic stroke),native,12017,race_group,Black,0.0,race: Black
+i_stroke,Cerebral infarction (ischemic stroke),native,12017,race_group,Hispanic_or_Latino,0.0,race: Hispanic or Latino
+i_stroke,Cerebral infarction (ischemic stroke),native,12017,race_group,Other_or_unknown,0.0,race: Other or unknown
+i_stroke,Cerebral infarction (ischemic stroke),native,12017,race_group,White,0.0,race: White
+i_stroke,Cerebral infarction (ischemic stroke),native,12017,readmission_30d,,0.0,readmission_30d
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,age,,-0.0404893790493459,age
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,charlson_quan,,0.0922398934497468,charlson_quan
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,diagnosis_count,,0.1634345061197315,diagnosis_count
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,female,,0.0282630580568791,female
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,hospital_los_days,,0.0307605306175035,hospital_los_days
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,hospital_mortality,,-0.0072630081810661,hospital_mortality
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,icu_admission,,-0.0559917018843105,icu_admission
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,icu_mortality,,0.0108881741190947,icu_mortality
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,race_group,Asian,0.0270392827051205,race: Asian
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,race_group,Black,0.1750003232715958,race: Black
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,race_group,Hispanic_or_Latino,0.06671114520592,race: Hispanic or Latino
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,race_group,Other_or_unknown,-0.0044057303209992,race: Other or unknown
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,race_group,White,-0.165226913413248,race: White
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,readmission_30d,,0.0521597307389399,readmission_30d

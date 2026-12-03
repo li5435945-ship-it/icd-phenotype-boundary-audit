@@ -1,0 +1,9 @@
+phenotype_id,definition,native_membership_equal,gem_membership_equal,first_token_jaccard,all_token_jaccard
+copd,original,True,True,0.9956757606730089,0.9956757606730089
+copd,exclude_J47_target,True,True,1.0,1.0
+copd,include_bronchiectasis_source,True,True,1.0,1.0
+copd,include_obstructive_asthma_and_bronchiectasis_source,True,True,1.0,1.0
+afib,original,True,True,0.9596517445260218,0.9596517445260218
+afib,include_flutter_source,True,True,1.0,1.0
+i_stroke,specific,True,True,1.0,1.0
+i_stroke,specific_plus_436,True,True,0.5254166083181627,0.5254166083181627

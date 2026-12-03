@@ -1,0 +1,26 @@
+icd9_code,raw_icd_code,long_title,n_rows,pct_of_all_icd9_rows,pct_of_unmapped_icd9_rows,reason,frozen_gem_targets,fy2018_gem_targets,mapped_in_fy2018_to_ccsr
+E9331,E9331,Antineoplastic and immunosuppressive drugs causing adverse effects in therapeutic use,4995,0.1717237801509313,9.969860881020338,GEM_no_map_1,,,False
+E9342,E9342,Anticoagulants causing adverse effects in therapeutic use,2595,0.08921385575408743,5.17953733458414,GEM_no_map_1,,,False
+0414,0414,Escherichia coli [E. coli] infection in conditions classified elsewhere and of unspecified site,2413,0.08295685315399343,4.816271132312728,ICD9_absent_in_GEM,,,False
+E9320,E9320,Adrenal cortical steroids causing adverse effects in therapeutic use,2347,0.08068783023308022,4.684537234785733,GEM_no_map_1,,,False
+70722,70722,"Pressure ulcer, stage II",1674,0.057550672266798594,3.341250673639249,GEM_no_map_1,,,False
+2841,2841,Pancytopenia,1511,0.05194687323484628,3.015907866110457,ICD9_absent_in_GEM,,,False
+E9352,E9352,Other opiates and related narcotics causing adverse effects in therapeutic use,1421,0.04885275106996463,2.8362707331190995,GEM_no_map_1,,,False
+9974,9974,"Digestive system complications, not elsewhere classified",1357,0.04665248641938213,2.708528771880801,ICD9_absent_in_GEM,,,False
+E9478,E9478,Other drugs and medicinal substances causing adverse effects in therapeutic use,1206,0.04146123700941404,2.40713758208419,GEM_no_map_1,,,False
+E9308,E9308,Other specified antibiotics causing adverse effects in therapeutic use,1052,0.03616685019394989,2.0997584878545337,GEM_no_map_1,,,False
+V6441,V6441,Laparoscopic surgical procedure converted to open procedure,968,0.03327900284006036,1.932097163729267,GEM_no_map_1,,Z5331,True
+5185,5185,Pulmonary insufficiency following trauma and surgery,714,0.024546702508061048,1.4251212550647692,ICD9_absent_in_GEM,,,False
+E9444,E9444,Other diuretics causing adverse effects in therapeutic use,694,0.023859119804754015,1.3852018921778009,GEM_no_map_1,,,False
+E915,E915,Foreign body accidentally entering other orifice,635,0.02183075082999827,1.2674397716612442,GEM_no_map_1,,,False
+2766,2766,Fluid overload disorder,606,0.020833755910203075,1.2095566954751402,ICD9_absent_in_GEM,,,False
+2874,2874,Secondary thrombocytopenia,593,0.020386827153053504,1.1836091095986108,ICD9_absent_in_GEM,,,False
+V854,V854,"Body Mass Index 40 and over, adult",587,0.020180552342061394,1.1716333007325204,ICD9_absent_in_GEM,,,False
+E9479,E9479,Unspecified drug or medicinal substance causing adverse effects in therapeutic use,580,0.019939898395903932,1.1576615237220813,GEM_no_map_1,,,False
+70724,70724,"Pressure ulcer, stage IV",571,0.01963048617941577,1.1396978104229456,GEM_no_map_1,,,False
+70723,70723,"Pressure ulcer, stage III",562,0.019321073962927603,1.12173409712381,GEM_no_map_1,,,False
+E9503,E9503,Suicide and self-inflicted poisoning by tranquilizers and other psychotropic agents,552,0.01897728261127409,1.1017744156803257,GEM_no_map_1,,,False
+7806,7806,Fever,537,0.018461595583793813,1.0718348935150994,ICD9_absent_in_GEM,,,False
+E9363,E9363,Other and unspecified anticonvulsants causing adverse effects in therapeutic use,531,0.018255320772801703,1.059859084649009,GEM_no_map_1,,,False
+70721,70721,"Pressure ulcer, stage I",530,0.01822094163763635,1.0578631165046606,GEM_no_map_1,,,False
+70720,70720,"Pressure ulcer, unspecified stage",528,0.01815218336730565,1.0538711802159637,GEM_no_map_1,,,False

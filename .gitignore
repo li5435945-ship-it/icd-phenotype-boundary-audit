@@ -1,0 +1,70 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Secrets & private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Restricted PhysioNet source data & third-party mapping tables (never commit)
+data/
+maps/
+icd-maps/
+mimic-iv*/
+eicu-crd*/
+code/eicu_external/data/
+*.csv.gz
+*gem*.txt
+icd9toicd10cmgem.csv
+icd10cmtoicd9gem.csv
+phecodeX_unrolled_ICD_CM.csv
+DXCCSR_v2025-1.csv
+
+# Derived patient-level caches, databases & local reruns (never commit)
+cache/
+**/cache/
+*.parquet
+*.feather
+*.arrow
+*.db
+*.sqlite
+*.sqlite3
+*.h5
+*.hdf5
+code/results/
+code/eicu_external/results/
+code/eicu_external/token_sensitivity/
+aggregate_results/*_rerun/
+regenerated_figures/
+
+# Large binaries / archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

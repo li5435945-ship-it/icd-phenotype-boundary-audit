@@ -1,0 +1,38 @@
+{
+  "focus_phenotypes": [
+    "i_stroke",
+    "copd",
+    "ami",
+    "ckd",
+    "hf"
+  ],
+  "stable_controls": [
+    "ami",
+    "ckd",
+    "hf"
+  ],
+  "high_instability": [
+    "i_stroke",
+    "copd"
+  ],
+  "charlson_method": "Quan ICD-9/ICD-10 algorithms with Quan 2011 weights; comorbidipy 0.5.0 mapping tables",
+  "age_definition": "anchor_age + admission year - anchor_year",
+  "icu_mortality_definition": "death timestamp occurring between first ICU intime and last ICU outtime within the admission; denominator ICU admissions",
+  "readmission_definition": "next hospital admission starts >0 and <=30 days after discharge; denominator live hospital discharges",
+  "continuous_ci": "normal 95% CI for mean",
+  "binary_ci": "Wilson 95% CI",
+  "pairwise_ci": "overlap-aware influence-function normal 95% CI",
+  "race_collapse": [
+    "White",
+    "Black",
+    "Hispanic_or_Latino",
+    "Asian",
+    "Other_or_unknown"
+  ],
+  "data_quality": {
+    "admissions": 546028,
+    "age_below_18": 0,
+    "hospital_los_missing_or_negative_excluded": 175,
+    "icu_los_missing_including_non_icu": 460786
+  }
+}

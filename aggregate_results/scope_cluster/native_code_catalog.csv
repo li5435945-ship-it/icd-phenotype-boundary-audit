@@ -1,0 +1,1063 @@
+phenotype_id,icd_version,code,long_title,diagnosis_rows,distinct_admissions
+hf,9,4280,"Congestive heart failure, unspecified",36606,36606
+hf,9,4281,Left heart failure,41,41
+hf,9,42820,"Systolic heart failure, unspecified",737,737
+hf,9,42821,Acute systolic heart failure,1174,1174
+hf,9,42822,Chronic systolic heart failure,6967,6967
+hf,9,42823,Acute on chronic systolic heart failure,4477,4476
+hf,9,42830,"Diastolic heart failure, unspecified",1394,1394
+hf,9,42831,Acute diastolic heart failure,1188,1188
+hf,9,42832,Chronic diastolic heart failure,8358,8358
+hf,9,42833,Acute on chronic diastolic heart failure,5507,5506
+hf,9,42840,"Combined systolic and diastolic heart failure, unspecified",119,119
+hf,9,42841,Acute combined systolic and diastolic heart failure,155,155
+hf,9,42842,Chronic combined systolic and diastolic heart failure,948,948
+hf,9,42843,Acute on chronic combined systolic and diastolic heart failure,1225,1225
+hf,9,4289,"Heart failure, unspecified",127,127
+hf,10,I110,Hypertensive heart disease with heart failure,15423,15423
+hf,10,I130,"Hypertensive heart and chronic kidney disease with heart failure and stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease",12946,12946
+hf,10,I132,"Hypertensive heart and chronic kidney disease with heart failure and with stage 5 chronic kidney disease, or end stage renal disease",3145,3145
+hf,10,I50,Heart failure,0,0
+hf,10,I501,"Left ventricular failure, unspecified",126,126
+hf,10,I502,Systolic (congestive) heart failure,0,0
+hf,10,I5020,Unspecified systolic (congestive) heart failure,1251,1251
+hf,10,I5021,Acute systolic (congestive) heart failure,1503,1503
+hf,10,I5022,Chronic systolic (congestive) heart failure,7507,7507
+hf,10,I5023,Acute on chronic systolic (congestive) heart failure,5685,5685
+hf,10,I503,Diastolic (congestive) heart failure,0,0
+hf,10,I5030,Unspecified diastolic (congestive) heart failure,1646,1646
+hf,10,I5031,Acute diastolic (congestive) heart failure,1109,1109
+hf,10,I5032,Chronic diastolic (congestive) heart failure,10787,10787
+hf,10,I5033,Acute on chronic diastolic (congestive) heart failure,8118,8118
+hf,10,I504,Combined systolic (congestive) and diastolic (congestive) heart failure,0,0
+hf,10,I5040,Unspecified combined systolic (congestive) and diastolic (congestive) heart failure,51,51
+hf,10,I5041,Acute combined systolic (congestive) and diastolic (congestive) heart failure,91,91
+hf,10,I5042,Chronic combined systolic (congestive) and diastolic (congestive) heart failure,549,549
+hf,10,I5043,Acute on chronic combined systolic (congestive) and diastolic (congestive) heart failure,807,807
+hf,10,I508,Other heart failure,0,0
+hf,10,I5081,Right heart failure,0,0
+hf,10,I50810,"Right heart failure, unspecified",178,178
+hf,10,I50811,Acute right heart failure,74,74
+hf,10,I50812,Chronic right heart failure,99,99
+hf,10,I50813,Acute on chronic right heart failure,94,94
+hf,10,I50814,Right heart failure due to left heart failure,50,50
+hf,10,I5082,Biventricular heart failure,128,128
+hf,10,I5083,High output heart failure,11,11
+hf,10,I5084,End stage heart failure,205,205
+hf,10,I5089,Other heart failure,20,20
+hf,10,I509,"Heart failure, unspecified",3824,3824
+dm,9,25000,"Diabetes mellitus without mention of complication, type II or unspecified type, not stated as uncontrolled",43077,43076
+dm,9,25001,"Diabetes mellitus without mention of complication, type I [juvenile type], not stated as uncontrolled",1366,1366
+dm,9,25002,"Diabetes mellitus without mention of complication, type II or unspecified type, uncontrolled",2531,2530
+dm,9,25003,"Diabetes mellitus without mention of complication, type I [juvenile type], uncontrolled",191,190
+dm,9,25010,"Diabetes with ketoacidosis, type II or unspecified type, not stated as uncontrolled",5,5
+dm,9,25011,"Diabetes with ketoacidosis, type I [juvenile type], not stated as uncontrolled",23,23
+dm,9,25012,"Diabetes with ketoacidosis, type II or unspecified type, uncontrolled",391,390
+dm,9,25013,"Diabetes with ketoacidosis, type I [juvenile type], uncontrolled",798,797
+dm,9,25020,"Diabetes with hyperosmolarity, type II or unspecified type, not stated as uncontrolled",50,50
+dm,9,25021,"Diabetes with hyperosmolarity, type I [juvenile type], not stated as uncontrolled",1,1
+dm,9,25022,"Diabetes with hyperosmolarity, type II or unspecified type, uncontrolled",86,86
+dm,9,25023,"Diabetes with hyperosmolarity, type I [juvenile type], uncontrolled",10,10
+dm,9,25030,"Diabetes with other coma, type II or unspecified type, not stated as uncontrolled",5,5
+dm,9,25031,"Diabetes with other coma, type I [juvenile type], not stated as uncontrolled",3,3
+dm,9,25032,"Diabetes with other coma, type II or unspecified type, uncontrolled",9,9
+dm,9,25033,"Diabetes with other coma, type I [juvenile type], uncontrolled",11,11
+dm,9,25040,"Diabetes with renal manifestations, type II or unspecified type, not stated as uncontrolled",4329,4328
+dm,9,25041,"Diabetes with renal manifestations, type I [juvenile type], not stated as uncontrolled",1176,1176
+dm,9,25042,"Diabetes with renal manifestations, type II or unspecified type, uncontrolled",920,920
+dm,9,25043,"Diabetes with renal manifestations, type I [juvenile type], uncontrolled",664,664
+dm,9,25050,"Diabetes with ophthalmic manifestations, type II or unspecified type, not stated as uncontrolled",2944,2943
+dm,9,25051,"Diabetes with ophthalmic manifestations, type I [juvenile type], not stated as uncontrolled",1346,1346
+dm,9,25052,"Diabetes with ophthalmic manifestations, type II or unspecified type, uncontrolled",733,733
+dm,9,25053,"Diabetes with ophthalmic manifestations, type I [juvenile type], uncontrolled",736,736
+dm,9,25060,"Diabetes with neurological manifestations, type II or unspecified type, not stated as uncontrolled",6998,6996
+dm,9,25061,"Diabetes with neurological manifestations, type I [juvenile type], not stated as uncontrolled",1818,1818
+dm,9,25062,"Diabetes with neurological manifestations, type II or unspecified type, uncontrolled",1571,1571
+dm,9,25063,"Diabetes with neurological manifestations, type I [juvenile type], uncontrolled",1121,1121
+dm,9,25070,"Diabetes with peripheral circulatory disorders, type II or unspecified type, not stated as uncontrolled",690,690
+dm,9,25071,"Diabetes with peripheral circulatory disorders, type I [juvenile type], not stated as uncontrolled",141,141
+dm,9,25072,"Diabetes with peripheral circulatory disorders, type II or unspecified type, uncontrolled",261,261
+dm,9,25073,"Diabetes with peripheral circulatory disorders, type I [juvenile type], uncontrolled",91,91
+dm,9,25080,"Diabetes with other specified manifestations, type II or unspecified type, not stated as uncontrolled",2478,2478
+dm,9,25081,"Diabetes with other specified manifestations, type I [juvenile type], not stated as uncontrolled",557,556
+dm,9,25082,"Diabetes with other specified manifestations, type II or unspecified type, uncontrolled",880,880
+dm,9,25083,"Diabetes with other specified manifestations, type I [juvenile type], uncontrolled",402,401
+dm,9,25090,"Diabetes with unspecified complication, type II or unspecified type, not stated as uncontrolled",171,171
+dm,9,25091,"Diabetes with unspecified complication, type I [juvenile type], not stated as uncontrolled",18,18
+dm,9,25092,"Diabetes with unspecified complication, type II or unspecified type, uncontrolled",349,349
+dm,9,25093,"Diabetes with unspecified complication, type I [juvenile type], uncontrolled",36,36
+dm,10,E10,Type 1 diabetes mellitus,0,0
+dm,10,E101,Type 1 diabetes mellitus with ketoacidosis,0,0
+dm,10,E1010,Type 1 diabetes mellitus with ketoacidosis without coma,750,750
+dm,10,E1011,Type 1 diabetes mellitus with ketoacidosis with coma,3,3
+dm,10,E102,Type 1 diabetes mellitus with kidney complications,0,0
+dm,10,E1021,Type 1 diabetes mellitus with diabetic nephropathy,487,487
+dm,10,E1022,Type 1 diabetes mellitus with diabetic chronic kidney disease,1504,1504
+dm,10,E1029,Type 1 diabetes mellitus with other diabetic kidney complication,5,5
+dm,10,E103,Type 1 diabetes mellitus with ophthalmic complications,0,0
+dm,10,E1031,Type 1 diabetes mellitus with unspecified diabetic retinopathy,0,0
+dm,10,E10311,Type 1 diabetes mellitus with unspecified diabetic retinopathy with macular edema,17,17
+dm,10,E10319,Type 1 diabetes mellitus with unspecified diabetic retinopathy without macular edema,1284,1284
+dm,10,E1032,Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy,0,0
+dm,10,E10321,Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema,1,1
+dm,10,E103211,"Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, right eye",0,0
+dm,10,E103212,"Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, left eye",1,1
+dm,10,E103213,"Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, bilateral",3,3
+dm,10,E103219,"Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, unspecified eye",7,7
+dm,10,E10329,Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema,8,8
+dm,10,E103291,"Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, right eye",5,5
+dm,10,E103292,"Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, left eye",5,5
+dm,10,E103293,"Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, bilateral",26,26
+dm,10,E103299,"Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, unspecified eye",41,41
+dm,10,E1033,Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy,0,0
+dm,10,E10331,Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema,0,0
+dm,10,E103311,"Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, right eye",1,1
+dm,10,E103312,"Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, left eye",1,1
+dm,10,E103313,"Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, bilateral",2,2
+dm,10,E103319,"Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, unspecified eye",1,1
+dm,10,E10339,Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema,2,2
+dm,10,E103391,"Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, right eye",3,3
+dm,10,E103392,"Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, left eye",1,1
+dm,10,E103393,"Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, bilateral",9,9
+dm,10,E103399,"Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, unspecified eye",4,4
+dm,10,E1034,Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy,0,0
+dm,10,E10341,Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema,0,0
+dm,10,E103411,"Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, right eye",1,1
+dm,10,E103412,"Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, left eye",0,0
+dm,10,E103413,"Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, bilateral",1,1
+dm,10,E103419,"Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, unspecified eye",0,0
+dm,10,E10349,Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema,2,2
+dm,10,E103491,"Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, right eye",3,3
+dm,10,E103492,"Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, left eye",2,2
+dm,10,E103493,"Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, bilateral",2,2
+dm,10,E103499,"Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, unspecified eye",0,0
+dm,10,E1035,Type 1 diabetes mellitus with proliferative diabetic retinopathy,0,0
+dm,10,E10351,Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema,2,2
+dm,10,E103511,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema, right eye",2,2
+dm,10,E103512,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema, left eye",3,3
+dm,10,E103513,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema, bilateral",15,15
+dm,10,E103519,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema, unspecified eye",9,9
+dm,10,E10352,Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula,0,0
+dm,10,E103521,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, right eye",0,0
+dm,10,E103522,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, left eye",1,1
+dm,10,E103523,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, bilateral",1,1
+dm,10,E103529,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, unspecified eye",0,0
+dm,10,E10353,Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula,0,0
+dm,10,E103531,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, right eye",3,3
+dm,10,E103532,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, left eye",2,2
+dm,10,E103533,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, bilateral",0,0
+dm,10,E103539,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, unspecified eye",0,0
+dm,10,E10354,Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment,0,0
+dm,10,E103541,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, right eye",0,0
+dm,10,E103542,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, left eye",0,0
+dm,10,E103543,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, bilateral",0,0
+dm,10,E103549,"Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, unspecified eye",0,0
+dm,10,E10355,Type 1 diabetes mellitus with stable proliferative diabetic retinopathy,0,0
+dm,10,E103551,"Type 1 diabetes mellitus with stable proliferative diabetic retinopathy, right eye",0,0
+dm,10,E103552,"Type 1 diabetes mellitus with stable proliferative diabetic retinopathy, left eye",0,0
+dm,10,E103553,"Type 1 diabetes mellitus with stable proliferative diabetic retinopathy, bilateral",0,0
+dm,10,E103559,"Type 1 diabetes mellitus with stable proliferative diabetic retinopathy, unspecified eye",1,1
+dm,10,E10359,Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema,13,13
+dm,10,E103591,"Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema, right eye",5,5
+dm,10,E103592,"Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema, left eye",15,15
+dm,10,E103593,"Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema, bilateral",59,59
+dm,10,E103599,"Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema, unspecified eye",80,80
+dm,10,E1036,Type 1 diabetes mellitus with diabetic cataract,28,28
+dm,10,E1037,"Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment",0,0
+dm,10,E1037X1,"Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment, right eye",0,0
+dm,10,E1037X2,"Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment, left eye",0,0
+dm,10,E1037X3,"Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment, bilateral",0,0
+dm,10,E1037X9,"Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment, unspecified eye",0,0
+dm,10,E1039,Type 1 diabetes mellitus with other diabetic ophthalmic complication,45,45
+dm,10,E104,Type 1 diabetes mellitus with neurological complications,0,0
+dm,10,E1040,"Type 1 diabetes mellitus with diabetic neuropathy, unspecified",957,957
+dm,10,E1041,Type 1 diabetes mellitus with diabetic mononeuropathy,5,5
+dm,10,E1042,Type 1 diabetes mellitus with diabetic polyneuropathy,494,494
+dm,10,E1043,Type 1 diabetes mellitus with diabetic autonomic (poly)neuropathy,951,951
+dm,10,E1044,Type 1 diabetes mellitus with diabetic amyotrophy,4,4
+dm,10,E1049,Type 1 diabetes mellitus with other diabetic neurological complication,6,6
+dm,10,E105,Type 1 diabetes mellitus with circulatory complications,0,0
+dm,10,E1051,Type 1 diabetes mellitus with diabetic peripheral angiopathy without gangrene,499,499
+dm,10,E1052,Type 1 diabetes mellitus with diabetic peripheral angiopathy with gangrene,131,131
+dm,10,E1059,Type 1 diabetes mellitus with other circulatory complications,8,8
+dm,10,E106,Type 1 diabetes mellitus with other specified complications,0,0
+dm,10,E1061,Type 1 diabetes mellitus with diabetic arthropathy,0,0
+dm,10,E10610,Type 1 diabetes mellitus with diabetic neuropathic arthropathy,150,150
+dm,10,E10618,Type 1 diabetes mellitus with other diabetic arthropathy,2,2
+dm,10,E1062,Type 1 diabetes mellitus with skin complications,0,0
+dm,10,E10620,Type 1 diabetes mellitus with diabetic dermatitis,13,13
+dm,10,E10621,Type 1 diabetes mellitus with foot ulcer,369,369
+dm,10,E10622,Type 1 diabetes mellitus with other skin ulcer,53,53
+dm,10,E10628,Type 1 diabetes mellitus with other skin complications,38,38
+dm,10,E1063,Type 1 diabetes mellitus with oral complications,0,0
+dm,10,E10630,Type 1 diabetes mellitus with periodontal disease,0,0
+dm,10,E10638,Type 1 diabetes mellitus with other oral complications,0,0
+dm,10,E1064,Type 1 diabetes mellitus with hypoglycemia,0,0
+dm,10,E10641,Type 1 diabetes mellitus with hypoglycemia with coma,5,5
+dm,10,E10649,Type 1 diabetes mellitus with hypoglycemia without coma,848,848
+dm,10,E1065,Type 1 diabetes mellitus with hyperglycemia,1396,1396
+dm,10,E1069,Type 1 diabetes mellitus with other specified complication,249,249
+dm,10,E108,Type 1 diabetes mellitus with unspecified complications,20,20
+dm,10,E109,Type 1 diabetes mellitus without complications,484,484
+dm,10,E11,Type 2 diabetes mellitus,1,1
+dm,10,E110,Type 2 diabetes mellitus with hyperosmolarity,0,0
+dm,10,E1100,Type 2 diabetes mellitus with hyperosmolarity without nonketotic hyperglycemic-hyperosmolar coma (NKHHC),221,221
+dm,10,E1101,Type 2 diabetes mellitus with hyperosmolarity with coma,6,6
+dm,10,E111,Type 2 diabetes mellitus with ketoacidosis,0,0
+dm,10,E1110,Type 2 diabetes mellitus with ketoacidosis without coma,498,498
+dm,10,E1111,Type 2 diabetes mellitus with ketoacidosis with coma,0,0
+dm,10,E112,Type 2 diabetes mellitus with kidney complications,0,0
+dm,10,E1121,Type 2 diabetes mellitus with diabetic nephropathy,2325,2325
+dm,10,E1122,Type 2 diabetes mellitus with diabetic chronic kidney disease,18564,18564
+dm,10,E1129,Type 2 diabetes mellitus with other diabetic kidney complication,22,22
+dm,10,E113,Type 2 diabetes mellitus with ophthalmic complications,0,0
+dm,10,E1131,Type 2 diabetes mellitus with unspecified diabetic retinopathy,0,0
+dm,10,E11311,Type 2 diabetes mellitus with unspecified diabetic retinopathy with macular edema,80,80
+dm,10,E11319,Type 2 diabetes mellitus with unspecified diabetic retinopathy without macular edema,3654,3654
+dm,10,E1132,Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy,0,0
+dm,10,E11321,Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema,3,3
+dm,10,E113211,"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, right eye",3,3
+dm,10,E113212,"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, left eye",2,2
+dm,10,E113213,"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, bilateral",7,7
+dm,10,E113219,"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, unspecified eye",18,18
+dm,10,E11329,Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema,24,24
+dm,10,E113291,"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, right eye",18,18
+dm,10,E113292,"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, left eye",8,8
+dm,10,E113293,"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, bilateral",44,44
+dm,10,E113299,"Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, unspecified eye",125,125
+dm,10,E1133,Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy,0,0
+dm,10,E11331,Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema,2,2
+dm,10,E113311,"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, right eye",3,3
+dm,10,E113312,"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, left eye",3,3
+dm,10,E113313,"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, bilateral",7,7
+dm,10,E113319,"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, unspecified eye",5,5
+dm,10,E11339,Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema,4,4
+dm,10,E113391,"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, right eye",4,4
+dm,10,E113392,"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, left eye",2,2
+dm,10,E113393,"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, bilateral",19,19
+dm,10,E113399,"Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, unspecified eye",20,20
+dm,10,E1134,Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy,0,0
+dm,10,E11341,Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema,2,2
+dm,10,E113411,"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, right eye",0,0
+dm,10,E113412,"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, left eye",0,0
+dm,10,E113413,"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, bilateral",4,4
+dm,10,E113419,"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, unspecified eye",1,1
+dm,10,E11349,Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema,6,6
+dm,10,E113491,"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, right eye",3,3
+dm,10,E113492,"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, left eye",4,4
+dm,10,E113493,"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, bilateral",8,8
+dm,10,E113499,"Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, unspecified eye",19,19
+dm,10,E1135,Type 2 diabetes mellitus with proliferative diabetic retinopathy,0,0
+dm,10,E11351,Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema,5,5
+dm,10,E113511,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema, right eye",4,4
+dm,10,E113512,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema, left eye",3,3
+dm,10,E113513,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema, bilateral",19,19
+dm,10,E113519,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema, unspecified eye",20,20
+dm,10,E11352,Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula,0,0
+dm,10,E113521,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, right eye",3,3
+dm,10,E113522,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, left eye",3,3
+dm,10,E113523,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, bilateral",0,0
+dm,10,E113529,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, unspecified eye",0,0
+dm,10,E11353,Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula,0,0
+dm,10,E113531,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, right eye",0,0
+dm,10,E113532,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, left eye",2,2
+dm,10,E113533,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, bilateral",1,1
+dm,10,E113539,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, unspecified eye",0,0
+dm,10,E11354,Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment,0,0
+dm,10,E113541,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, right eye",0,0
+dm,10,E113542,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, left eye",2,2
+dm,10,E113543,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, bilateral",0,0
+dm,10,E113549,"Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, unspecified eye",0,0
+dm,10,E11355,Type 2 diabetes mellitus with stable proliferative diabetic retinopathy,0,0
+dm,10,E113551,"Type 2 diabetes mellitus with stable proliferative diabetic retinopathy, right eye",0,0
+dm,10,E113552,"Type 2 diabetes mellitus with stable proliferative diabetic retinopathy, left eye",0,0
+dm,10,E113553,"Type 2 diabetes mellitus with stable proliferative diabetic retinopathy, bilateral",1,1
+dm,10,E113559,"Type 2 diabetes mellitus with stable proliferative diabetic retinopathy, unspecified eye",0,0
+dm,10,E11359,Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema,20,20
+dm,10,E113591,"Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema, right eye",17,17
+dm,10,E113592,"Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema, left eye",18,18
+dm,10,E113593,"Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema, bilateral",54,54
+dm,10,E113599,"Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema, unspecified eye",123,123
+dm,10,E1136,Type 2 diabetes mellitus with diabetic cataract,244,244
+dm,10,E1137,"Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment",0,0
+dm,10,E1137X1,"Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment, right eye",0,0
+dm,10,E1137X2,"Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment, left eye",0,0
+dm,10,E1137X3,"Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment, bilateral",0,0
+dm,10,E1137X9,"Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment, unspecified eye",2,2
+dm,10,E1139,Type 2 diabetes mellitus with other diabetic ophthalmic complication,225,225
+dm,10,E114,Type 2 diabetes mellitus with neurological complications,0,0
+dm,10,E1140,"Type 2 diabetes mellitus with diabetic neuropathy, unspecified",6396,6395
+dm,10,E1141,Type 2 diabetes mellitus with diabetic mononeuropathy,26,26
+dm,10,E1142,Type 2 diabetes mellitus with diabetic polyneuropathy,3994,3994
+dm,10,E1143,Type 2 diabetes mellitus with diabetic autonomic (poly)neuropathy,1199,1199
+dm,10,E1144,Type 2 diabetes mellitus with diabetic amyotrophy,20,20
+dm,10,E1149,Type 2 diabetes mellitus with other diabetic neurological complication,25,25
+dm,10,E115,Type 2 diabetes mellitus with circulatory complications,0,0
+dm,10,E1151,Type 2 diabetes mellitus with diabetic peripheral angiopathy without gangrene,4806,4806
+dm,10,E1152,Type 2 diabetes mellitus with diabetic peripheral angiopathy with gangrene,1075,1075
+dm,10,E1159,Type 2 diabetes mellitus with other circulatory complications,33,33
+dm,10,E116,Type 2 diabetes mellitus with other specified complications,0,0
+dm,10,E1161,Type 2 diabetes mellitus with diabetic arthropathy,0,0
+dm,10,E11610,Type 2 diabetes mellitus with diabetic neuropathic arthropathy,571,571
+dm,10,E11618,Type 2 diabetes mellitus with other diabetic arthropathy,2,2
+dm,10,E1162,Type 2 diabetes mellitus with skin complications,0,0
+dm,10,E11620,Type 2 diabetes mellitus with diabetic dermatitis,8,8
+dm,10,E11621,Type 2 diabetes mellitus with foot ulcer,2310,2310
+dm,10,E11622,Type 2 diabetes mellitus with other skin ulcer,336,336
+dm,10,E11628,Type 2 diabetes mellitus with other skin complications,265,265
+dm,10,E1163,Type 2 diabetes mellitus with oral complications,0,0
+dm,10,E11630,Type 2 diabetes mellitus with periodontal disease,0,0
+dm,10,E11638,Type 2 diabetes mellitus with other oral complications,0,0
+dm,10,E1164,Type 2 diabetes mellitus with hypoglycemia,0,0
+dm,10,E11641,Type 2 diabetes mellitus with hypoglycemia with coma,8,8
+dm,10,E11649,Type 2 diabetes mellitus with hypoglycemia without coma,3070,3070
+dm,10,E1165,Type 2 diabetes mellitus with hyperglycemia,10248,10248
+dm,10,E1169,Type 2 diabetes mellitus with other specified complication,1420,1420
+dm,10,E118,Type 2 diabetes mellitus with unspecified complications,500,500
+dm,10,E119,Type 2 diabetes mellitus without complications,26266,26266
+dm,10,E13,Other specified diabetes mellitus,0,0
+dm,10,E130,Other specified diabetes mellitus with hyperosmolarity,0,0
+dm,10,E1300,Other specified diabetes mellitus with hyperosmolarity without nonketotic hyperglycemic-hyperosmolar coma (NKHHC),3,3
+dm,10,E1301,Other specified diabetes mellitus with hyperosmolarity with coma,0,0
+dm,10,E131,Other specified diabetes mellitus with ketoacidosis,0,0
+dm,10,E1310,Other specified diabetes mellitus with ketoacidosis without coma,169,169
+dm,10,E1311,Other specified diabetes mellitus with ketoacidosis with coma,2,2
+dm,10,E132,Other specified diabetes mellitus with kidney complications,0,0
+dm,10,E1321,Other specified diabetes mellitus with diabetic nephropathy,7,7
+dm,10,E1322,Other specified diabetes mellitus with diabetic chronic kidney disease,29,29
+dm,10,E1329,Other specified diabetes mellitus with other diabetic kidney complication,1,1
+dm,10,E133,Other specified diabetes mellitus with ophthalmic complications,0,0
+dm,10,E1331,Other specified diabetes mellitus with unspecified diabetic retinopathy,0,0
+dm,10,E13311,Other specified diabetes mellitus with unspecified diabetic retinopathy with macular edema,0,0
+dm,10,E13319,Other specified diabetes mellitus with unspecified diabetic retinopathy without macular edema,6,6
+dm,10,E1332,Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy,0,0
+dm,10,E13321,Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema,0,0
+dm,10,E133211,"Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, right eye",0,0
+dm,10,E133212,"Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, left eye",0,0
+dm,10,E133213,"Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, bilateral",0,0
+dm,10,E133219,"Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, unspecified eye",0,0
+dm,10,E13329,Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema,0,0
+dm,10,E133291,"Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, right eye",0,0
+dm,10,E133292,"Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, left eye",0,0
+dm,10,E133293,"Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, bilateral",0,0
+dm,10,E133299,"Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, unspecified eye",0,0
+dm,10,E1333,Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy,0,0
+dm,10,E13331,Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema,0,0
+dm,10,E133311,"Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, right eye",0,0
+dm,10,E133312,"Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, left eye",0,0
+dm,10,E133313,"Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, bilateral",0,0
+dm,10,E133319,"Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, unspecified eye",0,0
+dm,10,E13339,Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema,0,0
+dm,10,E133391,"Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, right eye",0,0
+dm,10,E133392,"Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, left eye",0,0
+dm,10,E133393,"Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, bilateral",0,0
+dm,10,E133399,"Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, unspecified eye",0,0
+dm,10,E1334,Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy,0,0
+dm,10,E13341,Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema,0,0
+dm,10,E133411,"Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, right eye",0,0
+dm,10,E133412,"Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, left eye",0,0
+dm,10,E133413,"Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, bilateral",0,0
+dm,10,E133419,"Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, unspecified eye",0,0
+dm,10,E13349,Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema,0,0
+dm,10,E133491,"Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, right eye",0,0
+dm,10,E133492,"Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, left eye",0,0
+dm,10,E133493,"Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, bilateral",0,0
+dm,10,E133499,"Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, unspecified eye",0,0
+dm,10,E1335,Other specified diabetes mellitus with proliferative diabetic retinopathy,0,0
+dm,10,E13351,Other specified diabetes mellitus with proliferative diabetic retinopathy with macular edema,0,0
+dm,10,E133511,"Other specified diabetes mellitus with proliferative diabetic retinopathy with macular edema, right eye",0,0
+dm,10,E133512,"Other specified diabetes mellitus with proliferative diabetic retinopathy with macular edema, left eye",0,0
+dm,10,E133513,"Other specified diabetes mellitus with proliferative diabetic retinopathy with macular edema, bilateral",0,0
+dm,10,E133519,"Other specified diabetes mellitus with proliferative diabetic retinopathy with macular edema, unspecified eye",0,0
+dm,10,E13352,Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula,0,0
+dm,10,E133521,"Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, right eye",0,0
+dm,10,E133522,"Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, left eye",0,0
+dm,10,E133523,"Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, bilateral",0,0
+dm,10,E133529,"Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, unspecified eye",0,0
+dm,10,E13353,Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula,0,0
+dm,10,E133531,"Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, right eye",0,0
+dm,10,E133532,"Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, left eye",0,0
+dm,10,E133533,"Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, bilateral",0,0
+dm,10,E133539,"Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, unspecified eye",0,0
+dm,10,E13354,Other specified diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment,0,0
+dm,10,E133541,"Other specified diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, right eye",0,0
+dm,10,E133542,"Other specified diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, left eye",0,0
+dm,10,E133543,"Other specified diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, bilateral",0,0
+dm,10,E133549,"Other specified diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, unspecified eye",0,0
+dm,10,E13355,Other specified diabetes mellitus with stable proliferative diabetic retinopathy,0,0
+dm,10,E133551,"Other specified diabetes mellitus with stable proliferative diabetic retinopathy, right eye",0,0
+dm,10,E133552,"Other specified diabetes mellitus with stable proliferative diabetic retinopathy, left eye",0,0
+dm,10,E133553,"Other specified diabetes mellitus with stable proliferative diabetic retinopathy, bilateral",0,0
+dm,10,E133559,"Other specified diabetes mellitus with stable proliferative diabetic retinopathy, unspecified eye",0,0
+dm,10,E13359,Other specified diabetes mellitus with proliferative diabetic retinopathy without macular edema,0,0
+dm,10,E133591,"Other specified diabetes mellitus with proliferative diabetic retinopathy without macular edema, right eye",0,0
+dm,10,E133592,"Other specified diabetes mellitus with proliferative diabetic retinopathy without macular edema, left eye",0,0
+dm,10,E133593,"Other specified diabetes mellitus with proliferative diabetic retinopathy without macular edema, bilateral",0,0
+dm,10,E133599,"Other specified diabetes mellitus with proliferative diabetic retinopathy without macular edema, unspecified eye",0,0
+dm,10,E1336,Other specified diabetes mellitus with diabetic cataract,0,0
+dm,10,E1337,"Other specified diabetes mellitus with diabetic macular edema, resolved following treatment",0,0
+dm,10,E1337X1,"Other specified diabetes mellitus with diabetic macular edema, resolved following treatment, right eye",0,0
+dm,10,E1337X2,"Other specified diabetes mellitus with diabetic macular edema, resolved following treatment, left eye",0,0
+dm,10,E1337X3,"Other specified diabetes mellitus with diabetic macular edema, resolved following treatment, bilateral",0,0
+dm,10,E1337X9,"Other specified diabetes mellitus with diabetic macular edema, resolved following treatment, unspecified eye",0,0
+dm,10,E1339,Other specified diabetes mellitus with other diabetic ophthalmic complication,0,0
+dm,10,E134,Other specified diabetes mellitus with neurological complications,0,0
+dm,10,E1340,"Other specified diabetes mellitus with diabetic neuropathy, unspecified",12,12
+dm,10,E1341,Other specified diabetes mellitus with diabetic mononeuropathy,0,0
+dm,10,E1342,Other specified diabetes mellitus with diabetic polyneuropathy,7,7
+dm,10,E1343,Other specified diabetes mellitus with diabetic autonomic (poly)neuropathy,9,9
+dm,10,E1344,Other specified diabetes mellitus with diabetic amyotrophy,0,0
+dm,10,E1349,Other specified diabetes mellitus with other diabetic neurological complication,0,0
+dm,10,E135,Other specified diabetes mellitus with circulatory complications,0,0
+dm,10,E1351,Other specified diabetes mellitus with diabetic peripheral angiopathy without gangrene,5,5
+dm,10,E1352,Other specified diabetes mellitus with diabetic peripheral angiopathy with gangrene,0,0
+dm,10,E1359,Other specified diabetes mellitus with other circulatory complications,1,1
+dm,10,E136,Other specified diabetes mellitus with other specified complications,0,0
+dm,10,E1361,Other specified diabetes mellitus with diabetic arthropathy,0,0
+dm,10,E13610,Other specified diabetes mellitus with diabetic neuropathic arthropathy,0,0
+dm,10,E13618,Other specified diabetes mellitus with other diabetic arthropathy,0,0
+dm,10,E1362,Other specified diabetes mellitus with skin complications,0,0
+dm,10,E13620,Other specified diabetes mellitus with diabetic dermatitis,0,0
+dm,10,E13621,Other specified diabetes mellitus with foot ulcer,4,4
+dm,10,E13622,Other specified diabetes mellitus with other skin ulcer,1,1
+dm,10,E13628,Other specified diabetes mellitus with other skin complications,0,0
+dm,10,E1363,Other specified diabetes mellitus with oral complications,0,0
+dm,10,E13630,Other specified diabetes mellitus with periodontal disease,0,0
+dm,10,E13638,Other specified diabetes mellitus with other oral complications,0,0
+dm,10,E1364,Other specified diabetes mellitus with hypoglycemia,0,0
+dm,10,E13641,Other specified diabetes mellitus with hypoglycemia with coma,0,0
+dm,10,E13649,Other specified diabetes mellitus with hypoglycemia without coma,34,34
+dm,10,E1365,Other specified diabetes mellitus with hyperglycemia,44,44
+dm,10,E1369,Other specified diabetes mellitus with other specified complication,10,10
+dm,10,E138,Other specified diabetes mellitus with unspecified complications,1,1
+dm,10,E139,Other specified diabetes mellitus without complications,84,84
+copd,9,4910,Simple chronic bronchitis,8,8
+copd,9,4911,Mucopurulent chronic bronchitis,1,1
+copd,9,49120,Obstructive chronic bronchitis without exacerbation,211,211
+copd,9,49121,Obstructive chronic bronchitis with (acute) exacerbation,2833,2833
+copd,9,49122,Obstructive chronic bronchitis with acute bronchitis,246,246
+copd,9,4918,Other chronic bronchitis,34,34
+copd,9,4919,Unspecified chronic bronchitis,158,158
+copd,9,4920,Emphysematous bleb,126,126
+copd,9,4928,Other emphysema,1994,1994
+copd,9,496,"Chronic airway obstruction, not elsewhere classified",14465,14465
+copd,10,J41,Simple and mucopurulent chronic bronchitis,0,0
+copd,10,J410,Simple chronic bronchitis,20,20
+copd,10,J411,Mucopurulent chronic bronchitis,1,1
+copd,10,J418,Mixed simple and mucopurulent chronic bronchitis,0,0
+copd,10,J42,Unspecified chronic bronchitis,202,202
+copd,10,J43,Emphysema,0,0
+copd,10,J430,Unilateral pulmonary emphysema [MacLeod's syndrome],15,15
+copd,10,J431,Panlobular emphysema,19,19
+copd,10,J432,Centrilobular emphysema,216,216
+copd,10,J438,Other emphysema,55,55
+copd,10,J439,"Emphysema, unspecified",2263,2263
+copd,10,J44,Other chronic obstructive pulmonary disease,1,1
+copd,10,J440,Chronic obstructive pulmonary disease with (acute) lower respiratory infection,1252,1252
+copd,10,J441,Chronic obstructive pulmonary disease with (acute) exacerbation,3117,3117
+copd,10,J449,"Chronic obstructive pulmonary disease, unspecified",18025,18023
+copd,10,J47,Bronchiectasis,0,0
+copd,10,J470,Bronchiectasis with acute lower respiratory infection,156,156
+copd,10,J471,Bronchiectasis with (acute) exacerbation,114,114
+copd,10,J479,"Bronchiectasis, uncomplicated",808,808
+ami,9,41000,"Acute myocardial infarction of anterolateral wall, episode of care unspecified",0,0
+ami,9,41001,"Acute myocardial infarction of anterolateral wall, initial episode of care",113,113
+ami,9,41002,"Acute myocardial infarction of anterolateral wall, subsequent episode of care",10,10
+ami,9,41010,"Acute myocardial infarction of other anterior wall, episode of care unspecified",3,3
+ami,9,41011,"Acute myocardial infarction of other anterior wall, initial episode of care",349,349
+ami,9,41012,"Acute myocardial infarction of other anterior wall, subsequent episode of care",52,52
+ami,9,41020,"Acute myocardial infarction of inferolateral wall, episode of care unspecified",0,0
+ami,9,41021,"Acute myocardial infarction of inferolateral wall, initial episode of care",106,106
+ami,9,41022,"Acute myocardial infarction of inferolateral wall, subsequent episode of care",12,12
+ami,9,41030,"Acute myocardial infarction of inferoposterior wall, episode of care unspecified",0,0
+ami,9,41031,"Acute myocardial infarction of inferoposterior wall, initial episode of care",93,93
+ami,9,41032,"Acute myocardial infarction of inferoposterior wall, subsequent episode of care",3,3
+ami,9,41040,"Acute myocardial infarction of other inferior wall, episode of care unspecified",3,3
+ami,9,41041,"Acute myocardial infarction of other inferior wall, initial episode of care",421,421
+ami,9,41042,"Acute myocardial infarction of other inferior wall, subsequent episode of care",55,55
+ami,9,41050,"Acute myocardial infarction of other lateral wall, episode of care unspecified",0,0
+ami,9,41051,"Acute myocardial infarction of other lateral wall, initial episode of care",43,43
+ami,9,41052,"Acute myocardial infarction of other lateral wall, subsequent episode of care",1,1
+ami,9,41060,"True posterior wall infarction, episode of care unspecified",0,0
+ami,9,41061,"True posterior wall infarction, initial episode of care",31,31
+ami,9,41062,"True posterior wall infarction, subsequent episode of care",2,2
+ami,9,41070,"Subendocardial infarction, episode of care unspecified",6,6
+ami,9,41071,"Subendocardial infarction, initial episode of care",4261,4260
+ami,9,41072,"Subendocardial infarction, subsequent episode of care",760,760
+ami,9,41080,"Acute myocardial infarction of other specified sites, episode of care unspecified",0,0
+ami,9,41081,"Acute myocardial infarction of other specified sites, initial episode of care",36,36
+ami,9,41082,"Acute myocardial infarction of other specified sites, subsequent episode of care",15,15
+ami,9,41090,"Acute myocardial infarction of unspecified site, episode of care unspecified",3,3
+ami,9,41091,"Acute myocardial infarction of unspecified site, initial episode of care",265,265
+ami,9,41092,"Acute myocardial infarction of unspecified site, subsequent episode of care",151,151
+ami,10,I21,Acute myocardial infarction,0,0
+ami,10,I210,ST elevation (STEMI) myocardial infarction of anterior wall,0,0
+ami,10,I2101,ST elevation (STEMI) myocardial infarction involving left main coronary artery,18,18
+ami,10,I2102,ST elevation (STEMI) myocardial infarction involving left anterior descending coronary artery,123,123
+ami,10,I2109,ST elevation (STEMI) myocardial infarction involving other coronary artery of anterior wall,311,311
+ami,10,I211,ST elevation (STEMI) myocardial infarction of inferior wall,0,0
+ami,10,I2111,ST elevation (STEMI) myocardial infarction involving right coronary artery,143,143
+ami,10,I2119,ST elevation (STEMI) myocardial infarction involving other coronary artery of inferior wall,410,410
+ami,10,I212,ST elevation (STEMI) myocardial infarction of other sites,0,0
+ami,10,I2121,ST elevation (STEMI) myocardial infarction involving left circumflex coronary artery,41,41
+ami,10,I2129,ST elevation (STEMI) myocardial infarction involving other sites,78,78
+ami,10,I213,ST elevation (STEMI) myocardial infarction of unspecified site,244,244
+ami,10,I214,Non-ST elevation (NSTEMI) myocardial infarction,5253,5253
+ami,10,I219,"Acute myocardial infarction, unspecified",26,26
+ami,10,I21A,Other type of myocardial infarction,0,0
+ami,10,I21A1,Myocardial infarction type 2,3217,3217
+ami,10,I21A9,Other myocardial infarction type,47,47
+ami,10,I22,Subsequent ST elevation (STEMI) and non-ST elevation (NSTEMI) myocardial infarction,0,0
+ami,10,I220,Subsequent ST elevation (STEMI) myocardial infarction of anterior wall,6,6
+ami,10,I221,Subsequent ST elevation (STEMI) myocardial infarction of inferior wall,11,11
+ami,10,I222,Subsequent non-ST elevation (NSTEMI) myocardial infarction,92,92
+ami,10,I228,Subsequent ST elevation (STEMI) myocardial infarction of other sites,6,6
+ami,10,I229,Subsequent ST elevation (STEMI) myocardial infarction of unspecified site,9,9
+afib,9,42731,Atrial fibrillation,37070,37063
+afib,10,I48,Atrial fibrillation and flutter,0,0
+afib,10,I480,Paroxysmal atrial fibrillation,13399,13399
+afib,10,I481,Persistent atrial fibrillation,1097,1097
+afib,10,I4811,Longstanding persistent atrial fibrillation,101,101
+afib,10,I4819,Other persistent atrial fibrillation,1404,1404
+afib,10,I482,Chronic atrial fibrillation,2643,2643
+afib,10,I4820,"Chronic atrial fibrillation, unspecified",1348,1348
+afib,10,I4821,Permanent atrial fibrillation,803,803
+afib,10,I483,Typical atrial flutter,397,397
+afib,10,I484,Atypical atrial flutter,296,296
+afib,10,I489,Unspecified atrial fibrillation and atrial flutter,0,0
+afib,10,I4891,Unspecified atrial fibrillation,21022,21022
+afib,10,I4892,Unspecified atrial flutter,3888,3888
+ckd,9,5851,"Chronic kidney disease, Stage I",102,102
+ckd,9,5852,"Chronic kidney disease, Stage II (mild)",1155,1155
+ckd,9,5853,"Chronic kidney disease, Stage III (moderate)",7322,7321
+ckd,9,5854,"Chronic kidney disease, Stage IV (severe)",2990,2988
+ckd,9,5855,"Chronic kidney disease, Stage V",732,732
+ckd,9,5856,End stage renal disease,9387,9384
+ckd,9,5859,"Chronic kidney disease, unspecified",17872,17872
+ckd,10,N18,Chronic kidney disease (CKD),0,0
+ckd,10,N181,"Chronic kidney disease, stage 1",178,178
+ckd,10,N182,"Chronic kidney disease, stage 2 (mild)",1681,1681
+ckd,10,N183,"Chronic kidney disease, stage 3 (moderate)",8797,8797
+ckd,10,N1830,"Chronic kidney disease, stage 3 unspecified",3872,3872
+ckd,10,N1831,"Chronic kidney disease, stage 3a",253,253
+ckd,10,N1832,"Chronic kidney disease, stage 3b",390,390
+ckd,10,N184,"Chronic kidney disease, stage 4 (severe)",3811,3811
+ckd,10,N185,"Chronic kidney disease, stage 5",952,952
+ckd,10,N186,End stage renal disease,8358,8358
+ckd,10,N189,"Chronic kidney disease, unspecified",15380,15379
+sepsis,9,0380,Streptococcal septicemia,635,635
+sepsis,9,03810,"Staphylococcal septicemia, unspecified",31,31
+sepsis,9,03811,Methicillin susceptible Staphylococcus aureus septicemia,490,490
+sepsis,9,03812,Methicillin resistant Staphylococcus aureus septicemia,297,297
+sepsis,9,03819,Other staphylococcal septicemia,166,166
+sepsis,9,0382,Pneumococcal septicemia [Streptococcus pneumoniae septicemia],106,106
+sepsis,9,0383,Septicemia due to anaerobes,132,132
+sepsis,9,03840,"Septicemia due to gram-negative organism, unspecified",96,96
+sepsis,9,03841,Septicemia due to hemophilus influenzae [H. influenzae],8,8
+sepsis,9,03842,Septicemia due to escherichia coli [E. coli],1007,1007
+sepsis,9,03843,Septicemia due to pseudomonas,178,178
+sepsis,9,03844,Septicemia due to serratia,51,51
+sepsis,9,03849,Other septicemia due to gram-negative organisms,627,627
+sepsis,9,0388,Other specified septicemias,181,181
+sepsis,9,0389,Unspecified septicemia,4773,4773
+sepsis,9,99591,Sepsis,2953,2953
+sepsis,9,99592,Severe sepsis,5257,5257
+sepsis,10,A40,Streptococcal sepsis,0,0
+sepsis,10,A400,"Sepsis due to streptococcus, group A",60,60
+sepsis,10,A401,"Sepsis due to streptococcus, group B",125,125
+sepsis,10,A403,Sepsis due to Streptococcus pneumoniae,67,67
+sepsis,10,A408,Other streptococcal sepsis,240,240
+sepsis,10,A409,"Streptococcal sepsis, unspecified",24,24
+sepsis,10,A41,Other sepsis,0,0
+sepsis,10,A410,Sepsis due to Staphylococcus aureus,0,0
+sepsis,10,A4101,Sepsis due to Methicillin susceptible Staphylococcus aureus,641,641
+sepsis,10,A4102,Sepsis due to Methicillin resistant Staphylococcus aureus,334,334
+sepsis,10,A411,Sepsis due to other specified staphylococcus,224,224
+sepsis,10,A412,Sepsis due to unspecified staphylococcus,14,14
+sepsis,10,A413,Sepsis due to Hemophilus influenzae,20,20
+sepsis,10,A414,Sepsis due to anaerobes,99,99
+sepsis,10,A415,Sepsis due to other Gram-negative organisms,0,0
+sepsis,10,A4150,"Gram-negative sepsis, unspecified",178,178
+sepsis,10,A4151,Sepsis due to Escherichia coli [E. coli],1413,1413
+sepsis,10,A4152,Sepsis due to Pseudomonas,249,249
+sepsis,10,A4153,Sepsis due to Serratia,65,65
+sepsis,10,A4159,Other Gram-negative sepsis,558,558
+sepsis,10,A418,Other specified sepsis,0,0
+sepsis,10,A4181,Sepsis due to Enterococcus,539,539
+sepsis,10,A4189,Other specified sepsis,1338,1338
+sepsis,10,A419,"Sepsis, unspecified organism",7770,7770
+sepsis,10,R652,Severe sepsis,0,0
+sepsis,10,R6520,Severe sepsis without septic shock,1948,1948
+sepsis,10,R6521,Severe sepsis with septic shock,5599,5599
+i_stroke,9,43300,Occlusion and stenosis of basilar artery without mention of cerebral infarction,53,53
+i_stroke,9,43301,Occlusion and stenosis of basilar artery with cerebral infarction,49,49
+i_stroke,9,43310,Occlusion and stenosis of carotid artery without mention of cerebral infarction,2892,2892
+i_stroke,9,43311,Occlusion and stenosis of carotid artery with cerebral infarction,319,319
+i_stroke,9,43320,Occlusion and stenosis of vertebral artery without mention of cerebral infarction,168,168
+i_stroke,9,43321,Occlusion and stenosis of vertebral artery with cerebral infarction,71,71
+i_stroke,9,43330,Occlusion and stenosis of multiple and bilateral precerebral arteries without mention of cerebral infarction,894,894
+i_stroke,9,43331,Occlusion and stenosis of multiple and bilateral precerebral arteries with cerebral infarction,96,96
+i_stroke,9,43380,Occlusion and stenosis of other specified precerebral artery without mention of cerebral infarction,19,19
+i_stroke,9,43381,Occlusion and stenosis of other specified precerebral artery with cerebral infarction,16,16
+i_stroke,9,43390,Occlusion and stenosis of unspecified precerebral artery without mention of cerebral infarction,4,4
+i_stroke,9,43391,Occlusion and stenosis of unspecified precerebral artery with cerebral infarction,2,2
+i_stroke,9,43400,Cerebral thrombosis without mention of cerebral infarction,16,16
+i_stroke,9,43401,Cerebral thrombosis with cerebral infarction,113,113
+i_stroke,9,43410,Cerebral embolism without mention of cerebral infarction,26,26
+i_stroke,9,43411,Cerebral embolism with cerebral infarction,1599,1599
+i_stroke,9,43490,"Cerebral artery occlusion, unspecified without mention of cerebral infarction",70,70
+i_stroke,9,43491,"Cerebral artery occlusion, unspecified with cerebral infarction",1887,1886
+i_stroke,9,436,"Acute, but ill-defined, cerebrovascular disease",3,3
+i_stroke,10,I63,Cerebral infarction,0,0
+i_stroke,10,I630,Cerebral infarction due to thrombosis of precerebral arteries,0,0
+i_stroke,10,I6300,Cerebral infarction due to thrombosis of unspecified precerebral artery,3,3
+i_stroke,10,I6301,Cerebral infarction due to thrombosis of vertebral artery,0,0
+i_stroke,10,I63011,Cerebral infarction due to thrombosis of right vertebral artery,4,4
+i_stroke,10,I63012,Cerebral infarction due to thrombosis of left vertebral artery,12,12
+i_stroke,10,I63013,Cerebral infarction due to thrombosis of bilateral vertebral arteries,3,3
+i_stroke,10,I63019,Cerebral infarction due to thrombosis of unspecified vertebral artery,0,0
+i_stroke,10,I6302,Cerebral infarction due to thrombosis of basilar artery,39,39
+i_stroke,10,I6303,Cerebral infarction due to thrombosis of carotid artery,0,0
+i_stroke,10,I63031,Cerebral infarction due to thrombosis of right carotid artery,33,33
+i_stroke,10,I63032,Cerebral infarction due to thrombosis of left carotid artery,36,36
+i_stroke,10,I63033,Cerebral infarction due to thrombosis of bilateral carotid arteries,0,0
+i_stroke,10,I63039,Cerebral infarction due to thrombosis of unspecified carotid artery,1,1
+i_stroke,10,I6309,Cerebral infarction due to thrombosis of other precerebral artery,4,4
+i_stroke,10,I631,Cerebral infarction due to embolism of precerebral arteries,0,0
+i_stroke,10,I6310,Cerebral infarction due to embolism of unspecified precerebral artery,67,67
+i_stroke,10,I6311,Cerebral infarction due to embolism of vertebral artery,0,0
+i_stroke,10,I63111,Cerebral infarction due to embolism of right vertebral artery,8,8
+i_stroke,10,I63112,Cerebral infarction due to embolism of left vertebral artery,14,14
+i_stroke,10,I63113,Cerebral infarction due to embolism of bilateral vertebral arteries,4,4
+i_stroke,10,I63119,Cerebral infarction due to embolism of unspecified vertebral artery,1,1
+i_stroke,10,I6312,Cerebral infarction due to embolism of basilar artery,29,29
+i_stroke,10,I6313,Cerebral infarction due to embolism of carotid artery,0,0
+i_stroke,10,I63131,Cerebral infarction due to embolism of right carotid artery,84,84
+i_stroke,10,I63132,Cerebral infarction due to embolism of left carotid artery,84,84
+i_stroke,10,I63133,Cerebral infarction due to embolism of bilateral carotid arteries,14,14
+i_stroke,10,I63139,Cerebral infarction due to embolism of unspecified carotid artery,2,2
+i_stroke,10,I6319,Cerebral infarction due to embolism of other precerebral artery,49,49
+i_stroke,10,I632,Cerebral infarction due to unspecified occlusion or stenosis of precerebral arteries,0,0
+i_stroke,10,I6320,Cerebral infarction due to unspecified occlusion or stenosis of unspecified precerebral arteries,2,2
+i_stroke,10,I6321,Cerebral infarction due to unspecified occlusion or stenosis of vertebral arteries,0,0
+i_stroke,10,I63211,Cerebral infarction due to unspecified occlusion or stenosis of right vertebral artery,19,19
+i_stroke,10,I63212,Cerebral infarction due to unspecified occlusion or stenosis of left vertebral artery,23,23
+i_stroke,10,I63213,Cerebral infarction due to unspecified occlusion or stenosis of bilateral vertebral arteries,4,4
+i_stroke,10,I63219,Cerebral infarction due to unspecified occlusion or stenosis of unspecified vertebral artery,2,2
+i_stroke,10,I6322,Cerebral infarction due to unspecified occlusion or stenosis of basilar artery,19,19
+i_stroke,10,I6323,Cerebral infarction due to unspecified occlusion or stenosis of carotid arteries,0,0
+i_stroke,10,I63231,Cerebral infarction due to unspecified occlusion or stenosis of right carotid arteries,88,88
+i_stroke,10,I63232,Cerebral infarction due to unspecified occlusion or stenosis of left carotid arteries,74,74
+i_stroke,10,I63233,Cerebral infarction due to unspecified occlusion or stenosis of bilateral carotid arteries,16,16
+i_stroke,10,I63239,Cerebral infarction due to unspecified occlusion or stenosis of unspecified carotid artery,2,2
+i_stroke,10,I6329,Cerebral infarction due to unspecified occlusion or stenosis of other precerebral arteries,22,22
+i_stroke,10,I633,Cerebral infarction due to thrombosis of cerebral arteries,0,0
+i_stroke,10,I6330,Cerebral infarction due to thrombosis of unspecified cerebral artery,11,11
+i_stroke,10,I6331,Cerebral infarction due to thrombosis of middle cerebral artery,0,0
+i_stroke,10,I63311,Cerebral infarction due to thrombosis of right middle cerebral artery,76,76
+i_stroke,10,I63312,Cerebral infarction due to thrombosis of left middle cerebral artery,79,79
+i_stroke,10,I63313,Cerebral infarction due to thrombosis of bilateral middle cerebral arteries,1,1
+i_stroke,10,I63319,Cerebral infarction due to thrombosis of unspecified middle cerebral artery,1,1
+i_stroke,10,I6332,Cerebral infarction due to thrombosis of anterior cerebral artery,0,0
+i_stroke,10,I63321,Cerebral infarction due to thrombosis of right anterior cerebral artery,4,4
+i_stroke,10,I63322,Cerebral infarction due to thrombosis of left anterior cerebral artery,3,3
+i_stroke,10,I63323,Cerebral infarction due to thrombosis of bilateral anterior cerebral arteries,0,0
+i_stroke,10,I63329,Cerebral infarction due to thrombosis of unspecified anterior cerebral artery,0,0
+i_stroke,10,I6333,Cerebral infarction due to thrombosis of posterior cerebral artery,0,0
+i_stroke,10,I63331,Cerebral infarction due to thrombosis of right posterior cerebral artery,12,12
+i_stroke,10,I63332,Cerebral infarction due to thrombosis of left posterior cerebral artery,4,4
+i_stroke,10,I63333,Cerebral infarction due to thrombosis of bilateral posterior cerebral arteries,2,2
+i_stroke,10,I63339,Cerebral infarction due to thrombosis of unspecified posterior cerebral artery,0,0
+i_stroke,10,I6334,Cerebral infarction due to thrombosis of cerebellar artery,0,0
+i_stroke,10,I63341,Cerebral infarction due to thrombosis of right cerebellar artery,5,5
+i_stroke,10,I63342,Cerebral infarction due to thrombosis of left cerebellar artery,1,1
+i_stroke,10,I63343,Cerebral infarction due to thrombosis of bilateral cerebellar arteries,1,1
+i_stroke,10,I63349,Cerebral infarction due to thrombosis of unspecified cerebellar artery,2,2
+i_stroke,10,I6339,Cerebral infarction due to thrombosis of other cerebral artery,10,10
+i_stroke,10,I634,Cerebral infarction due to embolism of cerebral arteries,0,0
+i_stroke,10,I6340,Cerebral infarction due to embolism of unspecified cerebral artery,539,539
+i_stroke,10,I6341,Cerebral infarction due to embolism of middle cerebral artery,0,0
+i_stroke,10,I63411,Cerebral infarction due to embolism of right middle cerebral artery,469,469
+i_stroke,10,I63412,Cerebral infarction due to embolism of left middle cerebral artery,559,559
+i_stroke,10,I63413,Cerebral infarction due to embolism of bilateral middle cerebral arteries,16,16
+i_stroke,10,I63419,Cerebral infarction due to embolism of unspecified middle cerebral artery,9,9
+i_stroke,10,I6342,Cerebral infarction due to embolism of anterior cerebral artery,0,0
+i_stroke,10,I63421,Cerebral infarction due to embolism of right anterior cerebral artery,40,40
+i_stroke,10,I63422,Cerebral infarction due to embolism of left anterior cerebral artery,50,50
+i_stroke,10,I63423,Cerebral infarction due to embolism of bilateral anterior cerebral arteries,9,9
+i_stroke,10,I63429,Cerebral infarction due to embolism of unspecified anterior cerebral artery,3,3
+i_stroke,10,I6343,Cerebral infarction due to embolism of posterior cerebral artery,0,0
+i_stroke,10,I63431,Cerebral infarction due to embolism of right posterior cerebral artery,93,93
+i_stroke,10,I63432,Cerebral infarction due to embolism of left posterior cerebral artery,118,118
+i_stroke,10,I63433,Cerebral infarction due to embolism of bilateral posterior cerebral arteries,23,23
+i_stroke,10,I63439,Cerebral infarction due to embolism of unspecified posterior cerebral artery,12,12
+i_stroke,10,I6344,Cerebral infarction due to embolism of cerebellar artery,0,0
+i_stroke,10,I63441,Cerebral infarction due to embolism of right cerebellar artery,87,87
+i_stroke,10,I63442,Cerebral infarction due to embolism of left cerebellar artery,91,91
+i_stroke,10,I63443,Cerebral infarction due to embolism of bilateral cerebellar arteries,72,72
+i_stroke,10,I63449,Cerebral infarction due to embolism of unspecified cerebellar artery,20,20
+i_stroke,10,I6349,Cerebral infarction due to embolism of other cerebral artery,125,125
+i_stroke,10,I635,Cerebral infarction due to unspecified occlusion or stenosis of cerebral arteries,0,0
+i_stroke,10,I6350,Cerebral infarction due to unspecified occlusion or stenosis of unspecified cerebral artery,21,21
+i_stroke,10,I6351,Cerebral infarction due to unspecified occlusion or stenosis of middle cerebral artery,0,0
+i_stroke,10,I63511,Cerebral infarction due to unspecified occlusion or stenosis of right middle cerebral artery,123,123
+i_stroke,10,I63512,Cerebral infarction due to unspecified occlusion or stenosis of left middle cerebral artery,128,128
+i_stroke,10,I63513,Cerebral infarction due to unspecified occlusion or stenosis of bilateral middle cerebral arteries,7,7
+i_stroke,10,I63519,Cerebral infarction due to unspecified occlusion or stenosis of unspecified middle cerebral artery,0,0
+i_stroke,10,I6352,Cerebral infarction due to unspecified occlusion or stenosis of anterior cerebral artery,0,0
+i_stroke,10,I63521,Cerebral infarction due to unspecified occlusion or stenosis of right anterior cerebral artery,20,20
+i_stroke,10,I63522,Cerebral infarction due to unspecified occlusion or stenosis of left anterior cerebral artery,23,23
+i_stroke,10,I63523,Cerebral infarction due to unspecified occlusion or stenosis of bilateral anterior cerebral arteries,6,6
+i_stroke,10,I63529,Cerebral infarction due to unspecified occlusion or stenosis of unspecified anterior cerebral artery,1,1
+i_stroke,10,I6353,Cerebral infarction due to unspecified occlusion or stenosis of posterior cerebral artery,0,0
+i_stroke,10,I63531,Cerebral infarction due to unspecified occlusion or stenosis of right posterior cerebral artery,33,33
+i_stroke,10,I63532,Cerebral infarction due to unspecified occlusion or stenosis of left posterior cerebral artery,35,35
+i_stroke,10,I63533,Cerebral infarction due to unspecified occlusion or stenosis of bilateral posterior cerebral arteries,4,4
+i_stroke,10,I63539,Cerebral infarction due to unspecified occlusion or stenosis of unspecified posterior cerebral artery,2,2
+i_stroke,10,I6354,Cerebral infarction due to unspecified occlusion or stenosis of cerebellar artery,0,0
+i_stroke,10,I63541,Cerebral infarction due to unspecified occlusion or stenosis of right cerebellar artery,18,18
+i_stroke,10,I63542,Cerebral infarction due to unspecified occlusion or stenosis of left cerebellar artery,15,15
+i_stroke,10,I63543,Cerebral infarction due to unspecified occlusion or stenosis of bilateral cerebellar arteries,8,8
+i_stroke,10,I63549,Cerebral infarction due to unspecified occlusion or stenosis of unspecified cerebellar artery,3,3
+i_stroke,10,I6359,Cerebral infarction due to unspecified occlusion or stenosis of other cerebral artery,12,12
+i_stroke,10,I636,"Cerebral infarction due to cerebral venous thrombosis, nonpyogenic",14,14
+i_stroke,10,I638,Other cerebral infarction,238,238
+i_stroke,10,I6381,Other cerebral infarction due to occlusion or stenosis of small artery,124,124
+i_stroke,10,I6389,Other cerebral infarction,385,385
+i_stroke,10,I639,"Cerebral infarction, unspecified",1078,1078
+htn,9,4010,Malignant essential hypertension,397,397
+htn,9,4011,Benign essential hypertension,3658,3658
+htn,9,4019,Unspecified essential hypertension,102368,102362
+htn,10,I10,Essential (primary) hypertension,83775,83773
+asthma,9,49300,"Extrinsic asthma, unspecified",376,376
+asthma,9,49301,Extrinsic asthma with status asthmaticus,4,4
+asthma,9,49302,Extrinsic asthma with (acute) exacerbation,74,74
+asthma,9,49310,"Intrinsic asthma, unspecified",4,4
+asthma,9,49311,Intrinsic asthma with status asthmaticus,0,0
+asthma,9,49312,Intrinsic asthma with (acute) exacerbation,4,4
+asthma,9,49320,"Chronic obstructive asthma, unspecified",3586,3586
+asthma,9,49321,Chronic obstructive asthma with status asthmaticus,10,10
+asthma,9,49322,Chronic obstructive asthma with (acute) exacerbation,1235,1235
+asthma,9,49381,Exercise induced bronchospasm,133,133
+asthma,9,49382,Cough variant asthma,20,20
+asthma,9,49390,"Asthma, unspecified type, unspecified",19703,19702
+asthma,9,49391,"Asthma, unspecified type, with status asthmaticus",35,35
+asthma,9,49392,"Asthma, unspecified type, with (acute) exacerbation",1488,1487
+asthma,10,J45,Asthma,0,0
+asthma,10,J452,Mild intermittent asthma,0,0
+asthma,10,J4520,"Mild intermittent asthma, uncomplicated",743,743
+asthma,10,J4521,Mild intermittent asthma with (acute) exacerbation,48,48
+asthma,10,J4522,Mild intermittent asthma with status asthmaticus,1,1
+asthma,10,J453,Mild persistent asthma,0,0
+asthma,10,J4530,"Mild persistent asthma, uncomplicated",118,118
+asthma,10,J4531,Mild persistent asthma with (acute) exacerbation,14,14
+asthma,10,J4532,Mild persistent asthma with status asthmaticus,0,0
+asthma,10,J454,Moderate persistent asthma,0,0
+asthma,10,J4540,"Moderate persistent asthma, uncomplicated",135,135
+asthma,10,J4541,Moderate persistent asthma with (acute) exacerbation,59,59
+asthma,10,J4542,Moderate persistent asthma with status asthmaticus,1,1
+asthma,10,J455,Severe persistent asthma,0,0
+asthma,10,J4550,"Severe persistent asthma, uncomplicated",108,108
+asthma,10,J4551,Severe persistent asthma with (acute) exacerbation,102,102
+asthma,10,J4552,Severe persistent asthma with status asthmaticus,6,6
+asthma,10,J459,Other and unspecified asthma,0,0
+asthma,10,J4590,Unspecified asthma,0,0
+asthma,10,J45901,Unspecified asthma with (acute) exacerbation,1255,1255
+asthma,10,J45902,Unspecified asthma with status asthmaticus,21,21
+asthma,10,J45909,"Unspecified asthma, uncomplicated",20679,20677
+asthma,10,J4599,Other asthma,0,0
+asthma,10,J45990,Exercise induced bronchospasm,195,195
+asthma,10,J45991,Cough variant asthma,42,42
+asthma,10,J45998,Other asthma,129,129
+pneumonia,9,4800,Pneumonia due to adenovirus,2,2
+pneumonia,9,4801,Pneumonia due to respiratory syncytial virus,51,51
+pneumonia,9,4802,Pneumonia due to parainfluenza virus,30,30
+pneumonia,9,4803,Pneumonia due to SARS-associated coronavirus,0,0
+pneumonia,9,4808,Pneumonia due to other virus not elsewhere classified,10,10
+pneumonia,9,4809,"Viral pneumonia, unspecified",88,88
+pneumonia,9,481,Pneumococcal pneumonia [Streptococcus pneumoniae pneumonia],186,186
+pneumonia,9,4820,Pneumonia due to Klebsiella pneumoniae,160,160
+pneumonia,9,4821,Pneumonia due to Pseudomonas,364,364
+pneumonia,9,4822,Pneumonia due to Hemophilus influenzae [H. influenzae],102,102
+pneumonia,9,48230,"Pneumonia due to Streptococcus, unspecified",21,21
+pneumonia,9,48231,"Pneumonia due to Streptococcus, group A",3,3
+pneumonia,9,48232,"Pneumonia due to Streptococcus, group B",7,7
+pneumonia,9,48239,Pneumonia due to other Streptococcus,27,27
+pneumonia,9,48240,"Pneumonia due to Staphylococcus, unspecified",17,17
+pneumonia,9,48241,Methicillin susceptible pneumonia due to Staphylococcus aureus,333,333
+pneumonia,9,48242,Methicillin resistant pneumonia due to Staphylococcus aureus,344,344
+pneumonia,9,48249,Other Staphylococcus pneumonia,16,16
+pneumonia,9,48281,Pneumonia due to anaerobes,8,8
+pneumonia,9,48282,Pneumonia due to escherichia coli [E. coli],89,89
+pneumonia,9,48283,Pneumonia due to other gram-negative bacteria,219,219
+pneumonia,9,48284,Pneumonia due to Legionnaires' disease,67,67
+pneumonia,9,48289,Pneumonia due to other specified bacteria,8,8
+pneumonia,9,4829,"Bacterial pneumonia, unspecified",1085,1085
+pneumonia,9,4830,Pneumonia due to mycoplasma pneumoniae,17,17
+pneumonia,9,4831,Pneumonia due to chlamydia,0,0
+pneumonia,9,4838,Pneumonia due to other specified organism,21,21
+pneumonia,9,4841,Pneumonia in cytomegalic inclusion disease,21,21
+pneumonia,9,4843,Pneumonia in whooping cough,1,1
+pneumonia,9,4845,Pneumonia in anthrax,0,0
+pneumonia,9,4846,Pneumonia in aspergillosis,124,124
+pneumonia,9,4847,Pneumonia in other systemic mycoses,76,76
+pneumonia,9,4848,Pneumonia in other infectious diseases classified elsewhere,12,12
+pneumonia,9,485,"Bronchopneumonia, organism unspecified",51,51
+pneumonia,9,486,"Pneumonia, organism unspecified",11173,11171
+pneumonia,10,J12,"Viral pneumonia, not elsewhere classified",0,0
+pneumonia,10,J120,Adenoviral pneumonia,5,5
+pneumonia,10,J121,Respiratory syncytial virus pneumonia,43,43
+pneumonia,10,J122,Parainfluenza virus pneumonia,29,29
+pneumonia,10,J123,Human metapneumovirus pneumonia,14,14
+pneumonia,10,J128,Other viral pneumonia,0,0
+pneumonia,10,J1281,Pneumonia due to SARS-associated coronavirus,1,1
+pneumonia,10,J1282,Pneumonia due to coronavirus disease 2019,1102,1102
+pneumonia,10,J1289,Other viral pneumonia,1004,1004
+pneumonia,10,J129,"Viral pneumonia, unspecified",106,106
+pneumonia,10,J13,Pneumonia due to Streptococcus pneumoniae,169,169
+pneumonia,10,J14,Pneumonia due to Hemophilus influenzae,119,119
+pneumonia,10,J15,"Bacterial pneumonia, not elsewhere classified",0,0
+pneumonia,10,J150,Pneumonia due to Klebsiella pneumoniae,167,167
+pneumonia,10,J151,Pneumonia due to Pseudomonas,305,305
+pneumonia,10,J152,Pneumonia due to staphylococcus,0,0
+pneumonia,10,J1520,"Pneumonia due to staphylococcus, unspecified",12,12
+pneumonia,10,J1521,Pneumonia due to staphylococcus aureus,0,0
+pneumonia,10,J15211,Pneumonia due to Methicillin susceptible Staphylococcus aureus,347,347
+pneumonia,10,J15212,Pneumonia due to Methicillin resistant Staphylococcus aureus,226,226
+pneumonia,10,J1529,Pneumonia due to other staphylococcus,22,22
+pneumonia,10,J153,"Pneumonia due to streptococcus, group B",16,16
+pneumonia,10,J154,Pneumonia due to other streptococci,44,44
+pneumonia,10,J155,Pneumonia due to Escherichia coli,104,104
+pneumonia,10,J156,Pneumonia due to other Gram-negative bacteria,292,292
+pneumonia,10,J157,Pneumonia due to Mycoplasma pneumoniae,12,12
+pneumonia,10,J158,Pneumonia due to other specified bacteria,119,119
+pneumonia,10,J159,Unspecified bacterial pneumonia,1333,1333
+pneumonia,10,J16,"Pneumonia due to other infectious organisms, not elsewhere classified",0,0
+pneumonia,10,J160,Chlamydial pneumonia,2,2
+pneumonia,10,J168,Pneumonia due to other specified infectious organisms,56,56
+pneumonia,10,J17,Pneumonia in diseases classified elsewhere,5,5
+pneumonia,10,J18,"Pneumonia, unspecified organism",0,0
+pneumonia,10,J180,"Bronchopneumonia, unspecified organism",35,35
+pneumonia,10,J181,"Lobar pneumonia, unspecified organism",138,138
+pneumonia,10,J182,"Hypostatic pneumonia, unspecified organism",1,1
+pneumonia,10,J188,"Other pneumonia, unspecified organism",338,338
+pneumonia,10,J189,"Pneumonia, unspecified organism",9415,9415
+aki,9,5845,Acute kidney failure with lesion of tubular necrosis,3337,3337
+aki,9,5846,Acute kidney failure with lesion of renal cortical necrosis,0,0
+aki,9,5847,Acute kidney failure with lesion of renal medullary [papillary] necrosis,5,5
+aki,9,5848,Acute kidney failure with other specified pathological lesion in kidney,121,121
+aki,9,5849,"Acute kidney failure, unspecified",29136,29135
+aki,10,N17,Acute kidney failure,0,0
+aki,10,N170,Acute kidney failure with tubular necrosis,4796,4796
+aki,10,N171,Acute kidney failure with acute cortical necrosis,4,4
+aki,10,N172,Acute kidney failure with medullary necrosis,1,1
+aki,10,N178,Other acute kidney failure,296,296
+aki,10,N179,"Acute kidney failure, unspecified",35884,35884
+epilepsy,9,34500,"Generalized nonconvulsive epilepsy, without mention of intractable epilepsy",89,89
+epilepsy,9,34501,"Generalized nonconvulsive epilepsy, with intractable epilepsy",25,25
+epilepsy,9,34510,"Generalized convulsive epilepsy, without mention of intractable epilepsy",614,614
+epilepsy,9,34511,"Generalized convulsive epilepsy, with intractable epilepsy",148,148
+epilepsy,9,3452,Petit mal status,6,6
+epilepsy,9,3453,Grand mal status,392,392
+epilepsy,9,34540,"Localization-related (focal) (partial) epilepsy and epileptic syndromes with complex partial seizures, without mention of intractable epilepsy",564,564
+epilepsy,9,34541,"Localization-related (focal) (partial) epilepsy and epileptic syndromes with complex partial seizures, with intractable epilepsy",237,237
+epilepsy,9,34550,"Localization-related (focal) (partial) epilepsy and epileptic syndromes with simple partial seizures, without mention of intractable epilepsy",535,535
+epilepsy,9,34551,"Localization-related (focal) (partial) epilepsy and epileptic syndromes with simple partial seizures, with intractable epilepsy",140,140
+epilepsy,9,34560,"Infantile spasms, without mention of intractable epilepsy",0,0
+epilepsy,9,34561,"Infantile spasms, with intractable epilepsy",1,1
+epilepsy,9,34570,"Epilepsia partialis continua, without mention of intractable epilepsy",72,72
+epilepsy,9,34571,"Epilepsia partialis continua, with intractable epilepsy",29,29
+epilepsy,9,34580,"Other forms of epilepsy and recurrent seizures, without mention of intractable epilepsy",396,396
+epilepsy,9,34581,"Other forms of epilepsy and recurrent seizures, with intractable epilepsy",47,47
+epilepsy,9,34590,"Epilepsy, unspecified, without mention of intractable epilepsy",6907,6907
+epilepsy,9,34591,"Epilepsy, unspecified, with intractable epilepsy",188,188
+epilepsy,10,G40,Epilepsy and recurrent seizures,0,0
+epilepsy,10,G400,Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset,0,0
+epilepsy,10,G4000,"Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, not intractable",0,0
+epilepsy,10,G40001,"Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, not intractable, with status epilepticus",3,3
+epilepsy,10,G40009,"Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, not intractable, without status epilepticus",18,18
+epilepsy,10,G4001,"Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, intractable",0,0
+epilepsy,10,G40011,"Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, intractable, with status epilepticus",0,0
+epilepsy,10,G40019,"Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, intractable, without status epilepticus",4,4
+epilepsy,10,G401,Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures,0,0
+epilepsy,10,G4010,"Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, not intractable",0,0
+epilepsy,10,G40101,"Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, not intractable, with status epilepticus",38,38
+epilepsy,10,G40109,"Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, not intractable, without status epilepticus",395,395
+epilepsy,10,G4011,"Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, intractable",0,0
+epilepsy,10,G40111,"Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, intractable, with status epilepticus",21,21
+epilepsy,10,G40119,"Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, intractable, without status epilepticus",82,82
+epilepsy,10,G402,Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures,0,0
+epilepsy,10,G4020,"Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, not intractable",0,0
+epilepsy,10,G40201,"Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, not intractable, with status epilepticus",21,21
+epilepsy,10,G40209,"Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, not intractable, without status epilepticus",440,440
+epilepsy,10,G4021,"Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, intractable",0,0
+epilepsy,10,G40211,"Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, intractable, with status epilepticus",13,13
+epilepsy,10,G40219,"Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, intractable, without status epilepticus",77,77
+epilepsy,10,G403,Generalized idiopathic epilepsy and epileptic syndromes,0,0
+epilepsy,10,G4030,"Generalized idiopathic epilepsy and epileptic syndromes, not intractable",0,0
+epilepsy,10,G40301,"Generalized idiopathic epilepsy and epileptic syndromes, not intractable, with status epilepticus",1,1
+epilepsy,10,G40309,"Generalized idiopathic epilepsy and epileptic syndromes, not intractable, without status epilepticus",26,26
+epilepsy,10,G4031,"Generalized idiopathic epilepsy and epileptic syndromes, intractable",0,0
+epilepsy,10,G40311,"Generalized idiopathic epilepsy and epileptic syndromes, intractable, with status epilepticus",4,4
+epilepsy,10,G40319,"Generalized idiopathic epilepsy and epileptic syndromes, intractable, without status epilepticus",9,9
+epilepsy,10,G404,Other generalized epilepsy and epileptic syndromes,0,0
+epilepsy,10,G4040,"Other generalized epilepsy and epileptic syndromes, not intractable",0,0
+epilepsy,10,G40401,"Other generalized epilepsy and epileptic syndromes, not intractable, with status epilepticus",103,103
+epilepsy,10,G40409,"Other generalized epilepsy and epileptic syndromes, not intractable, without status epilepticus",630,630
+epilepsy,10,G4041,"Other generalized epilepsy and epileptic syndromes, intractable",0,0
+epilepsy,10,G40411,"Other generalized epilepsy and epileptic syndromes, intractable, with status epilepticus",29,29
+epilepsy,10,G40419,"Other generalized epilepsy and epileptic syndromes, intractable, without status epilepticus",82,82
+epilepsy,10,G4042,Cyclin-Dependent Kinase-Like 5 Deficiency Disorder,0,0
+epilepsy,10,G405,Epileptic seizures related to external causes,0,0
+epilepsy,10,G4050,"Epileptic seizures related to external causes, not intractable",0,0
+epilepsy,10,G40501,"Epileptic seizures related to external causes, not intractable, with status epilepticus",14,14
+epilepsy,10,G40509,"Epileptic seizures related to external causes, not intractable, without status epilepticus",92,92
+epilepsy,10,G408,Other epilepsy and recurrent seizures,0,0
+epilepsy,10,G4080,Other epilepsy,0,0
+epilepsy,10,G40801,"Other epilepsy, not intractable, with status epilepticus",68,68
+epilepsy,10,G40802,"Other epilepsy, not intractable, without status epilepticus",391,391
+epilepsy,10,G40803,"Other epilepsy, intractable, with status epilepticus",6,6
+epilepsy,10,G40804,"Other epilepsy, intractable, without status epilepticus",24,24
+epilepsy,10,G4081,Lennox-Gastaut syndrome,0,0
+epilepsy,10,G40811,"Lennox-Gastaut syndrome, not intractable, with status epilepticus",2,2
+epilepsy,10,G40812,"Lennox-Gastaut syndrome, not intractable, without status epilepticus",15,15
+epilepsy,10,G40813,"Lennox-Gastaut syndrome, intractable, with status epilepticus",4,4
+epilepsy,10,G40814,"Lennox-Gastaut syndrome, intractable, without status epilepticus",17,17
+epilepsy,10,G4082,Epileptic spasms,0,0
+epilepsy,10,G40821,"Epileptic spasms, not intractable, with status epilepticus",0,0
+epilepsy,10,G40822,"Epileptic spasms, not intractable, without status epilepticus",0,0
+epilepsy,10,G40823,"Epileptic spasms, intractable, with status epilepticus",0,0
+epilepsy,10,G40824,"Epileptic spasms, intractable, without status epilepticus",0,0
+epilepsy,10,G4083,Dravet syndrome,0,0
+epilepsy,10,G40833,"Dravet syndrome, intractable, with status epilepticus",0,0
+epilepsy,10,G40834,"Dravet syndrome, intractable, without status epilepticus",0,0
+epilepsy,10,G4089,Other seizures,656,656
+epilepsy,10,G409,"Epilepsy, unspecified",0,0
+epilepsy,10,G4090,"Epilepsy, unspecified, not intractable",0,0
+epilepsy,10,G40901,"Epilepsy, unspecified, not intractable, with status epilepticus",238,238
+epilepsy,10,G40909,"Epilepsy, unspecified, not intractable, without status epilepticus",6522,6522
+epilepsy,10,G4091,"Epilepsy, unspecified, intractable",0,0
+epilepsy,10,G40911,"Epilepsy, unspecified, intractable, with status epilepticus",23,23
+epilepsy,10,G40919,"Epilepsy, unspecified, intractable, without status epilepticus",95,95
+epilepsy,10,G40A,Absence epileptic syndrome,0,0
+epilepsy,10,G40A0,"Absence epileptic syndrome, not intractable",0,0
+epilepsy,10,G40A01,"Absence epileptic syndrome, not intractable, with status epilepticus",2,2
+epilepsy,10,G40A09,"Absence epileptic syndrome, not intractable, without status epilepticus",24,24
+epilepsy,10,G40A1,"Absence epileptic syndrome, intractable",0,0
+epilepsy,10,G40A11,"Absence epileptic syndrome, intractable, with status epilepticus",1,1
+epilepsy,10,G40A19,"Absence epileptic syndrome, intractable, without status epilepticus",2,2
+epilepsy,10,G40B,Juvenile myoclonic epilepsy [impulsive petit mal],0,0
+epilepsy,10,G40B0,"Juvenile myoclonic epilepsy, not intractable",0,0
+epilepsy,10,G40B01,"Juvenile myoclonic epilepsy, not intractable, with status epilepticus",0,0
+epilepsy,10,G40B09,"Juvenile myoclonic epilepsy, not intractable, without status epilepticus",15,15
+epilepsy,10,G40B1,"Juvenile myoclonic epilepsy, intractable",0,0
+epilepsy,10,G40B11,"Juvenile myoclonic epilepsy, intractable, with status epilepticus",0,0
+epilepsy,10,G40B19,"Juvenile myoclonic epilepsy, intractable, without status epilepticus",3,3
+gi_bleed,9,5780,Hematemesis,954,952
+gi_bleed,9,5781,Blood in stool,1960,1960
+gi_bleed,9,5789,"Hemorrhage of gastrointestinal tract, unspecified",2427,2427
+gi_bleed,10,K920,Hematemesis,1096,1096
+gi_bleed,10,K921,Melena,3038,3038
+gi_bleed,10,K922,"Gastrointestinal hemorrhage, unspecified",1475,1475
+cirrhosis,9,5712,Alcoholic cirrhosis of liver,4321,4321
+cirrhosis,9,5715,Cirrhosis of liver without mention of alcohol,6100,6100
+cirrhosis,9,5716,Biliary cirrhosis,360,360
+cirrhosis,10,K703,Alcoholic cirrhosis of liver,0,0
+cirrhosis,10,K7030,Alcoholic cirrhosis of liver without ascites,3021,3021
+cirrhosis,10,K7031,Alcoholic cirrhosis of liver with ascites,3196,3196
+cirrhosis,10,K717,Toxic liver disease with fibrosis and cirrhosis of liver,14,14
+cirrhosis,10,K74,Fibrosis and cirrhosis of liver,0,0
+cirrhosis,10,K740,Hepatic fibrosis,166,166
+cirrhosis,10,K7400,"Hepatic fibrosis, unspecified",49,49
+cirrhosis,10,K7401,"Hepatic fibrosis, early fibrosis",26,26
+cirrhosis,10,K7402,"Hepatic fibrosis, advanced fibrosis",11,11
+cirrhosis,10,K741,Hepatic sclerosis,3,3
+cirrhosis,10,K742,Hepatic fibrosis with hepatic sclerosis,3,3
+cirrhosis,10,K743,Primary biliary cirrhosis,376,376
+cirrhosis,10,K744,Secondary biliary cirrhosis,16,16
+cirrhosis,10,K745,"Biliary cirrhosis, unspecified",31,31
+cirrhosis,10,K746,Other and unspecified cirrhosis of liver,0,0
+cirrhosis,10,K7460,Unspecified cirrhosis of liver,2876,2876
+cirrhosis,10,K7469,Other cirrhosis of liver,3305,3305
+uti,9,5990,"Urinary tract infection, site not specified",20387,20385
+uti,10,N390,"Urinary tract infection, site not specified",16696,16696
+mdd,9,29620,"Major depressive affective disorder, single episode, unspecified",2015,2014
+mdd,9,29621,"Major depressive affective disorder, single episode, mild",9,9
+mdd,9,29622,"Major depressive affective disorder, single episode, moderate",53,53
+mdd,9,29623,"Major depressive affective disorder, single episode, severe, without mention of psychotic behavior",182,182
+mdd,9,29624,"Major depressive affective disorder, single episode, severe, specified as with psychotic behavior",226,226
+mdd,9,29625,"Major depressive affective disorder, single episode, in partial or unspecified remission",16,16
+mdd,9,29626,"Major depressive affective disorder, single episode, in full remission",2,2
+mdd,9,29630,"Major depressive affective disorder, recurrent episode, unspecified",695,695
+mdd,9,29631,"Major depressive affective disorder, recurrent episode, mild",8,8
+mdd,9,29632,"Major depressive affective disorder, recurrent episode, moderate",95,95
+mdd,9,29633,"Major depressive affective disorder, recurrent episode, severe, without mention of psychotic behavior",770,770
+mdd,9,29634,"Major depressive affective disorder, recurrent episode, severe, specified as with psychotic behavior",252,252
+mdd,9,29635,"Major depressive affective disorder, recurrent episode, in partial or unspecified remission",13,13
+mdd,9,29636,"Major depressive affective disorder, recurrent episode, in full remission",1,1
+mdd,10,F32,Depressive episode,0,0
+mdd,10,F320,"Major depressive disorder, single episode, mild",13,13
+mdd,10,F321,"Major depressive disorder, single episode, moderate",31,31
+mdd,10,F322,"Major depressive disorder, single episode, severe without psychotic features",214,214
+mdd,10,F323,"Major depressive disorder, single episode, severe with psychotic features",371,371
+mdd,10,F324,"Major depressive disorder, single episode, in partial remission",5,5
+mdd,10,F325,"Major depressive disorder, single episode, in full remission",18,18
+mdd,10,F328,Other depressive episodes,22,22
+mdd,10,F3281,Premenstrual dysphoric disorder,19,19
+mdd,10,F3289,Other specified depressive episodes,93,93
+mdd,10,F329,"Major depressive disorder, single episode, unspecified",41876,41876
+mdd,10,F32A,"Depression, unspecified",4367,4367
+mdd,10,F33,"Major depressive disorder, recurrent",0,0
+mdd,10,F330,"Major depressive disorder, recurrent, mild",26,26
+mdd,10,F331,"Major depressive disorder, recurrent, moderate",134,134
+mdd,10,F332,"Major depressive disorder, recurrent severe without psychotic features",912,912
+mdd,10,F333,"Major depressive disorder, recurrent, severe with psychotic symptoms",186,186
+mdd,10,F334,"Major depressive disorder, recurrent, in remission",0,0
+mdd,10,F3340,"Major depressive disorder, recurrent, in remission, unspecified",11,11
+mdd,10,F3341,"Major depressive disorder, recurrent, in partial remission",25,25
+mdd,10,F3342,"Major depressive disorder, recurrent, in full remission",5,5
+mdd,10,F338,Other recurrent depressive disorders,25,25
+mdd,10,F339,"Major depressive disorder, recurrent, unspecified",1118,1118
+crc,9,1530,Malignant neoplasm of hepatic flexure,45,45
+crc,9,1531,Malignant neoplasm of transverse colon,72,72
+crc,9,1532,Malignant neoplasm of descending colon,51,51
+crc,9,1533,Malignant neoplasm of sigmoid colon,198,198
+crc,9,1534,Malignant neoplasm of cecum,155,155
+crc,9,1535,Malignant neoplasm of appendix vermiformis,26,26
+crc,9,1536,Malignant neoplasm of ascending colon,166,166
+crc,9,1537,Malignant neoplasm of splenic flexure,23,23
+crc,9,1538,Malignant neoplasm of other specified sites of large intestine,67,67
+crc,9,1539,"Malignant neoplasm of colon, unspecified site",264,264
+crc,9,1540,Malignant neoplasm of rectosigmoid junction,139,139
+crc,9,1541,Malignant neoplasm of rectum,393,393
+crc,9,1542,Malignant neoplasm of anal canal,7,7
+crc,9,1543,"Malignant neoplasm of anus, unspecified site",33,33
+crc,9,1548,"Malignant neoplasm of other sites of rectum, rectosigmoid junction, and anus",57,57
+crc,10,C18,Malignant neoplasm of colon,0,0
+crc,10,C180,Malignant neoplasm of cecum,155,155
+crc,10,C181,Malignant neoplasm of appendix,66,66
+crc,10,C182,Malignant neoplasm of ascending colon,250,250
+crc,10,C183,Malignant neoplasm of hepatic flexure,38,38
+crc,10,C184,Malignant neoplasm of transverse colon,107,107
+crc,10,C185,Malignant neoplasm of splenic flexure,17,17
+crc,10,C186,Malignant neoplasm of descending colon,63,63
+crc,10,C187,Malignant neoplasm of sigmoid colon,267,267
+crc,10,C188,Malignant neoplasm of overlapping sites of colon,14,14
+crc,10,C189,"Malignant neoplasm of colon, unspecified",364,364
+crc,10,C19,Malignant neoplasm of rectosigmoid junction,232,232
+crc,10,C20,Malignant neoplasm of rectum,634,634
+pe,9,41511,Iatrogenic pulmonary embolism and infarction,299,299
+pe,9,41512,Septic pulmonary embolism,116,116
+pe,9,41513,Saddle embolus of pulmonary artery,80,80
+pe,9,41519,Other pulmonary embolism and infarction,2411,2410
+pe,10,I26,Pulmonary embolism,0,0
+pe,10,I260,Pulmonary embolism with acute cor pulmonale,0,0
+pe,10,I2601,Septic pulmonary embolism with acute cor pulmonale,1,1
+pe,10,I2602,Saddle embolus of pulmonary artery with acute cor pulmonale,36,36
+pe,10,I2609,Other pulmonary embolism with acute cor pulmonale,121,121
+pe,10,I269,Pulmonary embolism without acute cor pulmonale,0,0
+pe,10,I2690,Septic pulmonary embolism without acute cor pulmonale,159,159
+pe,10,I2692,Saddle embolus of pulmonary artery without acute cor pulmonale,175,175
+pe,10,I2693,Single subsegmental pulmonary embolism without acute cor pulmonale,229,229
+pe,10,I2694,Multiple subsegmental pulmonary emboli without acute cor pulmonale,351,351
+pe,10,I2699,Other pulmonary embolism without acute cor pulmonale,2905,2905

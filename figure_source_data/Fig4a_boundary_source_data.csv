@@ -1,0 +1,9 @@
+dataset,definition,analysis_unit,alternative,n_native,n_alternative,intersection,union,only_native,only_alternative,jaccard,legacy_native_removed,new_native_added
+MIMIC,legacy_broad,overall,gem_forward,12017,9022,9022,12017,2995,0,0.7507697428642756,0,0
+eICU,legacy_broad,hospitalization,gem_forward,7148,3752,3752,7148,3396,0,0.5249020705092333,0,0
+MIMIC,exclude_43310,overall,gem_forward,10103,9022,9022,10103,1081,0,0.8930020785905177,1914,0
+eICU,exclude_43310,hospitalization,gem_forward,7148,3752,3752,7148,3396,0,0.5249020705092333,0,0
+MIMIC,infarction_specific,overall,gem_forward,9022,9022,9022,9022,0,0,1.0,2995,0
+eICU,infarction_specific,hospitalization,gem_forward,3752,3752,3752,3752,0,0,1.0,3396,0
+MIMIC,infarction_plus_436_fixed_target,overall,gem_forward,9025,9022,9022,9025,3,0,0.9996675900277008,2992,0
+eICU,infarction_plus_436_fixed_target,hospitalization,gem_forward,7141,3752,3752,7141,3389,0,0.5254166083181627,7,0

@@ -1,0 +1,37 @@
+phenotype_id,phenotype,path,cohort_n,comparator,measure,difference_path_minus_native,standard_error,ci_low,ci_high,ci_method
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,3752,native,age,0.2046362439938747,0.16097909560455478,-0.11088278339105268,0.520155271378802,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,3752,native,diagnosis_count,0.3067215485447492,0.04915338422503693,0.21038091546367682,0.4030621816258216,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,3752,native,charlson_quan,-0.03122155033450541,0.0107789499346688,-0.05234829220645626,-0.010094808462554561,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,3752,native,hospital_los_days,0.21125609233822473,0.15563155900833506,-0.093781763318112,0.5162939479945614,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,3752,native,female,-0.0038937636543479592,0.005624522418830705,-0.014917827595256141,0.007130300286560223,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,3752,native,hospital_mortality,0.003139530582756539,0.0035662810777850064,-0.0038503803297020734,0.010129441495215151,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),phecode,3752,native,age,0.2046362439938747,0.16097909560455478,-0.11088278339105268,0.520155271378802,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),phecode,3752,native,diagnosis_count,0.3067215485447492,0.04915338422503693,0.21038091546367682,0.4030621816258216,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),phecode,3752,native,charlson_quan,-0.03122155033450541,0.0107789499346688,-0.05234829220645626,-0.010094808462554561,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),phecode,3752,native,hospital_los_days,0.21125609233822473,0.15563155900833506,-0.093781763318112,0.5162939479945614,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),phecode,3752,native,female,-0.0038937636543479592,0.005624522418830705,-0.014917827595256141,0.007130300286560223,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),phecode,3752,native,hospital_mortality,0.003139530582756539,0.0035662810777850064,-0.0038503803297020734,0.010129441495215151,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,gem_forward,12719,native,age,-0.0396304875038993,0.012578367504255302,-0.0642840878122397,-0.01497688719555891,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,gem_forward,12719,native,diagnosis_count,0.00787906553121065,0.0046373212990216935,-0.0012100842148718705,0.01696821527729317,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,gem_forward,12719,native,charlson_quan,-0.0023703787346263105,0.0006464578119348388,-0.0036374360460185947,-0.0011033214232340264,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,gem_forward,12719,native,hospital_los_days,0.023324736171733917,0.01468408865353843,-0.005456077589201403,0.052105549932669235,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,gem_forward,12719,native,female,0.0002478621301481576,0.0002917201515327325,-0.0003239093668559981,0.0008196336271523133,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,gem_forward,12719,native,hospital_mortality,4.0813687095325735e-05,0.00018222452277055884,-0.0003163463775349696,0.0003979737517256211,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,phecode,12664,native,age,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,phecode,12664,native,diagnosis_count,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,phecode,12664,native,charlson_quan,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,phecode,12664,native,hospital_los_days,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,phecode,12664,native,female,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,phecode,12664,native,hospital_mortality,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,gem_forward,9212,native,age,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,gem_forward,9212,native,diagnosis_count,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,gem_forward,9212,native,charlson_quan,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,gem_forward,9212,native,hospital_los_days,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,gem_forward,9212,native,female,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,gem_forward,9212,native,hospital_mortality,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,phecode,9212,native,age,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,phecode,9212,native,diagnosis_count,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,phecode,9212,native,charlson_quan,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,phecode,9212,native,hospital_los_days,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,phecode,9212,native,female,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,phecode,9212,native,hospital_mortality,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI

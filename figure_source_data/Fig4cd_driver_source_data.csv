@@ -1,0 +1,7 @@
+dataset,definition,alternative,partition,partition_n,code,n_hospitalizations_containing_code,counts_nonexclusive
+MIMIC,legacy_broad,gem_forward,only_native,2995,43310,2667,True
+MIMIC,legacy_broad,gem_forward,only_native,2995,43330,809,True
+MIMIC,legacy_broad,gem_forward,only_native,2995,43320,116,True
+MIMIC,legacy_broad,gem_forward,only_native,2995,43490,70,True
+eICU,legacy_broad,gem_forward,only_native,3396,436,3389,True
+eICU,legacy_broad,gem_forward,only_native,3396,43490,7,True

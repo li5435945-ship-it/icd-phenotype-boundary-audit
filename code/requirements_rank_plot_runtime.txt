@@ -1,0 +1,6 @@
+# Recorded rank-validation and figure runtime: Python 3.13.7
+numpy==2.4.6
+pandas==2.3.2
+scipy==1.18.0
+matplotlib==3.10.9
+Pillow==12.2.0

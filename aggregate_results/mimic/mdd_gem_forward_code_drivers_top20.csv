@@ -1,0 +1,18 @@
+source_icd9cm,source_description,mdd_matching_icd10cm_targets,native_mdd_source_code,diagnosis_rows_icd9_era,admissions_with_source_code,gem_only_admissions_covered,exclusive_gem_only_admissions,share_of_all_gem_only_admissions,cumulative_gem_only_coverage
+311,"Depressive disorder, not elsewhere classified",F329,False,36348,36348,36339,36339,0.9990377742343433,0.9990377742343433
+2980,Depressive type psychosis,F323|F333,False,27,27,25,25,0.000687304118326277,0.9997250783526694
+29682,Atypical depressive disorder,F328,False,10,10,10,10,0.00027492164733051083,1.0
+29620,"Major depressive affective disorder, single episode, unspecified",F329,True,2015,2014,0,0,0.0,1.0
+29621,"Major depressive affective disorder, single episode, mild",F320,True,9,9,0,0,0.0,1.0
+29622,"Major depressive affective disorder, single episode, moderate",F321,True,53,53,0,0,0.0,1.0
+29623,"Major depressive affective disorder, single episode, severe, without mention of psychotic behavior",F322,True,182,182,0,0,0.0,1.0
+29624,"Major depressive affective disorder, single episode, severe, specified as with psychotic behavior",F323,True,226,226,0,0,0.0,1.0
+29625,"Major depressive affective disorder, single episode, in partial or unspecified remission",F324,True,16,16,0,0,0.0,1.0
+29626,"Major depressive affective disorder, single episode, in full remission",F325,True,2,2,0,0,0.0,1.0
+29630,"Major depressive affective disorder, recurrent episode, unspecified",F339,True,695,695,0,0,0.0,1.0
+29631,"Major depressive affective disorder, recurrent episode, mild",F330,True,8,8,0,0,0.0,1.0
+29632,"Major depressive affective disorder, recurrent episode, moderate",F331,True,95,95,0,0,0.0,1.0
+29633,"Major depressive affective disorder, recurrent episode, severe, without mention of psychotic behavior",F332,True,770,770,0,0,0.0,1.0
+29634,"Major depressive affective disorder, recurrent episode, severe, specified as with psychotic behavior",F333,True,252,252,0,0,0.0,1.0
+29635,"Major depressive affective disorder, recurrent episode, in partial or unspecified remission",F3341,True,13,13,0,0,0.0,1.0
+29636,"Major depressive affective disorder, recurrent episode, in full remission",F3342,True,1,1,0,0,0.0,1.0

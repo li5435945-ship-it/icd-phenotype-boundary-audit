@@ -1,0 +1,34 @@
+{
+  "frozen_at": "2026-09-07",
+  "design_status": "pre-analysis IJMI extension; definitions frozen before expanded-panel results",
+  "unit": "hadm_id",
+  "dataset": "MIMIC-IV v3.1",
+  "mapping_versions": {
+    "GEM": "CMS General Equivalence Mappings via NBER CSV; include approximate; exclude no_map=1",
+    "phecodeX": "PheWAS/PhecodeXVocabulary v1.1 unrolled ICD-CM map",
+    "CCSR": "AHRQ HCUP CCSR for ICD-10-CM Diagnoses v2025.1; ICD-9 rows use GEM-forward then CCSR"
+  },
+  "paths": ["native", "gem_forward", "gem_fbm", "phecode", "ccsr"],
+  "downstream_focus": ["i_stroke", "copd", "ami", "ckd", "hf"],
+  "phenotypes": [
+    {"id":"hf","name":"Heart failure","system":"cardiovascular","icd9_prefixes":["428"],"icd10_prefixes":["I50","I110","I130","I132"],"phecode_prefixes":["CV_424"],"ccsr_categories":["CIR019"]},
+    {"id":"dm","name":"Diabetes mellitus","system":"endocrine","icd9_prefixes":["250"],"icd10_prefixes":["E10","E11","E12","E13","E14"],"phecode_prefixes":["EM_202"],"ccsr_categories":["END002","END003","END004","END005","END006"]},
+    {"id":"copd","name":"Chronic obstructive pulmonary disease","system":"respiratory","icd9_prefixes":["491","492","496"],"icd10_prefixes":["J41","J42","J43","J44","J47"],"phecode_prefixes":["RE_474"],"ccsr_categories":["RSP008"]},
+    {"id":"ami","name":"Acute myocardial infarction","system":"cardiovascular","icd9_prefixes":["410"],"icd10_prefixes":["I21","I22"],"phecode_prefixes":["CV_404.11"],"ccsr_categories":["CIR009"]},
+    {"id":"afib","name":"Atrial fibrillation","system":"cardiovascular","icd9_prefixes":["42731"],"icd10_prefixes":["I48"],"phecode_prefixes":["CV_416.21"],"ccsr_categories":["CIR017"],"ccsr_scope_note":"CIR017 cardiac dysrhythmias is broader than atrial fibrillation"},
+    {"id":"ckd","name":"Chronic kidney disease","system":"renal","icd9_prefixes":["585"],"icd10_prefixes":["N18"],"phecode_prefixes":["GU_582.2"],"ccsr_categories":["GEN003"]},
+    {"id":"sepsis","name":"Sepsis","system":"infectious","icd9_prefixes":["038","99591","99592"],"icd10_prefixes":["A40","A41","R652"],"phecode_prefixes":["ID_092.2"],"ccsr_categories":["INF002"]},
+    {"id":"i_stroke","name":"Cerebral infarction (ischemic stroke)","system":"neurological","icd9_prefixes":["433","434","436"],"icd10_prefixes":["I63"],"phecode_prefixes":["CV_431.11"],"ccsr_categories":["CIR020"]},
+    {"id":"htn","name":"Essential hypertension","system":"cardiovascular","icd9_prefixes":["401"],"icd10_prefixes":["I10"],"phecode_prefixes":["CV_401.1"],"ccsr_categories":["CIR007"]},
+    {"id":"asthma","name":"Asthma","system":"respiratory","icd9_prefixes":["493"],"icd10_prefixes":["J45"],"phecode_prefixes":["RE_475"],"ccsr_categories":["RSP009"]},
+    {"id":"pneumonia","name":"Pneumonia excluding tuberculosis","system":"respiratory","icd9_prefixes":["480","481","482","483","484","485","486"],"icd10_prefixes":["J12","J13","J14","J15","J16","J17","J18"],"phecode_prefixes":["RE_468"],"ccsr_categories":["RSP002"]},
+    {"id":"aki","name":"Acute kidney injury","system":"renal","icd9_prefixes":["584"],"icd10_prefixes":["N17"],"phecode_prefixes":["GU_582.1"],"ccsr_categories":["GEN002"],"ccsr_scope_note":"GEN002 also includes unspecified renal failure"},
+    {"id":"epilepsy","name":"Epilepsy","system":"neurological","icd9_prefixes":["345"],"icd10_prefixes":["G40"],"phecode_prefixes":["NS_330.1"],"ccsr_categories":["NVS009"],"ccsr_scope_note":"NVS009 also includes convulsions"},
+    {"id":"gi_bleed","name":"Gastrointestinal hemorrhage","system":"gastrointestinal","icd9_prefixes":["578"],"icd10_prefixes":["K920","K921","K922"],"phecode_prefixes":["GI_557"],"ccsr_categories":["DIG021"]},
+    {"id":"cirrhosis","name":"Cirrhosis and hepatic fibrosis","system":"gastrointestinal","icd9_prefixes":["5712","5715","5716"],"icd10_prefixes":["K703","K717","K74"],"phecode_prefixes":["GI_542.1"],"ccsr_categories":["DIG019"],"ccsr_scope_note":"DIG019 is broader than cirrhosis and hepatic fibrosis"},
+    {"id":"uti","name":"Urinary tract infection","system":"infectious","icd9_prefixes":["5990"],"icd10_prefixes":["N390"],"phecode_prefixes":["GU_591"],"ccsr_categories":["GEN004"]},
+    {"id":"mdd","name":"Major depressive disorder","system":"psychiatric","icd9_prefixes":["2962","2963"],"icd10_prefixes":["F32","F33"],"phecode_prefixes":["MB_286.2"],"ccsr_categories":["MBD002"]},
+    {"id":"crc","name":"Colorectal cancer","system":"oncology","icd9_prefixes":["153","154"],"icd10_prefixes":["C18","C19","C20"],"phecode_prefixes":["CA_101.41"],"ccsr_categories":["NEO015"]},
+    {"id":"pe","name":"Pulmonary embolism","system":"cardiovascular","icd9_prefixes":["4151"],"icd10_prefixes":["I26"],"phecode_prefixes":["CV_440.3"],"ccsr_categories":["CIR013"],"ccsr_scope_note":"CIR013 is acute pulmonary embolism"}
+  ]
+}

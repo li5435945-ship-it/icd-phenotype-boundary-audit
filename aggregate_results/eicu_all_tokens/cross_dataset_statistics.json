@@ -1,0 +1,24 @@
+{
+  "n_phenotypes": 19,
+  "primary_path": "gem_forward",
+  "like_for_like_icd9": {
+    "spearman_rho": 0.5877244362995805,
+    "p_value": 0.00813861191716761
+  },
+  "main_mimic_overall": {
+    "spearman_rho": 0.5877244362995805,
+    "p_value": 0.00813861191716761
+  },
+  "sensitivity_excluding_zero_native_eicu": {
+    "n_phenotypes": 18,
+    "exclusion_rule": "eICU native cohort n = 0",
+    "like_for_like_icd9": {
+      "spearman_rho": 0.5077130065212576,
+      "p_value": 0.031479347096936706
+    },
+    "main_mimic_overall": {
+      "spearman_rho": 0.5077130065212576,
+      "p_value": 0.031479347096936706
+    }
+  }
+}

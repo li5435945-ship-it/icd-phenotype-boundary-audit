@@ -1,0 +1,30 @@
+{
+  "patient": {
+    "patient_rows": 200859,
+    "unique_unit_stays": 200859,
+    "unique_hospitalizations": 166355,
+    "adult_unit_stays": 200234,
+    "adult_hospitalizations": 165795,
+    "age_missing_rows": 95,
+    "pediatric_rows_excluded": 530,
+    "age_over_89_rows_encoded_as_90": 7081,
+    "hospital_los_missing_or_negative_adult_hospitalizations": 13,
+    "hospital_id_inconsistent_within_hospitalization": 0
+  },
+  "diagnosis": {
+    "diagnosis_rows": 2710672,
+    "coded_rows": 2278713,
+    "coded_fraction": 0.8406450503786514,
+    "rows_with_multiple_codes": 2166212,
+    "multiple_code_fraction_among_coded": 0.950629587841909,
+    "unique_first_codes": 918,
+    "valid_icd9_format_rows": 2253189,
+    "nonstandard_or_non_icd9_first_code_rows": 25524,
+    "v_code_rows": 3741,
+    "e_code_rows": 7439,
+    "missing_patient_link_rows": 0,
+    "adult_valid_icd9_rows_after_unit_code_dedup": 549445,
+    "adult_hospitalizations_with_valid_icd9": 140536,
+    "adult_unit_stays_with_valid_icd9": 154501
+  }
+}

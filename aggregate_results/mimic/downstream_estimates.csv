@@ -1,0 +1,226 @@
+phenotype_id,phenotype,path,cohort_n,measure,measure_type,denominator,estimate,ci_low,ci_high,median,q1,q3
+i_stroke,Cerebral infarction (ischemic stroke),native,12017,age,continuous_mean,12017,70.83123907797287,70.57601672261897,71.08646143332676,72.0,62.0,82.0
+i_stroke,Cerebral infarction (ischemic stroke),native,12017,diagnosis_count,continuous_mean,12017,16.720562536406756,16.56638627974812,16.874738793065394,15.0,10.0,22.0
+i_stroke,Cerebral infarction (ischemic stroke),native,12017,charlson_quan,continuous_mean,12017,2.138137638345677,2.1006336580437552,2.175641618647599,2.0,0.0,3.0
+i_stroke,Cerebral infarction (ischemic stroke),native,12017,hospital_los_days,continuous_mean,12015,8.14345430480418,7.943740664929162,8.343167944679198,4.706944444444445,2.3881944444444443,9.308333333333334
+i_stroke,Cerebral infarction (ischemic stroke),native,12017,female,binary_proportion,12017,0.47982025463926103,0.4708956077082985,0.48875779958724397,,,
+i_stroke,Cerebral infarction (ischemic stroke),native,12017,icu_admission,binary_proportion,12017,0.43188815844220685,0.42305484497167545,0.44076500604441315,,,
+i_stroke,Cerebral infarction (ischemic stroke),native,12017,hospital_mortality,binary_proportion,12017,0.08271615211783306,0.07792350174991841,0.08777551220264876,,,
+i_stroke,Cerebral infarction (ischemic stroke),native,12017,icu_mortality,binary_proportion,5190,0.11541425818882466,0.1070042278493632,0.1243932025227914,,,
+i_stroke,Cerebral infarction (ischemic stroke),native,12017,readmission_30d,binary_proportion,11023,0.15204572258005988,0.1454638580925729,0.15887003203966588,,,
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,age,continuous_mean,9022,70.00809133229882,69.69867911193317,70.31750355266446,72.0,60.0,82.0
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,diagnosis_count,continuous_mean,9022,17.236643759698516,17.05234405654194,17.420943462855092,16.0,10.0,23.0
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,charlson_quan,continuous_mean,9022,2.2935047661272443,2.2487332208893958,2.338276311365093,2.0,0.0,4.0
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,hospital_los_days,continuous_mean,9021,9.242881039919201,8.98877541498912,9.496986664849281,5.131944444444445,2.817361111111111,10.794444444444444
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,female,binary_proportion,9022,0.49789403679893596,0.4875797160809613,0.5082101502069647,,,
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,icu_admission,binary_proportion,9022,0.48725338062513857,0.4769468484525227,0.4975707632901873,,,
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,hospital_mortality,binary_proportion,9022,0.10285967634670805,0.09675935273931938,0.10929806355746119,,,
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,icu_mortality,binary_proportion,4396,0.12579617834394904,0.11631855180551398,0.13592725631630564,,,
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,readmission_30d,binary_proportion,8094,0.14232765011119347,0.13488557578762303,0.15010908254207309,,,
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,age,continuous_mean,15274,71.40676967395574,71.18837647737331,71.62516287053816,73.0,63.0,82.0
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,diagnosis_count,continuous_mean,15274,16.937671860678275,16.80257223803469,17.072771483321862,15.0,10.0,22.0
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,charlson_quan,continuous_mean,15274,2.126751342150059,2.093405961531576,2.160096722768542,2.0,0.0,3.0
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,hospital_los_days,continuous_mean,15272,7.604752524591118,7.4370857126404974,7.772419336541738,4.311458333333333,2.073263888888889,8.811979166666667
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,female,binary_proportion,15274,0.4658897472829645,0.45798821726054423,0.4738084312922199,,,
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,icu_admission,binary_proportion,15274,0.3979311247872201,0.39019513219505636,0.4057184476394145,,,
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,hospital_mortality,binary_proportion,15274,0.06998821526777531,0.06604930771962822,0.07414337499544851,,,
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,icu_mortality,binary_proportion,6078,0.10710760118460019,0.09957953465736072,0.11513200929340578,,,
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,readmission_30d,binary_proportion,14205,0.15670538542766632,0.15082013484837986,0.16277626698637637,,,
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,age,continuous_mean,13874,70.2511892749027,70.01195042151583,70.49042812828957,71.0,61.0,81.0
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,diagnosis_count,continuous_mean,13874,18.13629811157561,17.991502740297904,18.281093482853315,17.0,11.0,24.0
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,charlson_quan,continuous_mean,13874,2.3341502090240738,2.2983386613569206,2.369961756691227,2.0,0.0,4.0
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,hospital_los_days,continuous_mean,13870,8.49010143795562,8.300900294657689,8.67930258125355,4.966666666666667,2.6925347222222222,9.843402777777778
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,female,binary_proportion,13874,0.4939455095862765,0.4856289104587882,0.5022654606658974,,,
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,icu_admission,binary_proportion,13874,0.4042813896497045,0.39614281713464355,0.41247295493181385,,,
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,hospital_mortality,binary_proportion,13874,0.08072653884964683,0.07630874151644165,0.08537645886803313,,,
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,icu_mortality,binary_proportion,5609,0.11891602781244429,0.11070459032132302,0.1276491162931662,,,
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,readmission_30d,binary_proportion,12754,0.1712403951701427,0.16480154461653082,0.1778772357815578,,,
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,age,continuous_mean,9967,69.94501856125213,69.6498919435559,70.24014517894835,72.0,60.0,82.0
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,diagnosis_count,continuous_mean,9967,17.42971806962978,17.2544787933178,17.604957345941756,16.0,11.0,23.0
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,charlson_quan,continuous_mean,9967,2.2797230861844087,2.237305768136615,2.3221404042322025,2.0,0.0,3.0
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,hospital_los_days,continuous_mean,9965,9.35165670123209,9.107826762040341,9.595486640423838,5.21875,2.817361111111111,10.990972222222222
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,female,binary_proportion,9967,0.4958362596568677,0.4860238851108407,0.5056518426431736,,,
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,icu_admission,binary_proportion,9967,0.5131935386776362,0.5033775525129864,0.5229993583387516,,,
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,hospital_mortality,binary_proportion,9967,0.10695294471756797,0.10103619184291587,0.1131725666233705,,,
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,icu_mortality,binary_proportion,5115,0.12570869990224828,0.11690326693320907,0.13507593086029168,,,
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,readmission_30d,binary_proportion,8901,0.14402876081339175,0.13688786402742217,0.15147679368866787,,,
+copd,Chronic obstructive pulmonary disease,native,45379,age,continuous_mean,45379,71.02928667445295,70.91943127052042,71.13914207838548,71.0,63.0,80.0
+copd,Chronic obstructive pulmonary disease,native,45379,diagnosis_count,continuous_mean,45379,17.569272130280527,17.497203529865182,17.641340730695873,16.0,12.0,22.0
+copd,Chronic obstructive pulmonary disease,native,45379,charlson_quan,continuous_mean,45379,3.2131161991229424,3.1935598828020426,3.2326725154438423,3.0,1.0,4.0
+copd,Chronic obstructive pulmonary disease,native,45379,hospital_los_days,continuous_mean,45358,6.438001703117421,6.364095177090896,6.5119082291439465,4.106597222222222,2.0034722222222223,7.774131944444444
+copd,Chronic obstructive pulmonary disease,native,45379,female,binary_proportion,45379,0.4798695431807664,0.475274739472749,0.484467754924076,,,
+copd,Chronic obstructive pulmonary disease,native,45379,icu_admission,binary_proportion,45379,0.2690010797946187,0.26494072343790515,0.27310054368275055,,,
+copd,Chronic obstructive pulmonary disease,native,45379,hospital_mortality,binary_proportion,45379,0.04482249498666784,0.04295692752556835,0.04676512284511624,,,
+copd,Chronic obstructive pulmonary disease,native,45379,icu_mortality,binary_proportion,12207,0.11296796919800114,0.10747365946447612,0.11870580387407051,,,
+copd,Chronic obstructive pulmonary disease,native,45379,readmission_30d,binary_proportion,43345,0.2305686930441804,0.22662741407372478,0.23455772633842403,,,
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,age,continuous_mean,50902,70.75036344347963,70.64479978031623,70.85592710664302,71.0,62.0,80.0
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,diagnosis_count,continuous_mean,50902,17.33140151663982,17.26363624046761,17.39916679281203,16.0,12.0,22.0
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,charlson_quan,continuous_mean,50902,3.1554752269066046,3.1372241728459174,3.173726280967292,3.0,1.0,4.0
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,hospital_los_days,continuous_mean,50881,6.335814845205261,6.267111134402814,6.404518556007709,4.0472222222222225,1.9861111111111112,7.669444444444444
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,female,binary_proportion,50902,0.4953636399355624,0.49102065215032825,0.4997073274849206,,,
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,icu_admission,binary_proportion,50902,0.26560842403048995,0.2617893787814305,0.26946284591413383,,,
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,hospital_mortality,binary_proportion,50902,0.04306314093748772,0.04133382185980798,0.044861425327697504,,,
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,icu_mortality,binary_proportion,13520,0.11020710059171597,0.10503883563587302,0.11559681570153987,,,
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,readmission_30d,binary_proportion,48710,0.23102032436871278,0.22729854009781972,0.23478453240615618,,,
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,age,continuous_mean,50902,70.75036344347963,70.64479978031623,70.85592710664302,71.0,62.0,80.0
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,diagnosis_count,continuous_mean,50902,17.33140151663982,17.26363624046761,17.39916679281203,16.0,12.0,22.0
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,charlson_quan,continuous_mean,50902,3.1554752269066046,3.1372241728459174,3.173726280967292,3.0,1.0,4.0
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,hospital_los_days,continuous_mean,50881,6.335814845205261,6.267111134402814,6.404518556007709,4.0472222222222225,1.9861111111111112,7.669444444444444
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,female,binary_proportion,50902,0.4953636399355624,0.49102065215032825,0.4997073274849206,,,
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,icu_admission,binary_proportion,50902,0.26560842403048995,0.2617893787814305,0.26946284591413383,,,
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,hospital_mortality,binary_proportion,50902,0.04306314093748772,0.04133382185980798,0.044861425327697504,,,
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,icu_mortality,binary_proportion,13520,0.11020710059171597,0.10503883563587302,0.11559681570153987,,,
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,readmission_30d,binary_proportion,48710,0.23102032436871278,0.22729854009781972,0.23478453240615618,,,
+copd,Chronic obstructive pulmonary disease,phecode,49145,age,continuous_mean,49145,70.71893376742294,70.61233260927685,70.82553492556903,71.0,62.0,80.0
+copd,Chronic obstructive pulmonary disease,phecode,49145,diagnosis_count,continuous_mean,49145,17.35993488656018,17.291059029455667,17.42881074366469,16.0,12.0,22.0
+copd,Chronic obstructive pulmonary disease,phecode,49145,charlson_quan,continuous_mean,49145,3.1738121884220165,3.155177794329838,3.192446582514195,3.0,1.0,4.0
+copd,Chronic obstructive pulmonary disease,phecode,49145,hospital_los_days,continuous_mean,49125,6.319772434266326,6.2501507150833575,6.389394153449295,4.0368055555555555,1.979861111111111,7.663888888888889
+copd,Chronic obstructive pulmonary disease,phecode,49145,female,binary_proportion,49145,0.49126055549903347,0.48684143382323425,0.49568104336979896,,,
+copd,Chronic obstructive pulmonary disease,phecode,49145,icu_admission,binary_proportion,49145,0.26615118526808423,0.2622622091634558,0.27007671782358433,,,
+copd,Chronic obstructive pulmonary disease,phecode,49145,hospital_mortality,binary_proportion,49145,0.043239393631091666,0.041476528938253654,0.04507366149390497,,,
+copd,Chronic obstructive pulmonary disease,phecode,49145,icu_mortality,binary_proportion,13080,0.11062691131498471,0.1053652394234706,0.11611723404212072,,,
+copd,Chronic obstructive pulmonary disease,phecode,49145,readmission_30d,binary_proportion,47020,0.23179498085920885,0.22800276814138204,0.23563101544979104,,,
+copd,Chronic obstructive pulmonary disease,ccsr,50901,age,continuous_mean,50901,70.75014243335102,70.64457758506235,70.85570728163968,71.0,62.0,80.0
+copd,Chronic obstructive pulmonary disease,ccsr,50901,diagnosis_count,continuous_mean,50901,17.33127050549105,17.263504384511478,17.399036626470625,16.0,12.0,22.0
+copd,Chronic obstructive pulmonary disease,ccsr,50901,charlson_quan,continuous_mean,50901,3.155438989410817,3.1371877149908114,3.1736902638308226,3.0,1.0,4.0
+copd,Chronic obstructive pulmonary disease,ccsr,50901,hospital_los_days,continuous_mean,50880,6.335786832306953,6.2670817931219505,6.404491871491955,4.0472222222222225,1.9861111111111112,7.668402777777778
+copd,Chronic obstructive pulmonary disease,ccsr,50901,female,binary_proportion,50901,0.49535372586000276,0.49101069696812816,0.49969745602610494,,,
+copd,Chronic obstructive pulmonary disease,ccsr,50901,icu_admission,binary_proportion,50901,0.26561364216813027,0.26179453513177026,0.2694681257464437,,,
+copd,Chronic obstructive pulmonary disease,ccsr,50901,hospital_mortality,binary_proportion,50901,0.04306398695506965,0.04133463462127867,0.0448623058284879,,,
+copd,Chronic obstructive pulmonary disease,ccsr,50901,icu_mortality,binary_proportion,13520,0.11020710059171597,0.10503883563587302,0.11559681570153987,,,
+copd,Chronic obstructive pulmonary disease,ccsr,50901,readmission_30d,binary_proportion,48709,0.23100453714919214,0.22728280560383315,0.23476869582202495,,,
+ami,Acute myocardial infarction,native,16537,age,continuous_mean,16537,71.2037249803471,70.99953646916286,71.40791349153135,72.0,62.0,82.0
+ami,Acute myocardial infarction,native,16537,diagnosis_count,continuous_mean,16537,18.54707625325029,18.412312934301223,18.681839572199355,17.0,12.0,24.0
+ami,Acute myocardial infarction,native,16537,charlson_quan,continuous_mean,16537,2.4763862852996312,2.4439949200804696,2.508777650518793,2.0,1.0,4.0
+ami,Acute myocardial infarction,native,16537,hospital_los_days,continuous_mean,16523,8.22627915128407,8.058957583915316,8.393600718652824,5.3375,2.7895833333333333,9.894444444444446
+ami,Acute myocardial infarction,native,16537,female,binary_proportion,16537,0.3829594243212191,0.3755783943388073,0.3903948195029843,,,
+ami,Acute myocardial infarction,native,16537,icu_admission,binary_proportion,16537,0.5004535284513515,0.4928335613018491,0.5080732849374618,,,
+ami,Acute myocardial infarction,native,16537,hospital_mortality,binary_proportion,16537,0.09336639051823184,0.08902589904587968,0.0978957627878205,,,
+ami,Acute myocardial infarction,native,16537,icu_mortality,binary_proportion,8276,0.1359352344127598,0.1287200442460317,0.14348825500452397,,,
+ami,Acute myocardial infarction,native,16537,readmission_30d,binary_proportion,14993,0.2022277062629227,0.19587493767578446,0.20873302991120402,,,
+ami,Acute myocardial infarction,gem_forward,16537,age,continuous_mean,16537,71.2037249803471,70.99953646916286,71.40791349153135,72.0,62.0,82.0
+ami,Acute myocardial infarction,gem_forward,16537,diagnosis_count,continuous_mean,16537,18.54707625325029,18.412312934301223,18.681839572199355,17.0,12.0,24.0
+ami,Acute myocardial infarction,gem_forward,16537,charlson_quan,continuous_mean,16537,2.4763862852996312,2.4439949200804696,2.508777650518793,2.0,1.0,4.0
+ami,Acute myocardial infarction,gem_forward,16537,hospital_los_days,continuous_mean,16523,8.22627915128407,8.058957583915316,8.393600718652824,5.3375,2.7895833333333333,9.894444444444446
+ami,Acute myocardial infarction,gem_forward,16537,female,binary_proportion,16537,0.3829594243212191,0.3755783943388073,0.3903948195029843,,,
+ami,Acute myocardial infarction,gem_forward,16537,icu_admission,binary_proportion,16537,0.5004535284513515,0.4928335613018491,0.5080732849374618,,,
+ami,Acute myocardial infarction,gem_forward,16537,hospital_mortality,binary_proportion,16537,0.09336639051823184,0.08902589904587968,0.0978957627878205,,,
+ami,Acute myocardial infarction,gem_forward,16537,icu_mortality,binary_proportion,8276,0.1359352344127598,0.1287200442460317,0.14348825500452397,,,
+ami,Acute myocardial infarction,gem_forward,16537,readmission_30d,binary_proportion,14993,0.2022277062629227,0.19587493767578446,0.20873302991120402,,,
+ami,Acute myocardial infarction,gem_fbm,16537,age,continuous_mean,16537,71.2037249803471,70.99953646916286,71.40791349153135,72.0,62.0,82.0
+ami,Acute myocardial infarction,gem_fbm,16537,diagnosis_count,continuous_mean,16537,18.54707625325029,18.412312934301223,18.681839572199355,17.0,12.0,24.0
+ami,Acute myocardial infarction,gem_fbm,16537,charlson_quan,continuous_mean,16537,2.4763862852996312,2.4439949200804696,2.508777650518793,2.0,1.0,4.0
+ami,Acute myocardial infarction,gem_fbm,16537,hospital_los_days,continuous_mean,16523,8.22627915128407,8.058957583915316,8.393600718652824,5.3375,2.7895833333333333,9.894444444444446
+ami,Acute myocardial infarction,gem_fbm,16537,female,binary_proportion,16537,0.3829594243212191,0.3755783943388073,0.3903948195029843,,,
+ami,Acute myocardial infarction,gem_fbm,16537,icu_admission,binary_proportion,16537,0.5004535284513515,0.4928335613018491,0.5080732849374618,,,
+ami,Acute myocardial infarction,gem_fbm,16537,hospital_mortality,binary_proportion,16537,0.09336639051823184,0.08902589904587968,0.0978957627878205,,,
+ami,Acute myocardial infarction,gem_fbm,16537,icu_mortality,binary_proportion,8276,0.1359352344127598,0.1287200442460317,0.14348825500452397,,,
+ami,Acute myocardial infarction,gem_fbm,16537,readmission_30d,binary_proportion,14993,0.2022277062629227,0.19587493767578446,0.20873302991120402,,,
+ami,Acute myocardial infarction,phecode,16509,age,continuous_mean,16509,71.20703858501423,71.0026422633463,71.41143490668216,72.0,62.0,82.0
+ami,Acute myocardial infarction,phecode,16509,diagnosis_count,continuous_mean,16509,18.549215579380945,18.41430507535363,18.68412608340826,17.0,12.0,24.0
+ami,Acute myocardial infarction,phecode,16509,charlson_quan,continuous_mean,16509,2.476225089345206,2.4437972783147313,2.5086529003756803,2.0,1.0,4.0
+ami,Acute myocardial infarction,phecode,16509,hospital_los_days,continuous_mean,16495,8.230869244889025,8.06330756228509,8.39843092749296,5.347222222222222,2.7899305555555554,9.900347222222223
+ami,Acute myocardial infarction,phecode,16509,female,binary_proportion,16509,0.38282149130777154,0.3754347679522871,0.3902627362253101,,,
+ami,Acute myocardial infarction,phecode,16509,icu_admission,binary_proportion,16509,0.5007571627597068,0.49313067282573947,0.5083833003961682,,,
+ami,Acute myocardial infarction,phecode,16509,hospital_mortality,binary_proportion,16509,0.09346417105821067,0.08911797407180538,0.09799952362162614,,,
+ami,Acute myocardial infarction,phecode,16509,icu_mortality,binary_proportion,8267,0.135962259586307,0.12874260390347503,0.14352008820273093,,,
+ami,Acute myocardial infarction,phecode,16509,readmission_30d,binary_proportion,14966,0.20192436188694374,0.19556961691543204,0.20843209276197702,,,
+ami,Acute myocardial infarction,ccsr,16537,age,continuous_mean,16537,71.2037249803471,70.99953646916286,71.40791349153135,72.0,62.0,82.0
+ami,Acute myocardial infarction,ccsr,16537,diagnosis_count,continuous_mean,16537,18.54707625325029,18.412312934301223,18.681839572199355,17.0,12.0,24.0
+ami,Acute myocardial infarction,ccsr,16537,charlson_quan,continuous_mean,16537,2.4763862852996312,2.4439949200804696,2.508777650518793,2.0,1.0,4.0
+ami,Acute myocardial infarction,ccsr,16537,hospital_los_days,continuous_mean,16523,8.22627915128407,8.058957583915316,8.393600718652824,5.3375,2.7895833333333333,9.894444444444446
+ami,Acute myocardial infarction,ccsr,16537,female,binary_proportion,16537,0.3829594243212191,0.3755783943388073,0.3903948195029843,,,
+ami,Acute myocardial infarction,ccsr,16537,icu_admission,binary_proportion,16537,0.5004535284513515,0.4928335613018491,0.5080732849374618,,,
+ami,Acute myocardial infarction,ccsr,16537,hospital_mortality,binary_proportion,16537,0.09336639051823184,0.08902589904587968,0.0978957627878205,,,
+ami,Acute myocardial infarction,ccsr,16537,icu_mortality,binary_proportion,8276,0.1359352344127598,0.1287200442460317,0.14348825500452397,,,
+ami,Acute myocardial infarction,ccsr,16537,readmission_30d,binary_proportion,14993,0.2022277062629227,0.19587493767578446,0.20873302991120402,,,
+ckd,Chronic kidney disease,native,82860,age,continuous_mean,82860,71.13526430123099,71.03695084010518,71.2335777623568,73.0,62.0,82.0
+ckd,Chronic kidney disease,native,82860,diagnosis_count,continuous_mean,82860,18.59240888245233,18.540275602928904,18.644542161975753,17.0,13.0,23.0
+ckd,Chronic kidney disease,native,82860,charlson_quan,continuous_mean,82860,3.4388969345884624,3.4255408820124273,3.4522529871644974,3.0,2.0,4.0
+ckd,Chronic kidney disease,native,82860,hospital_los_days,continuous_mean,82845,6.551325609739742,6.492594607055376,6.610056612424107,4.107638888888889,2.0083333333333333,7.817361111111111
+ckd,Chronic kidney disease,native,82860,female,binary_proportion,82860,0.40964277093893314,0.40629858586673023,0.41299533400386373,,,
+ckd,Chronic kidney disease,native,82860,icu_admission,binary_proportion,82860,0.21817523533671251,0.21537616908443838,0.22100043260089788,,,
+ckd,Chronic kidney disease,native,82860,hospital_mortality,binary_proportion,82860,0.04004344677769732,0.03872965007709056,0.041399891008535375,,,
+ckd,Chronic kidney disease,native,82860,icu_mortality,binary_proportion,18078,0.1177674521517867,0.1131496778212059,0.12254764185888685,,,
+ckd,Chronic kidney disease,native,82860,readmission_30d,binary_proportion,79542,0.25737346307611075,0.25434697131210465,0.26042338973213625,,,
+ckd,Chronic kidney disease,gem_forward,82860,age,continuous_mean,82860,71.13526430123099,71.03695084010518,71.2335777623568,73.0,62.0,82.0
+ckd,Chronic kidney disease,gem_forward,82860,diagnosis_count,continuous_mean,82860,18.59240888245233,18.540275602928904,18.644542161975753,17.0,13.0,23.0
+ckd,Chronic kidney disease,gem_forward,82860,charlson_quan,continuous_mean,82860,3.4388969345884624,3.4255408820124273,3.4522529871644974,3.0,2.0,4.0
+ckd,Chronic kidney disease,gem_forward,82860,hospital_los_days,continuous_mean,82845,6.551325609739742,6.492594607055376,6.610056612424107,4.107638888888889,2.0083333333333333,7.817361111111111
+ckd,Chronic kidney disease,gem_forward,82860,female,binary_proportion,82860,0.40964277093893314,0.40629858586673023,0.41299533400386373,,,
+ckd,Chronic kidney disease,gem_forward,82860,icu_admission,binary_proportion,82860,0.21817523533671251,0.21537616908443838,0.22100043260089788,,,
+ckd,Chronic kidney disease,gem_forward,82860,hospital_mortality,binary_proportion,82860,0.04004344677769732,0.03872965007709056,0.041399891008535375,,,
+ckd,Chronic kidney disease,gem_forward,82860,icu_mortality,binary_proportion,18078,0.1177674521517867,0.1131496778212059,0.12254764185888685,,,
+ckd,Chronic kidney disease,gem_forward,82860,readmission_30d,binary_proportion,79542,0.25737346307611075,0.25434697131210465,0.26042338973213625,,,
+ckd,Chronic kidney disease,gem_fbm,82860,age,continuous_mean,82860,71.13526430123099,71.03695084010518,71.2335777623568,73.0,62.0,82.0
+ckd,Chronic kidney disease,gem_fbm,82860,diagnosis_count,continuous_mean,82860,18.59240888245233,18.540275602928904,18.644542161975753,17.0,13.0,23.0
+ckd,Chronic kidney disease,gem_fbm,82860,charlson_quan,continuous_mean,82860,3.4388969345884624,3.4255408820124273,3.4522529871644974,3.0,2.0,4.0
+ckd,Chronic kidney disease,gem_fbm,82860,hospital_los_days,continuous_mean,82845,6.551325609739742,6.492594607055376,6.610056612424107,4.107638888888889,2.0083333333333333,7.817361111111111
+ckd,Chronic kidney disease,gem_fbm,82860,female,binary_proportion,82860,0.40964277093893314,0.40629858586673023,0.41299533400386373,,,
+ckd,Chronic kidney disease,gem_fbm,82860,icu_admission,binary_proportion,82860,0.21817523533671251,0.21537616908443838,0.22100043260089788,,,
+ckd,Chronic kidney disease,gem_fbm,82860,hospital_mortality,binary_proportion,82860,0.04004344677769732,0.03872965007709056,0.041399891008535375,,,
+ckd,Chronic kidney disease,gem_fbm,82860,icu_mortality,binary_proportion,18078,0.1177674521517867,0.1131496778212059,0.12254764185888685,,,
+ckd,Chronic kidney disease,gem_fbm,82860,readmission_30d,binary_proportion,79542,0.25737346307611075,0.25434697131210465,0.26042338973213625,,,
+ckd,Chronic kidney disease,phecode,83436,age,continuous_mean,83436,71.08671316937533,70.98863945097087,71.1847868877798,73.0,62.0,82.0
+ckd,Chronic kidney disease,phecode,83436,diagnosis_count,continuous_mean,83436,18.597931348578552,18.545904419400756,18.649958277756348,17.0,13.0,23.0
+ckd,Chronic kidney disease,phecode,83436,charlson_quan,continuous_mean,83436,3.434416798504243,3.4210938265445336,3.447739770463952,3.0,2.0,4.0
+ckd,Chronic kidney disease,phecode,83436,hospital_los_days,continuous_mean,83421,6.569625087741031,6.510821391319775,6.628428784162287,4.114583333333333,2.0097222222222224,7.827083333333333
+ckd,Chronic kidney disease,phecode,83436,female,binary_proportion,83436,0.41012272879812073,0.40678947324617376,0.41346426031316696,,,
+ckd,Chronic kidney disease,phecode,83436,icu_admission,binary_proportion,83436,0.2183589817345031,0.21556868985776623,0.22117520731665025,,,
+ckd,Chronic kidney disease,phecode,83436,hospital_mortality,binary_proportion,83436,0.0402224459465938,0.03891026598124078,0.041576962556355096,,,
+ckd,Chronic kidney disease,phecode,83436,icu_mortality,binary_proportion,18219,0.11817333552884351,0.11356609037866526,0.12294156822930945,,,
+ckd,Chronic kidney disease,phecode,83436,readmission_30d,binary_proportion,80080,0.25748001998001996,0.25446325758157423,0.2605200496128199,,,
+ckd,Chronic kidney disease,ccsr,83442,age,continuous_mean,83442,71.08543659068575,70.9873585365475,71.18351464482399,73.0,62.0,82.0
+ckd,Chronic kidney disease,ccsr,83442,diagnosis_count,continuous_mean,83442,18.597540806787947,18.545515943969306,18.649565669606588,17.0,13.0,23.0
+ckd,Chronic kidney disease,ccsr,83442,charlson_quan,continuous_mean,83442,3.4343615924834014,3.4210393120245906,3.4476838729422123,3.0,2.0,4.0
+ckd,Chronic kidney disease,ccsr,83442,hospital_los_days,continuous_mean,83427,6.569754221255309,6.510949780708171,6.628558661802447,4.113888888888889,2.0097222222222224,7.827083333333333
+ckd,Chronic kidney disease,ccsr,83442,female,binary_proportion,83442,0.4101531602789962,0.40681998529324015,0.4134946078308348,,,
+ckd,Chronic kidney disease,ccsr,83442,icu_admission,binary_proportion,83442,0.2183432803624074,0.21555316168721084,0.22115933232399465,,,
+ckd,Chronic kidney disease,ccsr,83442,hospital_mortality,binary_proportion,83442,0.04021955370197263,0.03890746621109975,0.041573975059426074,,,
+ckd,Chronic kidney disease,ccsr,83442,icu_mortality,binary_proportion,18219,0.11817333552884351,0.11356609037866526,0.12294156822930945,,,
+ckd,Chronic kidney disease,ccsr,83442,readmission_30d,binary_proportion,80086,0.2574607297155558,0.25444415491339367,0.26050057185954567,,,
+hf,Heart failure,native,80758,age,continuous_mean,80758,73.29426186879319,73.20080814421638,73.38771559336999,75.0,65.0,84.0
+hf,Heart failure,native,80758,diagnosis_count,continuous_mean,80758,19.239963842591447,19.187812623521406,19.292115061661487,18.0,14.0,24.0
+hf,Heart failure,native,80758,charlson_quan,continuous_mean,80758,3.8034993437182694,3.7917437304447583,3.8152549569917804,3.0,3.0,4.0
+hf,Heart failure,native,80758,hospital_los_days,continuous_mean,80737,7.047125319796927,6.987486867333599,7.106763772260255,4.749305555555556,2.29375,8.578472222222222
+hf,Heart failure,native,80758,female,binary_proportion,80758,0.469290968077466,0.4658504963783652,0.47273436125073576,,,
+hf,Heart failure,native,80758,icu_admission,binary_proportion,80758,0.28059139651799203,0.2775031268189562,0.2837005394431564,,,
+hf,Heart failure,native,80758,hospital_mortality,binary_proportion,80758,0.04980311548081924,0.04832404294329106,0.051325017065266244,,,
+hf,Heart failure,native,80758,icu_mortality,binary_proportion,22660,0.11672550750220653,0.11260954791594197,0.12097139980829558,,,
+hf,Heart failure,native,80758,readmission_30d,binary_proportion,76736,0.24676814011676396,0.24373040662739798,0.2498312272032353,,,
+hf,Heart failure,gem_forward,80762,age,continuous_mean,80762,73.29497783611104,73.20152583911947,73.38842983310262,75.0,65.0,84.0
+hf,Heart failure,gem_forward,80762,diagnosis_count,continuous_mean,80762,19.240174834699488,19.188023930819316,19.29232573857966,18.0,14.0,24.0
+hf,Heart failure,gem_forward,80762,charlson_quan,continuous_mean,80762,3.8035214581114882,3.791766288101211,3.8152766281217656,3.0,3.0,4.0
+hf,Heart failure,gem_forward,80762,hospital_los_days,continuous_mean,80741,7.047246829367979,6.987610584410347,7.106883074325611,4.749305555555556,2.29375,8.578472222222222
+hf,Heart failure,gem_forward,80762,female,binary_proportion,80762,0.46931725316361655,0.465876854225734,0.47276057093049695,,,
+hf,Heart failure,gem_forward,80762,icu_admission,binary_proportion,80762,0.2806022634407271,0.2775140328462151,0.28371136519383955,,,
+hf,Heart failure,gem_forward,80762,hospital_mortality,binary_proportion,80762,0.04981303088085981,0.048333852484342285,0.05133503525990428,,,
+hf,Heart failure,gem_forward,80762,icu_mortality,binary_proportion,22662,0.11675933280381255,0.11264302082553844,0.12100555457084126,,,
+hf,Heart failure,gem_forward,80762,readmission_30d,binary_proportion,76739,0.24678455544117073,0.24374681204827722,0.24984764979661753,,,
+hf,Heart failure,gem_fbm,80762,age,continuous_mean,80762,73.29497783611104,73.20152583911947,73.38842983310262,75.0,65.0,84.0
+hf,Heart failure,gem_fbm,80762,diagnosis_count,continuous_mean,80762,19.240174834699488,19.188023930819316,19.29232573857966,18.0,14.0,24.0
+hf,Heart failure,gem_fbm,80762,charlson_quan,continuous_mean,80762,3.8035214581114882,3.791766288101211,3.8152766281217656,3.0,3.0,4.0
+hf,Heart failure,gem_fbm,80762,hospital_los_days,continuous_mean,80741,7.047246829367979,6.987610584410347,7.106883074325611,4.749305555555556,2.29375,8.578472222222222
+hf,Heart failure,gem_fbm,80762,female,binary_proportion,80762,0.46931725316361655,0.465876854225734,0.47276057093049695,,,
+hf,Heart failure,gem_fbm,80762,icu_admission,binary_proportion,80762,0.2806022634407271,0.2775140328462151,0.28371136519383955,,,
+hf,Heart failure,gem_fbm,80762,hospital_mortality,binary_proportion,80762,0.04981303088085981,0.048333852484342285,0.05133503525990428,,,
+hf,Heart failure,gem_fbm,80762,icu_mortality,binary_proportion,22662,0.11675933280381255,0.11264302082553844,0.12100555457084126,,,
+hf,Heart failure,gem_fbm,80762,readmission_30d,binary_proportion,76739,0.24678455544117073,0.24374681204827722,0.24984764979661753,,,
+hf,Heart failure,phecode,80933,age,continuous_mean,80933,73.29471291067921,73.20133876266166,73.38808705869675,75.0,65.0,84.0
+hf,Heart failure,phecode,80933,diagnosis_count,continuous_mean,80933,19.234885646151756,19.182799383078972,19.28697190922454,18.0,14.0,24.0
+hf,Heart failure,phecode,80933,charlson_quan,continuous_mean,80933,3.8025403729010416,3.7907972694450542,3.814283476357029,3.0,3.0,4.0
+hf,Heart failure,phecode,80933,hospital_los_days,continuous_mean,80912,7.04839252658581,6.988841132911868,7.1079439202597525,4.751388888888889,2.294791666666667,8.583506944444444
+hf,Heart failure,phecode,80933,female,binary_proportion,80933,0.4696230215116207,0.4661861139473947,0.4730628127119822,,,
+hf,Heart failure,phecode,80933,icu_admission,binary_proportion,80933,0.28070132084563776,0.2776160054956198,0.28380745385518347,,,
+hf,Heart failure,phecode,80933,hospital_mortality,binary_proportion,80933,0.04985605377287386,0.04837780135675345,0.051377037606470936,,,
+hf,Heart failure,phecode,80933,icu_mortality,binary_proportion,22718,0.1167356281362796,0.11262468480859437,0.12097616909402244,,,
+hf,Heart failure,phecode,80933,readmission_30d,binary_proportion,76898,0.24687248042861973,0.24383749672500624,0.24993275389536382,,,
+hf,Heart failure,ccsr,80965,age,continuous_mean,80965,73.29029827703329,73.19692048131155,73.38367607275502,75.0,65.0,84.0
+hf,Heart failure,ccsr,80965,diagnosis_count,continuous_mean,80965,19.234064101772372,19.181990803075454,19.28613740046929,18.0,14.0,24.0
+hf,Heart failure,ccsr,80965,charlson_quan,continuous_mean,80965,3.8014450688569137,3.7896988551777153,3.813191282536112,3.0,3.0,4.0
+hf,Heart failure,ccsr,80965,hospital_los_days,continuous_mean,80944,7.047290144695374,6.987756326594276,7.106823962796472,4.750694444444444,2.292361111111111,8.580729166666668
+hf,Heart failure,ccsr,80965,female,binary_proportion,80965,0.46954857036991293,0.4661123765276391,0.47298765377339963,,,
+hf,Heart failure,ccsr,80965,icu_admission,binary_proportion,80965,0.28076329278083123,0.2776783738983144,0.2838690152148825,,,
+hf,Heart failure,ccsr,80965,hospital_mortality,binary_proportion,80965,0.049836349039708516,0.04835866624424413,0.05135674823440391,,,
+hf,Heart failure,ccsr,80965,icu_mortality,binary_proportion,22732,0.11666373394333979,0.11255516438339636,0.12090184562673673,,,
+hf,Heart failure,ccsr,80965,readmission_30d,binary_proportion,76930,0.24680878720915117,0.24377469956668923,0.2498681604565648,,,

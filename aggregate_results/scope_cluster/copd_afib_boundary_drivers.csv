@@ -1,0 +1,15 @@
+dataset,phenotype_id,definition,source_code,targets_in_boundary,gem_only_admissions_with_code,code_count_may_overlap
+MIMIC,copd,original,49320,J449,3500,True
+MIMIC,copd,original,49321,J440,9,True
+MIMIC,copd,original,49322,J441,1182,True
+MIMIC,copd,original,4940,J479,771,True
+MIMIC,copd,original,4941,J471,157,True
+eICU,copd,original,4941,J471,55,True
+MIMIC,copd,exclude_J47_target,49320,J449,3500,True
+MIMIC,copd,exclude_J47_target,49321,J440,9,True
+MIMIC,copd,exclude_J47_target,49322,J441,1182,True
+MIMIC,copd,include_bronchiectasis_source,49320,J449,3457,True
+MIMIC,copd,include_bronchiectasis_source,49321,J440,7,True
+MIMIC,copd,include_bronchiectasis_source,49322,J441,1137,True
+MIMIC,afib,original,42732,I4892,1210,True
+eICU,afib,original,42732,I4892,621,True

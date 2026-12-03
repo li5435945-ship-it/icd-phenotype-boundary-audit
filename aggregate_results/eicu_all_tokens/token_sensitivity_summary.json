@@ -1,0 +1,49 @@
+{
+  "primary_evaluable_cross_database": {
+    "spearman_rho": 0.5077130065212576,
+    "p_value": 0.031479347096936706
+  },
+  "all_token_evaluable_cross_database": {
+    "spearman_rho": 0.5077130065212576,
+    "p_value": 0.031479347096936706
+  },
+  "max_absolute_jaccard_change_all_phenotypes": 0.003352295249009818,
+  "stroke": {
+    "first_token": {
+      "native_n": 7148,
+      "gem_forward_n": 3752,
+      "jaccard": 0.5249020705092333,
+      "eligible_hospitals": 41,
+      "median_site_jaccard": 0.5119047619047619,
+      "hospitals_below_0_90": 40,
+      "mortality": {
+        "difference": 0.0031395305827565,
+        "ci_low": -0.003850380329702,
+        "ci_high": 0.0101294414952151
+      },
+      "los": {
+        "difference": 0.2112560923382247,
+        "ci_low": -0.093781763318112,
+        "ci_high": 0.5162939479945614
+      }
+    },
+    "all_tokens": {
+      "native_n": 7148,
+      "gem_forward_n": 3752,
+      "jaccard": 0.5249020705092333,
+      "eligible_hospitals": 41,
+      "median_site_jaccard": 0.5119047619047619,
+      "hospitals_below_0_90": 40,
+      "mortality": {
+        "difference": 0.0031395305827565,
+        "ci_low": -0.003850380329702,
+        "ci_high": 0.0101294414952151
+      },
+      "los": {
+        "difference": 0.2112560923382247,
+        "ci_low": -0.093781763318112,
+        "ci_high": 0.5162939479945614
+      }
+    }
+  }
+}

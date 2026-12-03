@@ -1,0 +1,113 @@
+{
+  "frozen_gem_i9_to_i10": {
+    "name": "frozen_NBER_icd9toicd10cmgem.csv",
+    "total_rows": 23912,
+    "unique_source_codes_total": 14567,
+    "no_map_1_rows": 425,
+    "no_map_1_pct": 1.7773502843760454,
+    "retained_no_map_0_rows": 23487,
+    "approximate_1_rows": 20379,
+    "approximate_1_pct_all": 85.22499163599866,
+    "approximate_1_pct_retained": 84.9576361391408,
+    "combination_1_rows": 2260,
+    "combination_1_pct_all": 9.451321512211441,
+    "combination_1_pct_retained": 9.62234427555669,
+    "unique_source_codes_with_combination_1": 645,
+    "unique_source_codes_with_no_map_1": 425
+  },
+  "frozen_gem_i10_to_i9": {
+    "name": "frozen_NBER_icd10cmtoicd9gem.csv",
+    "total_rows": 78838,
+    "unique_source_codes_total": 69832,
+    "no_map_1_rows": 669,
+    "no_map_1_pct": 0.8485755600091327,
+    "retained_no_map_0_rows": 78169,
+    "approximate_1_rows": 75305,
+    "approximate_1_pct_all": 95.51865851492934,
+    "approximate_1_pct_retained": 95.48030549194694,
+    "combination_1_rows": 7878,
+    "combination_1_pct_all": 9.99264314163221,
+    "combination_1_pct_retained": 10.078163978047563,
+    "unique_source_codes_with_combination_1": 3811,
+    "unique_source_codes_with_no_map_1": 669
+  },
+  "fy2018_gem_i9_to_i10": {
+    "name": "official_CMS_2018_I9gem.txt",
+    "total_rows": 24860,
+    "unique_source_codes_total": 14567,
+    "no_map_1_rows": 422,
+    "no_map_1_pct": 1.6975060337892196,
+    "retained_no_map_0_rows": 24438,
+    "approximate_1_rows": 21338,
+    "approximate_1_pct_all": 85.83266291230893,
+    "approximate_1_pct_retained": 85.58801865946477,
+    "combination_1_rows": 2338,
+    "combination_1_pct_all": 9.404666130329847,
+    "combination_1_pct_retained": 9.567067681479664,
+    "unique_source_codes_with_combination_1": 668,
+    "unique_source_codes_with_no_map_1": 422
+  },
+  "fy2018_gem_i10_to_i9": {
+    "name": "official_CMS_2018_I10gem.txt",
+    "total_rows": 81593,
+    "unique_source_codes_total": 71704,
+    "no_map_1_rows": 731,
+    "no_map_1_pct": 0.8959101883740026,
+    "retained_no_map_0_rows": 80862,
+    "approximate_1_rows": 78071,
+    "approximate_1_pct_all": 95.68345323741008,
+    "approximate_1_pct_retained": 95.64443125324628,
+    "combination_1_rows": 9033,
+    "combination_1_pct_all": 11.070802642383539,
+    "combination_1_pct_retained": 11.170883727832603,
+    "unique_source_codes_with_combination_1": 4241,
+    "unique_source_codes_with_no_map_1": 731
+  },
+  "frozen_vs_fy2018_i9_table_diff": {
+    "total_triples_frozen": 23910,
+    "total_triples_fy2018": 24850,
+    "active_pairs_frozen": 23485,
+    "active_pairs_fy2018": 24428,
+    "active_pairs_only_in_frozen": 464,
+    "active_pairs_only_in_fy2018": 1407,
+    "active_pairs_shared": 23021
+  },
+  "code_handling_of_gem_flags": "common.py load_gem() excludes rows with no_map == '1', retains rows with approximate == '1', and retains combination == '1' rows as flat individual source->target edges without requiring multi-code scenario/choice_list conjunction.",
+  "fy2018_sensitivity_summary": {
+    "mimic_overall_gem_forward_max_abs_delta_j": 7.278421992917838e-05,
+    "mimic_icd9_gem_forward_max_abs_delta_j": 2.875582546489619e-05,
+    "eicu_gem_forward_max_abs_delta_j": 0.0,
+    "mimic_overall_phenotypes_with_nonzero_delta_j": [
+      {
+        "phenotype_id": "mdd",
+        "j_frozen": 0.5964005148462119,
+        "j_fy2018": 0.5963277306262827,
+        "delta_j": -7.278421992917838e-05,
+        "delta_n_alt": 11
+      }
+    ],
+    "eicu_phenotypes_with_nonzero_delta_j": [],
+    "mimic_infarction_stroke_j_fy2018": 1.0,
+    "eicu_infarction_stroke_j_fy2018": 1.0,
+    "mimic_overall_gem_fbm_max_abs_delta_j": 0.008590832272736715,
+    "mimic_overall_ccsr_max_abs_delta_j": 0.013830314866938531
+  },
+  "mimic_icd9_combination_and_ccsr_unmapped_audit": {
+    "total_mimic_icd9_rows": 2908741,
+    "icd9_rows_with_combination_1_in_frozen_gem": 12586,
+    "icd9_rows_with_combination_1_pct": 0.43269579519111534,
+    "icd9_rows_unmapped_at_gem_step_total": 50101,
+    "icd9_rows_unmapped_at_gem_no_map_1": 37659,
+    "icd9_rows_unmapped_at_gem_absent_code": 12442,
+    "icd9_rows_mapped_by_gem_but_unmapped_in_ccsr_v2025_1": 0,
+    "icd9_rows_total_unmapped_to_ccsr_frozen_gem": 50101,
+    "icd9_rows_total_unmapped_to_ccsr_frozen_gem_pct": 1.722429050919281,
+    "icd9_rows_mapped_by_gem_but_unmapped_in_ccsr_pct": 0.0,
+    "icd9_rows_total_unmapped_to_ccsr_fy2018_gem": 48961,
+    "icd9_rows_total_unmapped_to_ccsr_fy2018_gem_pct": 1.68323683683078,
+    "icd9_rows_mapped_by_fy2018_gem_but_unmapped_in_ccsr": 0,
+    "total_mimic_icd10_rows": 3455747,
+    "icd10_rows_unmapped_in_ccsr_v2025_1": 31,
+    "icd10_rows_unmapped_in_ccsr_v2025_1_pct": 0.0008970564106689523
+  }
+}

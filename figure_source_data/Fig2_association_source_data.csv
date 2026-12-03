@@ -1,0 +1,10 @@
+resource,predictor,outcome,n_phenotypes,spearman_rho,p_value,fdr_family,fdr_family_size,p_value_bh,significant_bh_0_05
+gem_forward,branching_or_unmapped_rate,1_minus_jaccard_vs_native,19,0.3504769732462753,0.1412598780510595,all reported mechanism-resource associations,9,0.219266056029162,False
+gem_forward,out_degree_weighted_mean,1_minus_jaccard_vs_native,19,0.3464715221234607,0.146177370686108,all reported mechanism-resource associations,9,0.219266056029162,False
+gem_forward,semantic_change_rate,1_minus_jaccard_vs_native,19,0.8734983966779875,1.0413138026155788e-06,all reported mechanism-resource associations,9,9.371824223540207e-06,True
+phecode,branching_or_unmapped_rate,1_minus_jaccard_vs_native,19,-0.3505413769670341,0.1411817653489273,all reported mechanism-resource associations,9,0.219266056029162,False
+phecode,out_degree_weighted_mean,1_minus_jaccard_vs_native,19,-0.0578947368421052,0.8138813182743414,all reported mechanism-resource associations,9,0.8138813182743414,False
+phecode,semantic_change_rate,1_minus_jaccard_vs_native,19,0.8105263157894737,2.575094814859172e-05,all reported mechanism-resource associations,9,0.0001158792666686,True
+ccsr,branching_or_unmapped_rate,1_minus_jaccard_vs_native,19,-0.0702988783376203,0.7748961826366059,all reported mechanism-resource associations,9,0.8138813182743414,False
+ccsr,out_degree_weighted_mean,1_minus_jaccard_vs_native,19,-0.1353253407999192,0.5806911791802061,all reported mechanism-resource associations,9,0.746602944660265,False
+ccsr,semantic_change_rate,1_minus_jaccard_vs_native,19,0.743859649122807,0.0002610931013108,all reported mechanism-resource associations,9,0.0007832793039324,True

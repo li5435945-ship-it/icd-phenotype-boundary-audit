@@ -1,0 +1,100 @@
+phenotype_id,phenotype,path,cohort_n,measure,level,smd_vs_native
+i_stroke,Cerebral infarction (ischemic stroke),native,7148,age,,0.0
+i_stroke,Cerebral infarction (ischemic stroke),native,7148,diagnosis_count,,0.0
+i_stroke,Cerebral infarction (ischemic stroke),native,7148,charlson_quan,,0.0
+i_stroke,Cerebral infarction (ischemic stroke),native,7148,hospital_los_days,,0.0
+i_stroke,Cerebral infarction (ischemic stroke),native,7148,female,,0.0
+i_stroke,Cerebral infarction (ischemic stroke),native,7148,hospital_mortality,,0.0
+i_stroke,Cerebral infarction (ischemic stroke),native,7148,race_group,White,0.0
+i_stroke,Cerebral infarction (ischemic stroke),native,7148,race_group,Black,0.0
+i_stroke,Cerebral infarction (ischemic stroke),native,7148,race_group,Hispanic_or_Latino,0.0
+i_stroke,Cerebral infarction (ischemic stroke),native,7148,race_group,Asian,0.0
+i_stroke,Cerebral infarction (ischemic stroke),native,7148,race_group,Other_or_unknown,0.0
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,3752,age,,0.01430577604795964
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,3752,diagnosis_count,,0.06521535367544883
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,3752,charlson_quan,,-0.03398934082780448
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,3752,hospital_los_days,,0.014070241398295179
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,3752,female,,-0.007791271899070963
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,3752,hospital_mortality,,0.009834984681735211
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,3752,race_group,White,0.020951199478637716
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,3752,race_group,Black,-0.025860370883861988
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,3752,race_group,Hispanic_or_Latino,0.041409352176606996
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,3752,race_group,Asian,-0.03878825086638839
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,3752,race_group,Other_or_unknown,-0.019181542222922836
+i_stroke,Cerebral infarction (ischemic stroke),phecode,3752,age,,0.01430577604795964
+i_stroke,Cerebral infarction (ischemic stroke),phecode,3752,diagnosis_count,,0.06521535367544883
+i_stroke,Cerebral infarction (ischemic stroke),phecode,3752,charlson_quan,,-0.03398934082780448
+i_stroke,Cerebral infarction (ischemic stroke),phecode,3752,hospital_los_days,,0.014070241398295179
+i_stroke,Cerebral infarction (ischemic stroke),phecode,3752,female,,-0.007791271899070963
+i_stroke,Cerebral infarction (ischemic stroke),phecode,3752,hospital_mortality,,0.009834984681735211
+i_stroke,Cerebral infarction (ischemic stroke),phecode,3752,race_group,White,0.020951199478637716
+i_stroke,Cerebral infarction (ischemic stroke),phecode,3752,race_group,Black,-0.025860370883861988
+i_stroke,Cerebral infarction (ischemic stroke),phecode,3752,race_group,Hispanic_or_Latino,0.041409352176606996
+i_stroke,Cerebral infarction (ischemic stroke),phecode,3752,race_group,Asian,-0.03878825086638839
+i_stroke,Cerebral infarction (ischemic stroke),phecode,3752,race_group,Other_or_unknown,-0.019181542222922836
+copd,Chronic obstructive pulmonary disease,native,12664,age,,0.0
+copd,Chronic obstructive pulmonary disease,native,12664,diagnosis_count,,0.0
+copd,Chronic obstructive pulmonary disease,native,12664,charlson_quan,,0.0
+copd,Chronic obstructive pulmonary disease,native,12664,hospital_los_days,,0.0
+copd,Chronic obstructive pulmonary disease,native,12664,female,,0.0
+copd,Chronic obstructive pulmonary disease,native,12664,hospital_mortality,,0.0
+copd,Chronic obstructive pulmonary disease,native,12664,race_group,White,0.0
+copd,Chronic obstructive pulmonary disease,native,12664,race_group,Black,0.0
+copd,Chronic obstructive pulmonary disease,native,12664,race_group,Hispanic_or_Latino,0.0
+copd,Chronic obstructive pulmonary disease,native,12664,race_group,Asian,0.0
+copd,Chronic obstructive pulmonary disease,native,12664,race_group,Other_or_unknown,0.0
+copd,Chronic obstructive pulmonary disease,gem_forward,12719,age,,-0.003423961726399525
+copd,Chronic obstructive pulmonary disease,gem_forward,12719,diagnosis_count,,0.0016795867398622325
+copd,Chronic obstructive pulmonary disease,gem_forward,12719,charlson_quan,,-0.0017801599598153083
+copd,Chronic obstructive pulmonary disease,gem_forward,12719,hospital_los_days,,0.0017786129672721967
+copd,Chronic obstructive pulmonary disease,gem_forward,12719,female,,0.000495765413002437
+copd,Chronic obstructive pulmonary disease,gem_forward,12719,hospital_mortality,,0.00013624387795844865
+copd,Chronic obstructive pulmonary disease,gem_forward,12719,race_group,White,-0.0012215573461743857
+copd,Chronic obstructive pulmonary disease,gem_forward,12719,race_group,Black,6.34005476391221e-05
+copd,Chronic obstructive pulmonary disease,gem_forward,12719,race_group,Hispanic_or_Latino,0.0012690886375955933
+copd,Chronic obstructive pulmonary disease,gem_forward,12719,race_group,Asian,0.0005411962511903504
+copd,Chronic obstructive pulmonary disease,gem_forward,12719,race_group,Other_or_unknown,0.0008191382452184259
+copd,Chronic obstructive pulmonary disease,phecode,12664,age,,0.0
+copd,Chronic obstructive pulmonary disease,phecode,12664,diagnosis_count,,0.0
+copd,Chronic obstructive pulmonary disease,phecode,12664,charlson_quan,,0.0
+copd,Chronic obstructive pulmonary disease,phecode,12664,hospital_los_days,,0.0
+copd,Chronic obstructive pulmonary disease,phecode,12664,female,,0.0
+copd,Chronic obstructive pulmonary disease,phecode,12664,hospital_mortality,,0.0
+copd,Chronic obstructive pulmonary disease,phecode,12664,race_group,White,0.0
+copd,Chronic obstructive pulmonary disease,phecode,12664,race_group,Black,0.0
+copd,Chronic obstructive pulmonary disease,phecode,12664,race_group,Hispanic_or_Latino,0.0
+copd,Chronic obstructive pulmonary disease,phecode,12664,race_group,Asian,0.0
+copd,Chronic obstructive pulmonary disease,phecode,12664,race_group,Other_or_unknown,0.0
+ami,Acute myocardial infarction,native,9201,age,,0.0
+ami,Acute myocardial infarction,native,9201,diagnosis_count,,0.0
+ami,Acute myocardial infarction,native,9201,charlson_quan,,0.0
+ami,Acute myocardial infarction,native,9201,hospital_los_days,,0.0
+ami,Acute myocardial infarction,native,9201,female,,0.0
+ami,Acute myocardial infarction,native,9201,hospital_mortality,,0.0
+ami,Acute myocardial infarction,native,9201,race_group,White,0.0
+ami,Acute myocardial infarction,native,9201,race_group,Black,0.0
+ami,Acute myocardial infarction,native,9201,race_group,Hispanic_or_Latino,0.0
+ami,Acute myocardial infarction,native,9201,race_group,Asian,0.0
+ami,Acute myocardial infarction,native,9201,race_group,Other_or_unknown,0.0
+ami,Acute myocardial infarction,gem_forward,9201,age,,0.0
+ami,Acute myocardial infarction,gem_forward,9201,diagnosis_count,,0.0
+ami,Acute myocardial infarction,gem_forward,9201,charlson_quan,,0.0
+ami,Acute myocardial infarction,gem_forward,9201,hospital_los_days,,0.0
+ami,Acute myocardial infarction,gem_forward,9201,female,,0.0
+ami,Acute myocardial infarction,gem_forward,9201,hospital_mortality,,0.0
+ami,Acute myocardial infarction,gem_forward,9201,race_group,White,0.0
+ami,Acute myocardial infarction,gem_forward,9201,race_group,Black,0.0
+ami,Acute myocardial infarction,gem_forward,9201,race_group,Hispanic_or_Latino,0.0
+ami,Acute myocardial infarction,gem_forward,9201,race_group,Asian,0.0
+ami,Acute myocardial infarction,gem_forward,9201,race_group,Other_or_unknown,0.0
+ami,Acute myocardial infarction,phecode,9201,age,,0.0
+ami,Acute myocardial infarction,phecode,9201,diagnosis_count,,0.0
+ami,Acute myocardial infarction,phecode,9201,charlson_quan,,0.0
+ami,Acute myocardial infarction,phecode,9201,hospital_los_days,,0.0
+ami,Acute myocardial infarction,phecode,9201,female,,0.0
+ami,Acute myocardial infarction,phecode,9201,hospital_mortality,,0.0
+ami,Acute myocardial infarction,phecode,9201,race_group,White,0.0
+ami,Acute myocardial infarction,phecode,9201,race_group,Black,0.0
+ami,Acute myocardial infarction,phecode,9201,race_group,Hispanic_or_Latino,0.0
+ami,Acute myocardial infarction,phecode,9201,race_group,Asian,0.0
+ami,Acute myocardial infarction,phecode,9201,race_group,Other_or_unknown,0.0

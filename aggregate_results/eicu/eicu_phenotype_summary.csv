@@ -1,0 +1,115 @@
+analysis_unit,phenotype_id,phenotype,path,n,prevalence,absolute_difference_vs_native,relative_difference_vs_native,jaccard_vs_native
+hospitalization,hf,Heart failure,native,15179,0.09155282125516451,0,0.0,1.0
+hospitalization,hf,Heart failure,gem_forward,15342,0.09253596308694471,163,0.010738520324132025,0.9893755703298136
+hospitalization,hf,Heart failure,phecode,15342,0.09253596308694471,163,0.010738520324132025,0.9893755703298136
+hospitalization,dm,Diabetes mellitus,native,6615,0.039898670044331855,0,0.0,1.0
+hospitalization,dm,Diabetes mellitus,gem_forward,6625,0.03995898549413432,10,0.0015117157974300832,0.9984905660377359
+hospitalization,dm,Diabetes mellitus,phecode,6625,0.03995898549413432,10,0.0015117157974300832,0.9984905660377359
+hospitalization,copd,Chronic obstructive pulmonary disease,native,12664,0.07638348562984408,0,0.0,1.0
+hospitalization,copd,Chronic obstructive pulmonary disease,gem_forward,12719,0.07671522060375766,55,0.00434301958307012,0.9956757606730089
+hospitalization,copd,Chronic obstructive pulmonary disease,phecode,12664,0.07638348562984408,0,0.0,1.0
+hospitalization,ami,Acute myocardial infarction,native,9201,0.0554962453632498,0,0.0,1.0
+hospitalization,ami,Acute myocardial infarction,gem_forward,9201,0.0554962453632498,0,0.0,1.0
+hospitalization,ami,Acute myocardial infarction,phecode,9201,0.0554962453632498,0,0.0,1.0
+hospitalization,afib,Atrial fibrillation,native,14770,0.08908591935824361,0,0.0,1.0
+hospitalization,afib,Atrial fibrillation,gem_forward,15391,0.0928315087909768,621,0.042044685172647256,0.9596517445260218
+hospitalization,afib,Atrial fibrillation,phecode,14770,0.08908591935824361,0,0.0,1.0
+hospitalization,ckd,Chronic kidney disease,native,13792,0.08318706836756234,0,0.0,1.0
+hospitalization,ckd,Chronic kidney disease,gem_forward,13792,0.08318706836756234,0,0.0,1.0
+hospitalization,ckd,Chronic kidney disease,phecode,13928,0.08400735848487591,136,0.009860788863109048,0.9902354968408961
+hospitalization,sepsis,Sepsis,native,19655,0.1185500165867487,0,0.0,1.0
+hospitalization,sepsis,Sepsis,gem_forward,22221,0.1340269610060617,2566,0.1305520223861613,0.884523648800684
+hospitalization,sepsis,Sepsis,phecode,22221,0.1340269610060617,2566,0.1305520223861613,0.884523648800684
+hospitalization,i_stroke,Cerebral infarction (ischemic stroke),native,7148,0.04311348351880334,0,0.0,1.0
+hospitalization,i_stroke,Cerebral infarction (ischemic stroke),gem_forward,3752,0.02263035676588558,-3396,-0.4750979294907666,0.5249020705092333
+hospitalization,i_stroke,Cerebral infarction (ischemic stroke),phecode,3752,0.02263035676588558,-3396,-0.4750979294907666,0.5249020705092333
+hospitalization,htn,Essential hypertension,native,23232,0.14012485298109112,0,0.0,1.0
+hospitalization,htn,Essential hypertension,gem_forward,23232,0.14012485298109112,0,0.0,1.0
+hospitalization,htn,Essential hypertension,phecode,23232,0.14012485298109112,0,0.0,1.0
+hospitalization,asthma,Asthma,native,3069,0.01851081154437709,0,0.0,1.0
+hospitalization,asthma,Asthma,gem_forward,3069,0.01851081154437709,0,0.0,1.0
+hospitalization,asthma,Asthma,phecode,3069,0.01851081154437709,0,0.0,1.0
+hospitalization,pneumonia,Pneumonia excluding tuberculosis,native,16521,0.09964715461865557,0,0.0,1.0
+hospitalization,pneumonia,Pneumonia excluding tuberculosis,gem_forward,16505,0.09955064989897162,-16,-0.0009684643786695721,0.9986686032437666
+hospitalization,pneumonia,Pneumonia excluding tuberculosis,phecode,16536,0.09973762779335926,15,0.0009079353550027238,0.9983677910772579
+hospitalization,aki,Acute kidney injury,native,17288,0.10427334961850478,0,0.0,1.0
+hospitalization,aki,Acute kidney injury,gem_forward,17288,0.10427334961850478,0,0.0,1.0
+hospitalization,aki,Acute kidney injury,phecode,17288,0.10427334961850478,0,0.0,1.0
+hospitalization,epilepsy,Epilepsy,native,6088,0.03672004583974185,0,0.0,1.0
+hospitalization,epilepsy,Epilepsy,gem_forward,6088,0.03672004583974185,0,0.0,1.0
+hospitalization,epilepsy,Epilepsy,phecode,6088,0.03672004583974185,0,0.0,1.0
+hospitalization,gi_bleed,Gastrointestinal hemorrhage,native,9168,0.055297204378901656,0,0.0,1.0
+hospitalization,gi_bleed,Gastrointestinal hemorrhage,gem_forward,9168,0.055297204378901656,0,0.0,1.0
+hospitalization,gi_bleed,Gastrointestinal hemorrhage,phecode,9353,0.056413040200247296,185,0.02017888307155323,0.9802202501871058
+hospitalization,cirrhosis,Cirrhosis and hepatic fibrosis,native,1743,0.01051298290056998,0,0.0,1.0
+hospitalization,cirrhosis,Cirrhosis and hepatic fibrosis,gem_forward,1743,0.01051298290056998,0,0.0,1.0
+hospitalization,cirrhosis,Cirrhosis and hepatic fibrosis,phecode,1728,0.01042250972586628,-15,-0.008605851979345954,0.9913941480206541
+hospitalization,uti,Urinary tract infection,native,3468,0.020917397991495522,0,0.0,1.0
+hospitalization,uti,Urinary tract infection,gem_forward,3468,0.020917397991495522,0,0.0,1.0
+hospitalization,uti,Urinary tract infection,phecode,3468,0.020917397991495522,0,0.0,1.0
+hospitalization,mdd,Major depressive disorder,native,0,0.0,0,,1.0
+hospitalization,mdd,Major depressive disorder,gem_forward,2933,0.01769052142706354,2933,,0.0
+hospitalization,mdd,Major depressive disorder,phecode,0,0.0,0,,1.0
+hospitalization,crc,Colorectal cancer,native,658,0.003968756597002322,0,0.0,1.0
+hospitalization,crc,Colorectal cancer,gem_forward,601,0.003624958533128261,-57,-0.08662613981762918,0.9133738601823708
+hospitalization,crc,Colorectal cancer,phecode,601,0.003624958533128261,-57,-0.08662613981762918,0.9133738601823708
+hospitalization,pe,Pulmonary embolism,native,2508,0.015127114810458699,0,0.0,1.0
+hospitalization,pe,Pulmonary embolism,gem_forward,2522,0.015211556440182152,14,0.005582137161084529,0.9944488501189532
+hospitalization,pe,Pulmonary embolism,phecode,2522,0.015211556440182152,14,0.005582137161084529,0.9944488501189532
+unit_stay,hf,Heart failure,native,16782,0.0838119400301647,0,0.0,1.0
+unit_stay,hf,Heart failure,gem_forward,16953,0.08466594084920642,171,0.0101894887379335,0.9899132896832419
+unit_stay,hf,Heart failure,phecode,16953,0.08466594084920642,171,0.0101894887379335,0.9899132896832419
+unit_stay,dm,Diabetes mellitus,native,6925,0.034584536092771456,0,0.0,1.0
+unit_stay,dm,Diabetes mellitus,gem_forward,6935,0.03463447766113647,10,0.001444043321299639,0.9985580389329488
+unit_stay,dm,Diabetes mellitus,phecode,6935,0.03463447766113647,10,0.001444043321299639,0.9985580389329488
+unit_stay,copd,Chronic obstructive pulmonary disease,native,13857,0.06920403128339843,0,0.0,1.0
+unit_stay,copd,Chronic obstructive pulmonary disease,gem_forward,13919,0.0695136690072615,62,0.0044742729306487695,0.9955456570155902
+unit_stay,copd,Chronic obstructive pulmonary disease,phecode,13857,0.06920403128339843,0,0.0,1.0
+unit_stay,ami,Acute myocardial infarction,native,10156,0.05072065683150714,0,0.0,1.0
+unit_stay,ami,Acute myocardial infarction,gem_forward,10156,0.05072065683150714,0,0.0,1.0
+unit_stay,ami,Acute myocardial infarction,phecode,10156,0.05072065683150714,0,0.0,1.0
+unit_stay,afib,Atrial fibrillation,native,16238,0.081095118711108,0,0.0,1.0
+unit_stay,afib,Atrial fibrillation,gem_forward,16921,0.08450612783043839,683,0.04206183027466437,0.9596359553217895
+unit_stay,afib,Atrial fibrillation,phecode,16238,0.081095118711108,0,0.0,1.0
+unit_stay,ckd,Chronic kidney disease,native,15210,0.07596112548318468,0,0.0,1.0
+unit_stay,ckd,Chronic kidney disease,gem_forward,15210,0.07596112548318468,0,0.0,1.0
+unit_stay,ckd,Chronic kidney disease,phecode,15356,0.07669027238131386,146,0.009598948060486522,0.9904923157072154
+unit_stay,sepsis,Sepsis,native,21638,0.108063565628215,0,0.0,1.0
+unit_stay,sepsis,Sepsis,gem_forward,24556,0.12263651527712577,2918,0.134855347074591,0.8811695715914644
+unit_stay,sepsis,Sepsis,phecode,24556,0.12263651527712577,2918,0.134855347074591,0.8811695715914644
+unit_stay,i_stroke,Cerebral infarction (ischemic stroke),native,7727,0.038589849875645496,0,0.0,1.0
+unit_stay,i_stroke,Cerebral infarction (ischemic stroke),gem_forward,4083,0.02039114236343478,-3644,-0.47159311505111945,0.5284068849488806
+unit_stay,i_stroke,Cerebral infarction (ischemic stroke),phecode,4083,0.02039114236343478,-3644,-0.47159311505111945,0.5284068849488806
+unit_stay,htn,Essential hypertension,native,24914,0.12442442342459323,0,0.0,1.0
+unit_stay,htn,Essential hypertension,gem_forward,24914,0.12442442342459323,0,0.0,1.0
+unit_stay,htn,Essential hypertension,phecode,24914,0.12442442342459323,0,0.0,1.0
+unit_stay,asthma,Asthma,native,3268,0.016320904541686228,0,0.0,1.0
+unit_stay,asthma,Asthma,gem_forward,3268,0.016320904541686228,0,0.0,1.0
+unit_stay,asthma,Asthma,phecode,3268,0.016320904541686228,0,0.0,1.0
+unit_stay,pneumonia,Pneumonia excluding tuberculosis,native,18085,0.0903193263881259,0,0.0,1.0
+unit_stay,pneumonia,Pneumonia excluding tuberculosis,gem_forward,18067,0.09022943156506887,-18,-0.0009952999723527786,0.9986731534719151
+unit_stay,pneumonia,Pneumonia excluding tuberculosis,phecode,18099,0.09038924458383692,14,0.0007741222007188278,0.9984535513089584
+unit_stay,aki,Acute kidney injury,native,18989,0.09483404416832306,0,0.0,1.0
+unit_stay,aki,Acute kidney injury,gem_forward,18989,0.09483404416832306,0,0.0,1.0
+unit_stay,aki,Acute kidney injury,phecode,18989,0.09483404416832306,0,0.0,1.0
+unit_stay,epilepsy,Epilepsy,native,6576,0.032841575356832506,0,0.0,1.0
+unit_stay,epilepsy,Epilepsy,gem_forward,6576,0.032841575356832506,0,0.0,1.0
+unit_stay,epilepsy,Epilepsy,phecode,6576,0.032841575356832506,0,0.0,1.0
+unit_stay,gi_bleed,Gastrointestinal hemorrhage,native,10002,0.049951556678685935,0,0.0,1.0
+unit_stay,gi_bleed,Gastrointestinal hemorrhage,gem_forward,10002,0.049951556678685935,0,0.0,1.0
+unit_stay,gi_bleed,Gastrointestinal hemorrhage,phecode,10209,0.0509853471438417,207,0.020695860827834433,0.9797237731413458
+unit_stay,cirrhosis,Cirrhosis and hepatic fibrosis,native,1951,0.009743599988014023,0,0.0,1.0
+unit_stay,cirrhosis,Cirrhosis and hepatic fibrosis,gem_forward,1951,0.009743599988014023,0,0.0,1.0
+unit_stay,cirrhosis,Cirrhosis and hepatic fibrosis,phecode,1932,0.0096487110081205,-19,-0.009738595592004101,0.9902614044079959
+unit_stay,uti,Urinary tract infection,native,3725,0.018603234215967317,0,0.0,1.0
+unit_stay,uti,Urinary tract infection,gem_forward,3725,0.018603234215967317,0,0.0,1.0
+unit_stay,uti,Urinary tract infection,phecode,3725,0.018603234215967317,0,0.0,1.0
+unit_stay,mdd,Major depressive disorder,native,0,0.0,0,,1.0
+unit_stay,mdd,Major depressive disorder,gem_forward,3184,0.015901395367420117,3184,,0.0
+unit_stay,mdd,Major depressive disorder,phecode,0,0.0,0,,1.0
+unit_stay,crc,Colorectal cancer,native,730,0.0036457344906459443,0,0.0,1.0
+unit_stay,crc,Colorectal cancer,gem_forward,669,0.003341090923619365,-61,-0.08356164383561644,0.9164383561643835
+unit_stay,crc,Colorectal cancer,phecode,669,0.003341090923619365,-61,-0.08356164383561644,0.9164383561643835
+unit_stay,pe,Pulmonary embolism,native,2706,0.0135141883995725,0,0.0,1.0
+unit_stay,pe,Pulmonary embolism,gem_forward,2720,0.013584106595283519,14,0.005173688100517369,0.9948529411764706
+unit_stay,pe,Pulmonary embolism,phecode,2720,0.013584106595283519,14,0.005173688100517369,0.9948529411764706

@@ -1,0 +1,4 @@
+definition,n_phenotypes,rho,asymptotic_p,permutation_p,permutation_replicates,seed,scope
+legacy_broad,18,0.5077130065212576,0.0314793470969367,0.0331596684033159,100000,20261003,only stroke redefined; other 17 definitions unchanged
+infarction_specific,18,0.4451540015039191,0.0641400920949035,0.0641693583064169,100000,20261005,only stroke redefined; other 17 definitions unchanged
+infarction_plus_436_fixed_target,18,0.3782291525091248,0.1217091164589611,0.1221487785122148,100000,20261006,only stroke redefined; other 17 definitions unchanged

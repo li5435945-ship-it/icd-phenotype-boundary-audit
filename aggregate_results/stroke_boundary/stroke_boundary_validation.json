@@ -1,0 +1,126 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "check": "set arithmetic",
+      "passed": true
+    },
+    {
+      "check": "Jaccard arithmetic",
+      "passed": true
+    },
+    {
+      "check": "specific infarction GEM membership identical",
+      "passed": true
+    },
+    {
+      "check": "all original 41 hospitals retained and identical",
+      "passed": true
+    },
+    {
+      "check": "identical cohorts have identical endpoints",
+      "passed": true
+    },
+    {
+      "check": "CI arithmetic",
+      "passed": true
+    },
+    {
+      "check": "original 18 phenotype comparison panel retained",
+      "passed": true
+    },
+    {
+      "check": "unique rank input legacy_broad MIMIC",
+      "passed": true
+    },
+    {
+      "check": "unique rank input legacy_broad eICU",
+      "passed": true
+    },
+    {
+      "check": "unique rank input exclude_43310 MIMIC",
+      "passed": true
+    },
+    {
+      "check": "unique rank input exclude_43310 eICU",
+      "passed": true
+    },
+    {
+      "check": "unique rank input infarction_specific MIMIC",
+      "passed": true
+    },
+    {
+      "check": "unique rank input infarction_specific eICU",
+      "passed": true
+    },
+    {
+      "check": "unique rank input infarction_plus_436_fixed_target MIMIC",
+      "passed": true
+    },
+    {
+      "check": "unique rank input infarction_plus_436_fixed_target eICU",
+      "passed": true
+    },
+    {
+      "check": "unique rank input infarction_or_unspecified_aligned MIMIC",
+      "passed": true
+    },
+    {
+      "check": "unique rank input infarction_or_unspecified_aligned eICU",
+      "passed": true
+    }
+  ],
+  "rank_sensitivity": [
+    {
+      "definition": "legacy_broad",
+      "n_phenotypes": 18,
+      "rho": 0.5077130065212576,
+      "asymptotic_p": 0.031479347096936706,
+      "permutation_p": 0.03315966840331597,
+      "permutation_replicates": 100000,
+      "seed": 20261003,
+      "scope": "only stroke redefined; other 17 definitions unchanged"
+    },
+    {
+      "definition": "exclude_43310",
+      "n_phenotypes": 18,
+      "rho": 0.5077130065212576,
+      "asymptotic_p": 0.031479347096936706,
+      "permutation_p": 0.033649663503364964,
+      "permutation_replicates": 100000,
+      "seed": 20261004,
+      "scope": "only stroke redefined; other 17 definitions unchanged"
+    },
+    {
+      "definition": "infarction_specific",
+      "n_phenotypes": 18,
+      "rho": 0.4451540015039191,
+      "asymptotic_p": 0.06414009209490354,
+      "permutation_p": 0.06416935830641693,
+      "permutation_replicates": 100000,
+      "seed": 20261005,
+      "scope": "only stroke redefined; other 17 definitions unchanged"
+    },
+    {
+      "definition": "infarction_plus_436_fixed_target",
+      "n_phenotypes": 18,
+      "rho": 0.3782291525091248,
+      "asymptotic_p": 0.12170911645896111,
+      "permutation_p": 0.12214877851221488,
+      "permutation_replicates": 100000,
+      "seed": 20261006,
+      "scope": "only stroke redefined; other 17 definitions unchanged"
+    },
+    {
+      "definition": "infarction_or_unspecified_aligned",
+      "n_phenotypes": 18,
+      "rho": 0.3782291525091248,
+      "asymptotic_p": 0.12170911645896111,
+      "permutation_p": 0.12266877331226687,
+      "permutation_replicates": 100000,
+      "seed": 20261007,
+      "scope": "only stroke redefined; other 17 definitions unchanged"
+    }
+  ],
+  "interpretation": "Rank sensitivity is targeted and post hoc, not a clinically harmonized 18-phenotype analysis."
+}

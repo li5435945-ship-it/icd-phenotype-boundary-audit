@@ -1,0 +1,327 @@
+comparison,partition,n_hadm_in_partition,icd_version,icd_code,n_hadm_with_defining_code,long_title
+native_vs_phecode,only_native,2995,9,43310,2667,Occlusion and stenosis of carotid artery without mention of cerebral infarction
+native_vs_phecode,only_native,2995,9,43330,809,Occlusion and stenosis of multiple and bilateral precerebral arteries without mention of cerebral infarction
+native_vs_phecode,only_native,2995,9,43320,116,Occlusion and stenosis of vertebral artery without mention of cerebral infarction
+native_vs_phecode,only_native,2995,9,43490,70,"Cerebral artery occlusion, unspecified without mention of cerebral infarction"
+native_vs_phecode,only_native,2995,9,43300,46,Occlusion and stenosis of basilar artery without mention of cerebral infarction
+native_vs_phecode,only_native,2995,9,43410,25,Cerebral embolism without mention of cerebral infarction
+native_vs_phecode,only_native,2995,9,43380,17,Occlusion and stenosis of other specified precerebral artery without mention of cerebral infarction
+native_vs_phecode,only_native,2995,9,43400,15,Cerebral thrombosis without mention of cerebral infarction
+native_vs_phecode,only_native,2995,9,43390,4,Occlusion and stenosis of unspecified precerebral artery without mention of cerebral infarction
+native_vs_phecode,only_native,2995,9,436,3,"Acute, but ill-defined, cerebrovascular disease"
+native_vs_phecode,only_phecode,4852,10,I69354,1582,Hemiplegia and hemiparesis following cerebral infarction affecting left non-dominant side
+native_vs_phecode,only_phecode,4852,10,I69351,1214,Hemiplegia and hemiparesis following cerebral infarction affecting right dominant side
+native_vs_phecode,only_phecode,4852,10,I69398,1194,Other sequelae of cerebral infarction
+native_vs_phecode,only_phecode,4852,10,I69320,632,Aphasia following cerebral infarction
+native_vs_phecode,only_phecode,4852,10,I69392,385,Facial weakness following cerebral infarction
+native_vs_phecode,only_phecode,4852,10,I69322,350,Dysarthria following cerebral infarction
+native_vs_phecode,only_phecode,4852,10,I69391,327,Dysphagia following cerebral infarction
+native_vs_phecode,only_phecode,4852,10,I69328,140,Other speech and language deficits following cerebral infarction
+native_vs_phecode,only_phecode,4852,10,I69311,128,Memory deficit following cerebral infarction
+native_vs_phecode,only_phecode,4852,10,I69319,121,Unspecified symptoms and signs involving cognitive functions following cerebral infarction
+native_vs_phecode,only_phecode,4852,10,I69359,78,Hemiplegia and hemiparesis following cerebral infarction affecting unspecified side
+native_vs_phecode,only_phecode,4852,10,I69334,75,Monoplegia of upper limb following cerebral infarction affecting left non-dominant side
+native_vs_phecode,only_phecode,4852,10,I69331,65,Monoplegia of upper limb following cerebral infarction affecting right dominant side
+native_vs_phecode,only_phecode,4852,10,I69344,60,Monoplegia of lower limb following cerebral infarction affecting left non-dominant side
+native_vs_phecode,only_phecode,4852,10,I69393,55,Ataxia following cerebral infarction
+native_vs_phecode,only_phecode,4852,10,I69318,50,Other symptoms and signs involving cognitive functions following cerebral infarction
+native_vs_phecode,only_phecode,4852,10,I6930,47,Unspecified sequelae of cerebral infarction
+native_vs_phecode,only_phecode,4852,10,I69312,47,Visuospatial deficit and spatial neglect following cerebral infarction
+native_vs_phecode,only_phecode,4852,10,I69341,37,Monoplegia of lower limb following cerebral infarction affecting right dominant side
+native_vs_phecode,only_phecode,4852,10,I6931,29,Cognitive deficits following cerebral infarction
+native_vs_phecode,only_phecode,4852,10,I69321,22,Dysphasia following cerebral infarction
+native_vs_phecode,only_phecode,4852,10,I69365,18,"Other paralytic syndrome following cerebral infarction, bilateral"
+native_vs_phecode,only_phecode,4852,10,I69323,15,Fluency disorder following cerebral infarction
+native_vs_phecode,only_phecode,4852,10,I69353,14,Hemiplegia and hemiparesis following cerebral infarction affecting right non-dominant side
+native_vs_phecode,only_phecode,4852,10,I69390,12,Apraxia following cerebral infarction
+native_vs_phecode,only_phecode,4852,10,I69352,12,Hemiplegia and hemiparesis following cerebral infarction affecting left dominant side
+native_vs_phecode,only_phecode,4852,10,I69315,9,Cognitive social or emotional deficit following cerebral infarction
+native_vs_phecode,only_phecode,4852,10,I69310,7,Attention and concentration deficit following cerebral infarction
+native_vs_phecode,only_phecode,4852,10,I69314,7,Frontal lobe and executive function deficit following cerebral infarction
+native_vs_phecode,only_phecode,4852,10,I69369,5,Other paralytic syndrome following cerebral infarction affecting unspecified side
+native_vs_phecode,intersection,9022,9,43491,1886,"Cerebral artery occlusion, unspecified with cerebral infarction"
+native_vs_phecode,intersection,9022,9,43411,1599,Cerebral embolism with cerebral infarction
+native_vs_phecode,intersection,9022,10,I639,1078,"Cerebral infarction, unspecified"
+native_vs_phecode,intersection,9022,10,I63412,559,Cerebral infarction due to embolism of left middle cerebral artery
+native_vs_phecode,intersection,9022,10,I6340,539,Cerebral infarction due to embolism of unspecified cerebral artery
+native_vs_phecode,intersection,9022,10,I63411,469,Cerebral infarction due to embolism of right middle cerebral artery
+native_vs_phecode,intersection,9022,10,I6389,385,Other cerebral infarction
+native_vs_phecode,intersection,9022,9,43311,319,Occlusion and stenosis of carotid artery with cerebral infarction
+native_vs_phecode,intersection,9022,10,I638,238,Other cerebral infarction
+native_vs_phecode,intersection,9022,9,43310,225,Occlusion and stenosis of carotid artery without mention of cerebral infarction
+native_vs_phecode,intersection,9022,10,I63512,128,Cerebral infarction due to unspecified occlusion or stenosis of left middle cerebral artery
+native_vs_phecode,intersection,9022,10,I6349,125,Cerebral infarction due to embolism of other cerebral artery
+native_vs_phecode,intersection,9022,10,I6381,124,Other cerebral infarction due to occlusion or stenosis of small artery
+native_vs_phecode,intersection,9022,10,I63511,123,Cerebral infarction due to unspecified occlusion or stenosis of right middle cerebral artery
+native_vs_phecode,intersection,9022,10,I63432,118,Cerebral infarction due to embolism of left posterior cerebral artery
+native_vs_phecode,intersection,9022,9,43401,113,Cerebral thrombosis with cerebral infarction
+native_vs_phecode,intersection,9022,10,I69354,101,Hemiplegia and hemiparesis following cerebral infarction affecting left non-dominant side
+native_vs_phecode,intersection,9022,10,I69398,98,Other sequelae of cerebral infarction
+native_vs_phecode,intersection,9022,9,43331,96,Occlusion and stenosis of multiple and bilateral precerebral arteries with cerebral infarction
+native_vs_phecode,intersection,9022,10,I63431,93,Cerebral infarction due to embolism of right posterior cerebral artery
+native_vs_phecode,intersection,9022,10,I63442,91,Cerebral infarction due to embolism of left cerebellar artery
+native_vs_phecode,intersection,9022,10,I63231,88,Cerebral infarction due to unspecified occlusion or stenosis of right carotid arteries
+native_vs_phecode,intersection,9022,10,I63441,87,Cerebral infarction due to embolism of right cerebellar artery
+native_vs_phecode,intersection,9022,9,43330,85,Occlusion and stenosis of multiple and bilateral precerebral arteries without mention of cerebral infarction
+native_vs_phecode,intersection,9022,10,I63131,84,Cerebral infarction due to embolism of right carotid artery
+native_vs_phecode,intersection,9022,10,I63132,84,Cerebral infarction due to embolism of left carotid artery
+native_vs_phecode,intersection,9022,10,I63312,79,Cerebral infarction due to thrombosis of left middle cerebral artery
+native_vs_phecode,intersection,9022,10,I63311,76,Cerebral infarction due to thrombosis of right middle cerebral artery
+native_vs_phecode,intersection,9022,10,I69351,76,Hemiplegia and hemiparesis following cerebral infarction affecting right dominant side
+native_vs_phecode,intersection,9022,10,I63232,74,Cerebral infarction due to unspecified occlusion or stenosis of left carotid arteries
+native_vs_gem_forward,only_native,2995,9,43310,2667,Occlusion and stenosis of carotid artery without mention of cerebral infarction
+native_vs_gem_forward,only_native,2995,9,43330,809,Occlusion and stenosis of multiple and bilateral precerebral arteries without mention of cerebral infarction
+native_vs_gem_forward,only_native,2995,9,43320,116,Occlusion and stenosis of vertebral artery without mention of cerebral infarction
+native_vs_gem_forward,only_native,2995,9,43490,70,"Cerebral artery occlusion, unspecified without mention of cerebral infarction"
+native_vs_gem_forward,only_native,2995,9,43300,46,Occlusion and stenosis of basilar artery without mention of cerebral infarction
+native_vs_gem_forward,only_native,2995,9,43410,25,Cerebral embolism without mention of cerebral infarction
+native_vs_gem_forward,only_native,2995,9,43380,17,Occlusion and stenosis of other specified precerebral artery without mention of cerebral infarction
+native_vs_gem_forward,only_native,2995,9,43400,15,Cerebral thrombosis without mention of cerebral infarction
+native_vs_gem_forward,only_native,2995,9,43390,4,Occlusion and stenosis of unspecified precerebral artery without mention of cerebral infarction
+native_vs_gem_forward,only_native,2995,9,436,3,"Acute, but ill-defined, cerebrovascular disease"
+native_vs_gem_forward,intersection,9022,9,43491,1886,"Cerebral artery occlusion, unspecified with cerebral infarction"
+native_vs_gem_forward,intersection,9022,9,43411,1599,Cerebral embolism with cerebral infarction
+native_vs_gem_forward,intersection,9022,10,I639,1078,"Cerebral infarction, unspecified"
+native_vs_gem_forward,intersection,9022,10,I63412,559,Cerebral infarction due to embolism of left middle cerebral artery
+native_vs_gem_forward,intersection,9022,10,I6340,539,Cerebral infarction due to embolism of unspecified cerebral artery
+native_vs_gem_forward,intersection,9022,10,I63411,469,Cerebral infarction due to embolism of right middle cerebral artery
+native_vs_gem_forward,intersection,9022,10,I6389,385,Other cerebral infarction
+native_vs_gem_forward,intersection,9022,9,43311,319,Occlusion and stenosis of carotid artery with cerebral infarction
+native_vs_gem_forward,intersection,9022,10,I638,238,Other cerebral infarction
+native_vs_gem_forward,intersection,9022,9,43310,225,Occlusion and stenosis of carotid artery without mention of cerebral infarction
+native_vs_gem_forward,intersection,9022,10,I63512,128,Cerebral infarction due to unspecified occlusion or stenosis of left middle cerebral artery
+native_vs_gem_forward,intersection,9022,10,I6349,125,Cerebral infarction due to embolism of other cerebral artery
+native_vs_gem_forward,intersection,9022,10,I6381,124,Other cerebral infarction due to occlusion or stenosis of small artery
+native_vs_gem_forward,intersection,9022,10,I63511,123,Cerebral infarction due to unspecified occlusion or stenosis of right middle cerebral artery
+native_vs_gem_forward,intersection,9022,10,I63432,118,Cerebral infarction due to embolism of left posterior cerebral artery
+native_vs_gem_forward,intersection,9022,9,43401,113,Cerebral thrombosis with cerebral infarction
+native_vs_gem_forward,intersection,9022,9,43331,96,Occlusion and stenosis of multiple and bilateral precerebral arteries with cerebral infarction
+native_vs_gem_forward,intersection,9022,10,I63431,93,Cerebral infarction due to embolism of right posterior cerebral artery
+native_vs_gem_forward,intersection,9022,10,I63442,91,Cerebral infarction due to embolism of left cerebellar artery
+native_vs_gem_forward,intersection,9022,10,I63231,88,Cerebral infarction due to unspecified occlusion or stenosis of right carotid arteries
+native_vs_gem_forward,intersection,9022,10,I63441,87,Cerebral infarction due to embolism of right cerebellar artery
+native_vs_gem_forward,intersection,9022,9,43330,85,Occlusion and stenosis of multiple and bilateral precerebral arteries without mention of cerebral infarction
+native_vs_gem_forward,intersection,9022,10,I63131,84,Cerebral infarction due to embolism of right carotid artery
+native_vs_gem_forward,intersection,9022,10,I63132,84,Cerebral infarction due to embolism of left carotid artery
+native_vs_gem_forward,intersection,9022,10,I63312,79,Cerebral infarction due to thrombosis of left middle cerebral artery
+native_vs_gem_forward,intersection,9022,10,I63311,76,Cerebral infarction due to thrombosis of right middle cerebral artery
+native_vs_gem_forward,intersection,9022,10,I63232,74,Cerebral infarction due to unspecified occlusion or stenosis of left carotid arteries
+native_vs_gem_forward,intersection,9022,10,I63443,72,Cerebral infarction due to embolism of bilateral cerebellar arteries
+native_vs_gem_forward,intersection,9022,9,43321,71,Occlusion and stenosis of vertebral artery with cerebral infarction
+native_vs_gem_forward,intersection,9022,10,I6310,67,Cerebral infarction due to embolism of unspecified precerebral artery
+native_vs_ccsr,only_native,2989,9,43310,2663,Occlusion and stenosis of carotid artery without mention of cerebral infarction
+native_vs_ccsr,only_native,2989,9,43330,808,Occlusion and stenosis of multiple and bilateral precerebral arteries without mention of cerebral infarction
+native_vs_ccsr,only_native,2989,9,43320,116,Occlusion and stenosis of vertebral artery without mention of cerebral infarction
+native_vs_ccsr,only_native,2989,9,43490,70,"Cerebral artery occlusion, unspecified without mention of cerebral infarction"
+native_vs_ccsr,only_native,2989,9,43300,45,Occlusion and stenosis of basilar artery without mention of cerebral infarction
+native_vs_ccsr,only_native,2989,9,43410,25,Cerebral embolism without mention of cerebral infarction
+native_vs_ccsr,only_native,2989,9,43380,17,Occlusion and stenosis of other specified precerebral artery without mention of cerebral infarction
+native_vs_ccsr,only_native,2989,9,43400,15,Cerebral thrombosis without mention of cerebral infarction
+native_vs_ccsr,only_native,2989,9,43390,4,Occlusion and stenosis of unspecified precerebral artery without mention of cerebral infarction
+native_vs_ccsr,only_native,2989,9,436,3,"Acute, but ill-defined, cerebrovascular disease"
+native_vs_ccsr,only_ccsr,939,9,99702,117,Iatrogenic cerebrovascular infarction or hemorrhage
+native_vs_ccsr,only_ccsr,939,10,R29700,103,NIHSS score 0
+native_vs_ccsr,only_ccsr,939,10,R29702,76,NIHSS score 2
+native_vs_ccsr,only_ccsr,939,10,R29701,69,NIHSS score 1
+native_vs_ccsr,only_ccsr,939,10,R29704,54,NIHSS score 4
+native_vs_ccsr,only_ccsr,939,10,R29703,50,NIHSS score 3
+native_vs_ccsr,only_ccsr,939,10,R29705,43,NIHSS score 5
+native_vs_ccsr,only_ccsr,939,10,R29706,34,NIHSS score 6
+native_vs_ccsr,only_ccsr,939,10,R29707,31,NIHSS score 7
+native_vs_ccsr,only_ccsr,939,10,I97821,26,Postprocedural cerebrovascular infarction following other surgery
+native_vs_ccsr,only_ccsr,939,10,R29710,24,NIHSS score 10
+native_vs_ccsr,only_ccsr,939,10,R29708,24,NIHSS score 8
+native_vs_ccsr,only_ccsr,939,10,R29709,22,NIHSS score 9
+native_vs_ccsr,only_ccsr,939,10,R29713,19,NIHSS score 13
+native_vs_ccsr,only_ccsr,939,10,R29717,19,NIHSS score 17
+native_vs_ccsr,only_ccsr,939,10,R29712,19,NIHSS score 12
+native_vs_ccsr,only_ccsr,939,10,R29715,18,NIHSS score 15
+native_vs_ccsr,only_ccsr,939,10,R29711,17,NIHSS score 11
+native_vs_ccsr,only_ccsr,939,10,R29714,16,NIHSS score 14
+native_vs_ccsr,only_ccsr,939,10,R29716,14,NIHSS score 16
+native_vs_ccsr,only_ccsr,939,10,R29722,13,NIHSS score 22
+native_vs_ccsr,only_ccsr,939,10,R29721,13,NIHSS score 21
+native_vs_ccsr,only_ccsr,939,10,R29718,12,NIHSS score 18
+native_vs_ccsr,only_ccsr,939,10,R29726,11,NIHSS score 26
+native_vs_ccsr,only_ccsr,939,10,R29724,11,NIHSS score 24
+native_vs_ccsr,only_ccsr,939,10,R29719,10,NIHSS score 19
+native_vs_ccsr,only_ccsr,939,10,R29729,10,NIHSS score 29
+native_vs_ccsr,only_ccsr,939,10,R29723,9,NIHSS score 23
+native_vs_ccsr,only_ccsr,939,10,R29730,8,NIHSS score 30
+native_vs_ccsr,only_ccsr,939,10,R29720,8,NIHSS score 20
+native_vs_ccsr,intersection,9028,9,43491,1886,"Cerebral artery occlusion, unspecified with cerebral infarction"
+native_vs_ccsr,intersection,9028,9,43411,1599,Cerebral embolism with cerebral infarction
+native_vs_ccsr,intersection,9028,10,I639,1078,"Cerebral infarction, unspecified"
+native_vs_ccsr,intersection,9028,10,I63412,559,Cerebral infarction due to embolism of left middle cerebral artery
+native_vs_ccsr,intersection,9028,10,I6340,539,Cerebral infarction due to embolism of unspecified cerebral artery
+native_vs_ccsr,intersection,9028,10,I63411,469,Cerebral infarction due to embolism of right middle cerebral artery
+native_vs_ccsr,intersection,9028,10,I6389,385,Other cerebral infarction
+native_vs_ccsr,intersection,9028,9,43311,319,Occlusion and stenosis of carotid artery with cerebral infarction
+native_vs_ccsr,intersection,9028,9,99702,300,Iatrogenic cerebrovascular infarction or hemorrhage
+native_vs_ccsr,intersection,9028,10,R29700,274,NIHSS score 0
+native_vs_ccsr,intersection,9028,10,I638,238,Other cerebral infarction
+native_vs_ccsr,intersection,9028,9,43310,229,Occlusion and stenosis of carotid artery without mention of cerebral infarction
+native_vs_ccsr,intersection,9028,10,R29701,215,NIHSS score 1
+native_vs_ccsr,intersection,9028,10,R29702,214,NIHSS score 2
+native_vs_ccsr,intersection,9028,10,R29703,179,NIHSS score 3
+native_vs_ccsr,intersection,9028,10,R29704,154,NIHSS score 4
+native_vs_ccsr,intersection,9028,10,I63512,128,Cerebral infarction due to unspecified occlusion or stenosis of left middle cerebral artery
+native_vs_ccsr,intersection,9028,10,I6349,125,Cerebral infarction due to embolism of other cerebral artery
+native_vs_ccsr,intersection,9028,10,I6381,124,Other cerebral infarction due to occlusion or stenosis of small artery
+native_vs_ccsr,intersection,9028,10,I63511,123,Cerebral infarction due to unspecified occlusion or stenosis of right middle cerebral artery
+native_vs_ccsr,intersection,9028,10,I63432,118,Cerebral infarction due to embolism of left posterior cerebral artery
+native_vs_ccsr,intersection,9028,10,R29706,114,NIHSS score 6
+native_vs_ccsr,intersection,9028,9,43401,113,Cerebral thrombosis with cerebral infarction
+native_vs_ccsr,intersection,9028,10,I97821,108,Postprocedural cerebrovascular infarction following other surgery
+native_vs_ccsr,intersection,9028,10,R29705,104,NIHSS score 5
+native_vs_ccsr,intersection,9028,10,I97820,98,Postprocedural cerebrovascular infarction following cardiac surgery
+native_vs_ccsr,intersection,9028,9,43331,96,Occlusion and stenosis of multiple and bilateral precerebral arteries with cerebral infarction
+native_vs_ccsr,intersection,9028,10,R29708,93,NIHSS score 8
+native_vs_ccsr,intersection,9028,10,I63431,93,Cerebral infarction due to embolism of right posterior cerebral artery
+native_vs_ccsr,intersection,9028,10,I63442,91,Cerebral infarction due to embolism of left cerebellar artery
+native_vs_phecode|era10,only_phecode,4852,10,I69354,1582,Hemiplegia and hemiparesis following cerebral infarction affecting left non-dominant side
+native_vs_phecode|era10,only_phecode,4852,10,I69351,1214,Hemiplegia and hemiparesis following cerebral infarction affecting right dominant side
+native_vs_phecode|era10,only_phecode,4852,10,I69398,1194,Other sequelae of cerebral infarction
+native_vs_phecode|era10,only_phecode,4852,10,I69320,632,Aphasia following cerebral infarction
+native_vs_phecode|era10,only_phecode,4852,10,I69392,385,Facial weakness following cerebral infarction
+native_vs_phecode|era10,only_phecode,4852,10,I69322,350,Dysarthria following cerebral infarction
+native_vs_phecode|era10,only_phecode,4852,10,I69391,327,Dysphagia following cerebral infarction
+native_vs_phecode|era10,only_phecode,4852,10,I69328,140,Other speech and language deficits following cerebral infarction
+native_vs_phecode|era10,only_phecode,4852,10,I69311,128,Memory deficit following cerebral infarction
+native_vs_phecode|era10,only_phecode,4852,10,I69319,121,Unspecified symptoms and signs involving cognitive functions following cerebral infarction
+native_vs_phecode|era10,only_phecode,4852,10,I69359,78,Hemiplegia and hemiparesis following cerebral infarction affecting unspecified side
+native_vs_phecode|era10,only_phecode,4852,10,I69334,75,Monoplegia of upper limb following cerebral infarction affecting left non-dominant side
+native_vs_phecode|era10,only_phecode,4852,10,I69331,65,Monoplegia of upper limb following cerebral infarction affecting right dominant side
+native_vs_phecode|era10,only_phecode,4852,10,I69344,60,Monoplegia of lower limb following cerebral infarction affecting left non-dominant side
+native_vs_phecode|era10,only_phecode,4852,10,I69393,55,Ataxia following cerebral infarction
+native_vs_phecode|era10,only_phecode,4852,10,I69318,50,Other symptoms and signs involving cognitive functions following cerebral infarction
+native_vs_phecode|era10,only_phecode,4852,10,I6930,47,Unspecified sequelae of cerebral infarction
+native_vs_phecode|era10,only_phecode,4852,10,I69312,47,Visuospatial deficit and spatial neglect following cerebral infarction
+native_vs_phecode|era10,only_phecode,4852,10,I69341,37,Monoplegia of lower limb following cerebral infarction affecting right dominant side
+native_vs_phecode|era10,only_phecode,4852,10,I6931,29,Cognitive deficits following cerebral infarction
+native_vs_phecode|era10,only_phecode,4852,10,I69321,22,Dysphasia following cerebral infarction
+native_vs_phecode|era10,only_phecode,4852,10,I69365,18,"Other paralytic syndrome following cerebral infarction, bilateral"
+native_vs_phecode|era10,only_phecode,4852,10,I69323,15,Fluency disorder following cerebral infarction
+native_vs_phecode|era10,only_phecode,4852,10,I69353,14,Hemiplegia and hemiparesis following cerebral infarction affecting right non-dominant side
+native_vs_phecode|era10,only_phecode,4852,10,I69390,12,Apraxia following cerebral infarction
+native_vs_phecode|era10,only_phecode,4852,10,I69352,12,Hemiplegia and hemiparesis following cerebral infarction affecting left dominant side
+native_vs_phecode|era10,only_phecode,4852,10,I69315,9,Cognitive social or emotional deficit following cerebral infarction
+native_vs_phecode|era10,only_phecode,4852,10,I69310,7,Attention and concentration deficit following cerebral infarction
+native_vs_phecode|era10,only_phecode,4852,10,I69314,7,Frontal lobe and executive function deficit following cerebral infarction
+native_vs_phecode|era10,only_phecode,4852,10,I69369,5,Other paralytic syndrome following cerebral infarction affecting unspecified side
+native_vs_phecode|era10,intersection,5101,10,I639,1078,"Cerebral infarction, unspecified"
+native_vs_phecode|era10,intersection,5101,10,I63412,559,Cerebral infarction due to embolism of left middle cerebral artery
+native_vs_phecode|era10,intersection,5101,10,I6340,539,Cerebral infarction due to embolism of unspecified cerebral artery
+native_vs_phecode|era10,intersection,5101,10,I63411,469,Cerebral infarction due to embolism of right middle cerebral artery
+native_vs_phecode|era10,intersection,5101,10,I6389,385,Other cerebral infarction
+native_vs_phecode|era10,intersection,5101,10,I638,238,Other cerebral infarction
+native_vs_phecode|era10,intersection,5101,10,I63512,128,Cerebral infarction due to unspecified occlusion or stenosis of left middle cerebral artery
+native_vs_phecode|era10,intersection,5101,10,I6349,125,Cerebral infarction due to embolism of other cerebral artery
+native_vs_phecode|era10,intersection,5101,10,I6381,124,Other cerebral infarction due to occlusion or stenosis of small artery
+native_vs_phecode|era10,intersection,5101,10,I63511,123,Cerebral infarction due to unspecified occlusion or stenosis of right middle cerebral artery
+native_vs_phecode|era10,intersection,5101,10,I63432,118,Cerebral infarction due to embolism of left posterior cerebral artery
+native_vs_phecode|era10,intersection,5101,10,I69354,101,Hemiplegia and hemiparesis following cerebral infarction affecting left non-dominant side
+native_vs_phecode|era10,intersection,5101,10,I69398,98,Other sequelae of cerebral infarction
+native_vs_phecode|era10,intersection,5101,10,I63431,93,Cerebral infarction due to embolism of right posterior cerebral artery
+native_vs_phecode|era10,intersection,5101,10,I63442,91,Cerebral infarction due to embolism of left cerebellar artery
+native_vs_phecode|era10,intersection,5101,10,I63231,88,Cerebral infarction due to unspecified occlusion or stenosis of right carotid arteries
+native_vs_phecode|era10,intersection,5101,10,I63441,87,Cerebral infarction due to embolism of right cerebellar artery
+native_vs_phecode|era10,intersection,5101,10,I63131,84,Cerebral infarction due to embolism of right carotid artery
+native_vs_phecode|era10,intersection,5101,10,I63132,84,Cerebral infarction due to embolism of left carotid artery
+native_vs_phecode|era10,intersection,5101,10,I63312,79,Cerebral infarction due to thrombosis of left middle cerebral artery
+native_vs_phecode|era10,intersection,5101,10,I69351,76,Hemiplegia and hemiparesis following cerebral infarction affecting right dominant side
+native_vs_phecode|era10,intersection,5101,10,I63311,76,Cerebral infarction due to thrombosis of right middle cerebral artery
+native_vs_phecode|era10,intersection,5101,10,I63232,74,Cerebral infarction due to unspecified occlusion or stenosis of left carotid arteries
+native_vs_phecode|era10,intersection,5101,10,I63443,72,Cerebral infarction due to embolism of bilateral cerebellar arteries
+native_vs_phecode|era10,intersection,5101,10,I6310,67,Cerebral infarction due to embolism of unspecified precerebral artery
+native_vs_phecode|era10,intersection,5101,10,I69392,58,Facial weakness following cerebral infarction
+native_vs_phecode|era10,intersection,5101,10,I69322,55,Dysarthria following cerebral infarction
+native_vs_phecode|era10,intersection,5101,10,I63422,50,Cerebral infarction due to embolism of left anterior cerebral artery
+native_vs_phecode|era10,intersection,5101,10,I6319,49,Cerebral infarction due to embolism of other precerebral artery
+native_vs_phecode|era10,intersection,5101,10,I69320,48,Aphasia following cerebral infarction
+native_vs_phecode|era9,only_native,2995,9,43310,2667,Occlusion and stenosis of carotid artery without mention of cerebral infarction
+native_vs_phecode|era9,only_native,2995,9,43330,809,Occlusion and stenosis of multiple and bilateral precerebral arteries without mention of cerebral infarction
+native_vs_phecode|era9,only_native,2995,9,43320,116,Occlusion and stenosis of vertebral artery without mention of cerebral infarction
+native_vs_phecode|era9,only_native,2995,9,43490,70,"Cerebral artery occlusion, unspecified without mention of cerebral infarction"
+native_vs_phecode|era9,only_native,2995,9,43300,46,Occlusion and stenosis of basilar artery without mention of cerebral infarction
+native_vs_phecode|era9,only_native,2995,9,43410,25,Cerebral embolism without mention of cerebral infarction
+native_vs_phecode|era9,only_native,2995,9,43380,17,Occlusion and stenosis of other specified precerebral artery without mention of cerebral infarction
+native_vs_phecode|era9,only_native,2995,9,43400,15,Cerebral thrombosis without mention of cerebral infarction
+native_vs_phecode|era9,only_native,2995,9,43390,4,Occlusion and stenosis of unspecified precerebral artery without mention of cerebral infarction
+native_vs_phecode|era9,only_native,2995,9,436,3,"Acute, but ill-defined, cerebrovascular disease"
+native_vs_phecode|era9,intersection,3921,9,43491,1886,"Cerebral artery occlusion, unspecified with cerebral infarction"
+native_vs_phecode|era9,intersection,3921,9,43411,1599,Cerebral embolism with cerebral infarction
+native_vs_phecode|era9,intersection,3921,9,43311,319,Occlusion and stenosis of carotid artery with cerebral infarction
+native_vs_phecode|era9,intersection,3921,9,43310,225,Occlusion and stenosis of carotid artery without mention of cerebral infarction
+native_vs_phecode|era9,intersection,3921,9,43401,113,Cerebral thrombosis with cerebral infarction
+native_vs_phecode|era9,intersection,3921,9,43331,96,Occlusion and stenosis of multiple and bilateral precerebral arteries with cerebral infarction
+native_vs_phecode|era9,intersection,3921,9,43330,85,Occlusion and stenosis of multiple and bilateral precerebral arteries without mention of cerebral infarction
+native_vs_phecode|era9,intersection,3921,9,43321,71,Occlusion and stenosis of vertebral artery with cerebral infarction
+native_vs_phecode|era9,intersection,3921,9,43320,52,Occlusion and stenosis of vertebral artery without mention of cerebral infarction
+native_vs_phecode|era9,intersection,3921,9,43301,49,Occlusion and stenosis of basilar artery with cerebral infarction
+native_vs_phecode|era9,intersection,3921,9,43381,16,Occlusion and stenosis of other specified precerebral artery with cerebral infarction
+native_vs_phecode|era9,intersection,3921,9,43300,7,Occlusion and stenosis of basilar artery without mention of cerebral infarction
+native_vs_phecode|era9,intersection,3921,9,43380,2,Occlusion and stenosis of other specified precerebral artery without mention of cerebral infarction
+native_vs_phecode|era9,intersection,3921,9,43391,2,Occlusion and stenosis of unspecified precerebral artery with cerebral infarction
+native_vs_phecode|era9,intersection,3921,9,43400,1,Cerebral thrombosis without mention of cerebral infarction
+native_vs_phecode|era9,intersection,3921,9,43410,1,Cerebral embolism without mention of cerebral infarction
+native_vs_ccsr|era10,only_ccsr,822,10,R29700,103,NIHSS score 0
+native_vs_ccsr|era10,only_ccsr,822,10,R29702,76,NIHSS score 2
+native_vs_ccsr|era10,only_ccsr,822,10,R29701,69,NIHSS score 1
+native_vs_ccsr|era10,only_ccsr,822,10,R29704,54,NIHSS score 4
+native_vs_ccsr|era10,only_ccsr,822,10,R29703,50,NIHSS score 3
+native_vs_ccsr|era10,only_ccsr,822,10,R29705,43,NIHSS score 5
+native_vs_ccsr|era10,only_ccsr,822,10,R29706,34,NIHSS score 6
+native_vs_ccsr|era10,only_ccsr,822,10,R29707,31,NIHSS score 7
+native_vs_ccsr|era10,only_ccsr,822,10,I97821,26,Postprocedural cerebrovascular infarction following other surgery
+native_vs_ccsr|era10,only_ccsr,822,10,R29708,24,NIHSS score 8
+native_vs_ccsr|era10,only_ccsr,822,10,R29710,24,NIHSS score 10
+native_vs_ccsr|era10,only_ccsr,822,10,R29709,22,NIHSS score 9
+native_vs_ccsr|era10,only_ccsr,822,10,R29712,19,NIHSS score 12
+native_vs_ccsr|era10,only_ccsr,822,10,R29717,19,NIHSS score 17
+native_vs_ccsr|era10,only_ccsr,822,10,R29713,19,NIHSS score 13
+native_vs_ccsr|era10,only_ccsr,822,10,R29715,18,NIHSS score 15
+native_vs_ccsr|era10,only_ccsr,822,10,R29711,17,NIHSS score 11
+native_vs_ccsr|era10,only_ccsr,822,10,R29714,16,NIHSS score 14
+native_vs_ccsr|era10,only_ccsr,822,10,R29716,14,NIHSS score 16
+native_vs_ccsr|era10,only_ccsr,822,10,R29722,13,NIHSS score 22
+native_vs_ccsr|era10,only_ccsr,822,10,R29721,13,NIHSS score 21
+native_vs_ccsr|era10,only_ccsr,822,10,R29718,12,NIHSS score 18
+native_vs_ccsr|era10,only_ccsr,822,10,R29724,11,NIHSS score 24
+native_vs_ccsr|era10,only_ccsr,822,10,R29726,11,NIHSS score 26
+native_vs_ccsr|era10,only_ccsr,822,10,R29729,10,NIHSS score 29
+native_vs_ccsr|era10,only_ccsr,822,10,R29719,10,NIHSS score 19
+native_vs_ccsr|era10,only_ccsr,822,10,R29723,9,NIHSS score 23
+native_vs_ccsr|era10,only_ccsr,822,10,R29730,8,NIHSS score 30
+native_vs_ccsr|era10,only_ccsr,822,10,R29720,8,NIHSS score 20
+native_vs_ccsr|era10,only_ccsr,822,10,R29731,6,NIHSS score 31
+native_vs_ccsr|era10,intersection,5101,10,I639,1078,"Cerebral infarction, unspecified"
+native_vs_ccsr|era10,intersection,5101,10,I63412,559,Cerebral infarction due to embolism of left middle cerebral artery
+native_vs_ccsr|era10,intersection,5101,10,I6340,539,Cerebral infarction due to embolism of unspecified cerebral artery
+native_vs_ccsr|era10,intersection,5101,10,I63411,469,Cerebral infarction due to embolism of right middle cerebral artery
+native_vs_ccsr|era10,intersection,5101,10,I6389,385,Other cerebral infarction
+native_vs_ccsr|era10,intersection,5101,10,R29700,274,NIHSS score 0
+native_vs_ccsr|era10,intersection,5101,10,I638,238,Other cerebral infarction
+native_vs_ccsr|era10,intersection,5101,10,R29701,215,NIHSS score 1
+native_vs_ccsr|era10,intersection,5101,10,R29702,214,NIHSS score 2
+native_vs_ccsr|era10,intersection,5101,10,R29703,179,NIHSS score 3
+native_vs_ccsr|era10,intersection,5101,10,R29704,154,NIHSS score 4
+native_vs_ccsr|era10,intersection,5101,10,I63512,128,Cerebral infarction due to unspecified occlusion or stenosis of left middle cerebral artery
+native_vs_ccsr|era10,intersection,5101,10,I6349,125,Cerebral infarction due to embolism of other cerebral artery
+native_vs_ccsr|era10,intersection,5101,10,I6381,124,Other cerebral infarction due to occlusion or stenosis of small artery
+native_vs_ccsr|era10,intersection,5101,10,I63511,123,Cerebral infarction due to unspecified occlusion or stenosis of right middle cerebral artery
+native_vs_ccsr|era10,intersection,5101,10,I63432,118,Cerebral infarction due to embolism of left posterior cerebral artery
+native_vs_ccsr|era10,intersection,5101,10,R29706,114,NIHSS score 6
+native_vs_ccsr|era10,intersection,5101,10,I97821,108,Postprocedural cerebrovascular infarction following other surgery
+native_vs_ccsr|era10,intersection,5101,10,R29705,104,NIHSS score 5
+native_vs_ccsr|era10,intersection,5101,10,I97820,98,Postprocedural cerebrovascular infarction following cardiac surgery
+native_vs_ccsr|era10,intersection,5101,10,R29708,93,NIHSS score 8
+native_vs_ccsr|era10,intersection,5101,10,I63431,93,Cerebral infarction due to embolism of right posterior cerebral artery
+native_vs_ccsr|era10,intersection,5101,10,I63442,91,Cerebral infarction due to embolism of left cerebellar artery
+native_vs_ccsr|era10,intersection,5101,10,I63231,88,Cerebral infarction due to unspecified occlusion or stenosis of right carotid arteries
+native_vs_ccsr|era10,intersection,5101,10,I63441,87,Cerebral infarction due to embolism of right cerebellar artery
+native_vs_ccsr|era10,intersection,5101,10,I63131,84,Cerebral infarction due to embolism of right carotid artery
+native_vs_ccsr|era10,intersection,5101,10,I63132,84,Cerebral infarction due to embolism of left carotid artery
+native_vs_ccsr|era10,intersection,5101,10,I63312,79,Cerebral infarction due to thrombosis of left middle cerebral artery
+native_vs_ccsr|era10,intersection,5101,10,I63311,76,Cerebral infarction due to thrombosis of right middle cerebral artery
+native_vs_ccsr|era10,intersection,5101,10,I63232,74,Cerebral infarction due to unspecified occlusion or stenosis of left carotid arteries

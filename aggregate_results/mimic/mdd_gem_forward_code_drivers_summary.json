@@ -1,0 +1,13 @@
+{
+  "phenotype": "major depressive disorder",
+  "stratum": "icd9",
+  "native_n": 4333,
+  "gem_forward_n": 40707,
+  "intersection": 4333,
+  "native_only": 0,
+  "gem_only": 36374,
+  "jaccard": 0.10644360920726165,
+  "qualifying_source_codes": 17,
+  "top_10_cumulative_gem_only_coverage": 1.0,
+  "output": "<LOCAL_ANALYSIS_ROOT>/results/mdd_gem_forward_code_drivers.csv"
+}

@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "n_phenotypes": 19,
+  "n_paths": 5,
+  "summary_rows": 95,
+  "pairwise_metric_rows": 342,
+  "downstream_estimate_rows": 225,
+  "downstream_effect_rows": 180,
+  "provenance_records": 19,
+  "regression_checks": {
+    "hf": {
+      "native": 80758,
+      "gem_forward": 80762,
+      "phecode": 80933,
+      "ccsr": 80965
+    },
+    "dm": {
+      "native": 132877,
+      "gem_forward": 133640,
+      "phecode": 135157,
+      "ccsr": 136037
+    },
+    "copd": {
+      "native": 45379,
+      "gem_forward": 50902,
+      "phecode": 49145,
+      "ccsr": 50901
+    },
+    "ami": {
+      "native": 16537,
+      "gem_forward": 16537,
+      "phecode": 16509,
+      "ccsr": 16537
+    },
+    "afib": {
+      "native": 79779,
+      "gem_forward": 80989,
+      "phecode": 78437,
+      "ccsr": 97197
+    },
+    "ckd": {
+      "native": 82860,
+      "gem_forward": 82860,
+      "phecode": 83436,
+      "ccsr": 83442
+    },
+    "sepsis": {
+      "native": 22363,
+      "gem_forward": 22363,
+      "phecode": 22639,
+      "ccsr": 22787
+    },
+    "i_stroke": {
+      "native": 12017,
+      "gem_forward": 9022,
+      "phecode": 13874,
+      "ccsr": 9967
+    }
+  }
+}

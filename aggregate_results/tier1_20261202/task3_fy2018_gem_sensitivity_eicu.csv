@@ -1,0 +1,20 @@
+phenotype_id,phenotype,n_native,n_gem_frozen,n_gem_fy2018,delta_n_gem,symmetric_diff_frozen_vs_fy2018,j_frozen,j_fy2018,delta_j,abs_delta_j
+hf,Heart failure,15179,15342,15342,0,0,0.9893755703298136,0.9893755703298136,0.0,0.0
+dm,Diabetes mellitus,6615,6625,6625,0,0,0.9984905660377359,0.9984905660377359,0.0,0.0
+copd,Chronic obstructive pulmonary disease,12664,12719,12719,0,0,0.9956757606730089,0.9956757606730089,0.0,0.0
+ami,Acute myocardial infarction,9201,9201,9201,0,0,1.0,1.0,0.0,0.0
+afib,Atrial fibrillation,14770,15391,15391,0,0,0.9596517445260218,0.9596517445260218,0.0,0.0
+ckd,Chronic kidney disease,13792,13792,13792,0,0,1.0,1.0,0.0,0.0
+sepsis,Sepsis,19655,22221,22221,0,0,0.884523648800684,0.884523648800684,0.0,0.0
+i_stroke,Cerebral infarction (ischemic stroke),7148,3752,3752,0,0,0.5249020705092333,0.5249020705092333,0.0,0.0
+htn,Essential hypertension,23232,23232,23232,0,0,1.0,1.0,0.0,0.0
+asthma,Asthma,3069,3069,3069,0,0,1.0,1.0,0.0,0.0
+pneumonia,Pneumonia excluding tuberculosis,16521,16505,16505,0,0,0.9986686032437666,0.9986686032437666,0.0,0.0
+aki,Acute kidney injury,17288,17288,17288,0,0,1.0,1.0,0.0,0.0
+epilepsy,Epilepsy,6088,6088,6088,0,0,1.0,1.0,0.0,0.0
+gi_bleed,Gastrointestinal hemorrhage,9168,9168,9168,0,0,1.0,1.0,0.0,0.0
+cirrhosis,Cirrhosis and hepatic fibrosis,1743,1743,1743,0,0,1.0,1.0,0.0,0.0
+uti,Urinary tract infection,3468,3468,3468,0,0,1.0,1.0,0.0,0.0
+mdd,Major depressive disorder,0,2933,2933,0,0,0.0,0.0,0.0,0.0
+crc,Colorectal cancer,658,601,601,0,0,0.9133738601823708,0.9133738601823708,0.0,0.0
+pe,Pulmonary embolism,2508,2522,2522,0,0,0.9944488501189532,0.9944488501189532,0.0,0.0

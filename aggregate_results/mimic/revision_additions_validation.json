@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "n_checks": 16,
+  "checks": {
+    "MDD native ICD-9 regression": true,
+    "MDD GEM-forward ICD-9 regression": true,
+    "MDD Jaccard regression": true,
+    "MDD leading source code is 311": true,
+    "MDD code 311 covers more than 99% of GEM-only admissions": true,
+    "BH family contains all 9 reported tests": true,
+    "All semantic associations survive BH-FDR": true,
+    "No structural association survives BH-FDR": true,
+    "Cross-database rho unchanged": true,
+    "Cross-database P unchanged": true,
+    "All phenotype Jaccard changes below 0.005": true,
+    "Stroke pooled, site, mortality, and LOS results unchanged": true,
+    "All-token diagnosis records are a superset after deduplication": true,
+    "All-token valid-code hospitalizations are a superset or equal": true,
+    "All-token n_a cohorts are supersets or equal": true,
+    "All-token n_b cohorts are supersets or equal": true
+  },
+  "key_results": {
+    "mdd_code_311_gem_only_coverage": 0.9990377742343431,
+    "semantic_bh_q_values": {
+      "gem_forward": 9.371824223540207e-06,
+      "phecode": 0.0001158792666686,
+      "ccsr": 0.0007832793039324
+    },
+    "all_token_max_absolute_jaccard_change": 0.003352295249009818,
+    "all_token_cross_database_rho": 0.5077130065212576,
+    "all_token_cross_database_p": 0.031479347096936706
+  }
+}

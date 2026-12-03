@@ -1,0 +1,26 @@
+{
+  "eicu_stroke_native_total": 7148,
+  "eicu_stroke_gem_forward_total": 3752,
+  "eicu_stroke_native_only_total": 3396,
+  "eicu_stroke_native_only_with_436": 3389,
+  "eicu_stroke_native_only_with_436_pct": 99.79387514723204,
+  "eicu_stroke_native_only_without_436": 7,
+  "n_distinct_diagnosisstrings_for_436": 1,
+  "top_diagnosisstrings_for_436": [
+    {
+      "rank": 1,
+      "diagnosisstring": "neurologic|disorders of vasculature|stroke",
+      "n_encounters": 3389,
+      "pct_of_3389_encounters": 100.0,
+      "exclusive_encounters": 3389,
+      "n_diagnosis_rows": 8334
+    }
+  ],
+  "non436_native_only_breakdown": [
+    {
+      "source_code": "43490",
+      "diagnosisstring": "cardiovascular|vascular disorders|arterial thromboembolism|CNS",
+      "n_encounters": 7
+    }
+  ]
+}

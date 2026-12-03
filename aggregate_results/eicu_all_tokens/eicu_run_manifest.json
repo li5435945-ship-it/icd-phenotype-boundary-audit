@@ -1,0 +1,22 @@
+{
+  "dataset": "eICU Collaborative Research Database v2.0",
+  "analysis": "comma-delimited all-valid-ICD-9-CM-token sensitivity",
+  "source_code_definition": "primary first-token normalization preserved; all additional comma-delimited tokens matching explicit ICD-9-CM numeric, E-code, or V-code syntax retained",
+  "primary_comparison": "native ICD-9 prefixes vs CMS GEM-forward",
+  "site_minimum_union": 50,
+  "bootstrap_seed": 20260909,
+  "bootstrap_replicates": 2000,
+  "software": {
+    "python": "3.12.9",
+    "pandas": "3.0.3"
+  },
+  "input_sha256": {
+    "patient.csv.gz": "2acf25f75144c5fc8a2a5b68c6741edac2dc7ca51021127f73e12f7428dc392b",
+    "diagnosis.csv.gz": "1bc15709cfe9b376ef1da8b1ea47f61993e3d7dcc942f7c1eccbf162e5f2e0c8",
+    "hospital.csv.gz": "16684f45680921fb263fdd057ac9217093a9e81fc663228480e0d6a4665390a6",
+    "phenotype_config": "1dd1235a4c56002f3f9e38f79b265fdb82fdbda5e42904467573f03f50c42e35",
+    "gem_forward": "a4da8e8a59b3f7c69e7310f3da44a38cf28c0fd01fd3e35dd66bd2f46e711f7f",
+    "phecodeX": "31705ab956267abee83bc363a5c8a0f7c1489daad8cc6f347facb1443dc6ffd5",
+    "charlson_mapping": "ee1c5d88632783713aa0d2645a0f0d9640d5f79984179e8e124fcdd83bf0a4b2"
+  }
+}

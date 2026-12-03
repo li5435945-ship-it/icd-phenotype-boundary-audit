@@ -1,0 +1,33 @@
+{
+  "dataset": "MIMIC-IV v3.1",
+  "n_admissions": 546028,
+  "n_admissions_with_diagnoses": 545497,
+  "n_diagnosis_rows": 6364488,
+  "n_phenotypes": 19,
+  "paths": [
+    "native",
+    "gem_forward",
+    "gem_fbm",
+    "phecode",
+    "ccsr"
+  ],
+  "bootstrap_seed": 20260907,
+  "bootstrap_replicates": 2000,
+  "software": {
+    "python": "3.12.9",
+    "pandas": "3.0.3",
+    "numpy": "2.1.2"
+  },
+  "input_sha256": {
+    "phenotype_config": "1dd1235a4c56002f3f9e38f79b265fdb82fdbda5e42904467573f03f50c42e35",
+    "gem_forward": "a4da8e8a59b3f7c69e7310f3da44a38cf28c0fd01fd3e35dd66bd2f46e711f7f",
+    "gem_backward": "59e4027fa087e9ca9113a00fa70314ecabd3b4f66fbf99ea225c6c07e30420ec",
+    "phecodeX": "31705ab956267abee83bc363a5c8a0f7c1489daad8cc6f347facb1443dc6ffd5",
+    "ccsr": "5c458b82496e56baea12bd086edeb12fafb1a85b636d5c508c3216fd02f5c804",
+    "diagnoses": "47665a41b2a3ad990d6f314062d5bd6d29d467b0fd402dd94662044ec8b073d2",
+    "admissions": "a9584ed88e9ed664a2f66f86a5cf9fd175c8bb0af50e3b6115598b19e978384e",
+    "patients": "4c7507de7ecad8c5ba7647ea4d26018e88ff6672c5fc22ab59c2a5697d687cdd",
+    "icustays": "3c590ed37f1fb7a77a128f2f6961f836001512ba81adcd0dfeced2702f96bc5f",
+    "charlson_mapping": "ee1c5d88632783713aa0d2645a0f0d9640d5f79984179e8e124fcdd83bf0a4b2"
+  }
+}

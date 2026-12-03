@@ -1,0 +1,704 @@
+{
+  "analysis": "tier1_ijmi_revision_20261202",
+  "runtime_seconds": 165.97,
+  "patient_identifiers_in_outputs": false,
+  "frozen_results_overwritten": false,
+  "software": {
+    "python": "3.10.12",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6"
+  },
+  "script_sha256": "06309350859565cfb597dd809970fd8546e9a60dea0f61e98c55cb621fd16193",
+  "inputs_sha256": {
+    "phenotypes_ijmi.json": "1dd1235a4c56002f3f9e38f79b265fdb82fdbda5e42904467573f03f50c42e35",
+    "frozen_icd9toicd10cmgem.csv": "a4da8e8a59b3f7c69e7310f3da44a38cf28c0fd01fd3e35dd66bd2f46e711f7f",
+    "frozen_icd10cmtoicd9gem.csv": "59e4027fa087e9ca9113a00fa70314ecabd3b4f66fbf99ea225c6c07e30420ec",
+    "cms_fy2018_2018_I9gem.txt": "44f4079c698efa2c0a8cc159f70075cf6cf23277fdd35ae3416b2bc516652ce3",
+    "cms_fy2018_2018_I10gem.txt": "fe679ddbdc2d3e2275574299ca8c2a5e21e0143136a6ae6290cc7dcec1042f2b",
+    "phecodeX_unrolled_ICD_CM.csv": "31705ab956267abee83bc363a5c8a0f7c1489daad8cc6f347facb1443dc6ffd5",
+    "DXCCSR_v2025-1.csv": "5c458b82496e56baea12bd086edeb12fafb1a85b636d5c508c3216fd02f5c804"
+  },
+  "checks_passed": 136,
+  "checks": [
+    {
+      "check": "MIMIC total admissions == 546028",
+      "passed": true,
+      "detail": "546028"
+    },
+    {
+      "check": "MIMIC total diag rows == 6364488",
+      "passed": true,
+      "detail": "6364488"
+    },
+    {
+      "check": "MIMIC era partition sums to coded admissions",
+      "passed": true,
+      "detail": "291120+254367+10 vs 545497"
+    },
+    {
+      "check": "MIMIC coded admissions == 545497",
+      "passed": true,
+      "detail": "545497"
+    },
+    {
+      "check": "eICU adult encounters == 165795",
+      "passed": true,
+      "detail": "165795"
+    },
+    {
+      "check": "eICU coded encounters == 140536",
+      "passed": true,
+      "detail": "140536"
+    },
+    {
+      "check": "Infarction-specific stroke n == 9022",
+      "passed": true,
+      "detail": "9022"
+    },
+    {
+      "check": "Infarction-specific stroke == GEM-forward",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Stroke phecodeX-only == 4852",
+      "passed": true,
+      "detail": "4852"
+    },
+    {
+      "check": "Stroke native-only vs phecodeX == 0",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "Stroke CCSR-only == 945",
+      "passed": true,
+      "detail": "945"
+    },
+    {
+      "check": "Stroke native-only vs CCSR == 0",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "stroke_infarction_phecodeX_only qualifying codes explain 100% of extra admissions",
+      "passed": true,
+      "detail": "covered=4852 vs extra=4852"
+    },
+    {
+      "check": "stroke_infarction_ccsr_only qualifying codes explain 100% of extra admissions",
+      "passed": true,
+      "detail": "covered=945 vs extra=945"
+    },
+    {
+      "check": "afib_aligned_ccsr_only qualifying codes explain 100% of extra admissions",
+      "passed": true,
+      "detail": "covered=16208 vs extra=16208"
+    },
+    {
+      "check": "Reproduce Table S6 original stroke mortality diff (2.014 pp)",
+      "passed": true,
+      "detail": "2.0144"
+    },
+    {
+      "check": "Reproduce Table S6 original stroke LOS diff (1.099 d)",
+      "passed": true,
+      "detail": "1.0994"
+    },
+    {
+      "check": "MIMIC native repro hf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fwd repro hf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fbm repro hf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC ccsr repro hf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU native repro hf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU gem_fwd repro hf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC native repro dm",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fwd repro dm",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fbm repro dm",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC ccsr repro dm",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU native repro dm",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU gem_fwd repro dm",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC native repro copd",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fwd repro copd",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fbm repro copd",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC ccsr repro copd",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU native repro copd",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU gem_fwd repro copd",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC native repro ami",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fwd repro ami",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fbm repro ami",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC ccsr repro ami",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU native repro ami",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU gem_fwd repro ami",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC native repro afib",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fwd repro afib",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fbm repro afib",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC ccsr repro afib",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU native repro afib",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU gem_fwd repro afib",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC native repro ckd",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fwd repro ckd",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fbm repro ckd",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC ccsr repro ckd",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU native repro ckd",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU gem_fwd repro ckd",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC native repro sepsis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fwd repro sepsis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fbm repro sepsis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC ccsr repro sepsis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU native repro sepsis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU gem_fwd repro sepsis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC native repro i_stroke",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fwd repro i_stroke",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fbm repro i_stroke",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC ccsr repro i_stroke",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU native repro i_stroke",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU gem_fwd repro i_stroke",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC native repro htn",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fwd repro htn",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fbm repro htn",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC ccsr repro htn",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU native repro htn",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU gem_fwd repro htn",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC native repro asthma",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fwd repro asthma",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fbm repro asthma",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC ccsr repro asthma",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU native repro asthma",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU gem_fwd repro asthma",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC native repro pneumonia",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fwd repro pneumonia",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fbm repro pneumonia",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC ccsr repro pneumonia",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU native repro pneumonia",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU gem_fwd repro pneumonia",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC native repro aki",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fwd repro aki",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fbm repro aki",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC ccsr repro aki",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU native repro aki",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU gem_fwd repro aki",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC native repro epilepsy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fwd repro epilepsy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fbm repro epilepsy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC ccsr repro epilepsy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU native repro epilepsy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU gem_fwd repro epilepsy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC native repro gi_bleed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fwd repro gi_bleed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fbm repro gi_bleed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC ccsr repro gi_bleed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU native repro gi_bleed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU gem_fwd repro gi_bleed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC native repro cirrhosis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fwd repro cirrhosis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fbm repro cirrhosis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC ccsr repro cirrhosis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU native repro cirrhosis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU gem_fwd repro cirrhosis",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC native repro uti",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fwd repro uti",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fbm repro uti",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC ccsr repro uti",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU native repro uti",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU gem_fwd repro uti",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC native repro mdd",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fwd repro mdd",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fbm repro mdd",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC ccsr repro mdd",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU native repro mdd",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU gem_fwd repro mdd",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC native repro crc",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fwd repro crc",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fbm repro crc",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC ccsr repro crc",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU native repro crc",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU gem_fwd repro crc",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC native repro pe",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fwd repro pe",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC gem_fbm repro pe",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "MIMIC ccsr repro pe",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU native repro pe",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU gem_fwd repro pe",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "eICU stroke native-only == 3396",
+      "passed": true,
+      "detail": "3396"
+    },
+    {
+      "check": "eICU native-only stroke carrying 436 == 3389",
+      "passed": true,
+      "detail": "3389"
+    },
+    {
+      "check": "Evaluable eICU phenotypes == 18",
+      "passed": true,
+      "detail": "18"
+    },
+    {
+      "check": "Reproduce n=18 Spearman rho == 0.5077130065212576",
+      "passed": true,
+      "detail": "ov=0.5077130065212575, i9=0.5077130065212575"
+    },
+    {
+      "check": "No missing anchor_year_group",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

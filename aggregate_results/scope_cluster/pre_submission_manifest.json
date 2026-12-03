@@ -1,0 +1,141 @@
+{
+  "analysis": "post_hoc_pre_submission_scope_and_cluster_audit",
+  "frozen_results_overwritten": false,
+  "patient_identifiers_in_outputs": false,
+  "baseline_memberships_exactly_reproduced": true,
+  "clinical_accuracy_not_established": true,
+  "scope_notes": {
+    "hf": "ICD-10 includes I11.0/I13.0/I13.2 combination-code families in addition to I50; ICD-9 uses only 428. Code-set equivalence is not assumed.",
+    "dm": "ICD-9 uses 250; frozen ICD-10 prefixes include E12/E14. Dictionary and observed-code coverage are reported rather than assuming all prefixes are valid ICD-10-CM categories.",
+    "copd": "ICD-10 includes J47 bronchiectasis; ICD-9 excludes 494 bronchiectasis and 493.2 obstructive asthma. Both families appear among frozen GEM-forward entrants. Target/source scope sensitivities are reported separately.",
+    "ami": "Frozen acute infarction families 410 versus I21/I22; membership agreement does not validate clinical accuracy or exclude version-specific code changes.",
+    "afib": "427.31 alone excludes 427.32 flutter, whereas I48 covers fibrillation and flutter; CIR017 has a wider dysrhythmia grouping scope. Inclusion of source flutter is an explicit broadened sensitivity.",
+    "ckd": "Frozen chronic kidney disease families 585 versus N18; stage/version granularity and grouping coverage remain implementation choices.",
+    "sepsis": "Frozen infection/sepsis families include 995.91/995.92 versus R65.2 in addition to 038 versus A40/A41; combination coding and specificity require purpose-specific review.",
+    "i_stroke": "433/434 prefixes include without-infarction diagnoses and 436 ill-defined cerebrovascular disease; I63 is infarction-specific. Exact-code sensitivities are provided separately.",
+    "htn": "Frozen essential hypertension families 401 versus I10; complicated hypertensive disease is not included by these native prefixes.",
+    "asthma": "493 includes obstructive asthma 493.2; frozen GEM may translate this family outside J45. The source/target code boundary, not only resource connectivity, requires review.",
+    "pneumonia": "Frozen 480-486 versus J12-J18 families are operational selections, not a chart-validated all-cause pneumonia phenotype.",
+    "aki": "Native 584/N17 selects acute kidney injury; configured CCSR GEN002 also includes unspecified renal failure.",
+    "epilepsy": "Native 345/G40 selects epilepsy; configured CCSR NVS009 also includes convulsions.",
+    "gi_bleed": "Native 578/K92.0-K92.2 selects nonspecific bleeding-code families; etiologic bleeding codes may enter grouping resources outside these native selections.",
+    "cirrhosis": "ICD-9 selects 571.2/571.5/571.6 whereas ICD-10 also includes fibrosis/toxic-liver-disease families K74/K71.7; CCSR DIG019 is broader than the native selection.",
+    "uti": "Native 599.0/N39.0 selects unspecified urinary infection, not every site-specific urinary infection; broader grouping scope is reported by category identity.",
+    "mdd": "296.2/296.3 excludes ICD-9 311; F32/F33 target membership admits GEM targets from 311 and other non-native source codes. Empty native eICU cohort prevents the primary external rank comparison.",
+    "crc": "ICD-9 154 includes anal-site descendants not represented by the C18/C19/C20 target selection; the intended anatomic scope must be distinguished from code translation.",
+    "pe": "Frozen 415.1/I26 selects embolism families; configured CCSR CIR013 is labeled acute pulmonary embolism. Neither code-family nor grouping agreement establishes clinical accuracy."
+  },
+  "boundary_variants": {
+    "copd": {
+      "original": {},
+      "exclude_J47_target": {
+        "icd10_prefixes": [
+          "J41",
+          "J42",
+          "J43",
+          "J44"
+        ]
+      },
+      "include_bronchiectasis_source": {
+        "icd9_prefixes": [
+          "491",
+          "492",
+          "494",
+          "496"
+        ]
+      },
+      "include_obstructive_asthma_and_bronchiectasis_source": {
+        "icd9_prefixes": [
+          "491",
+          "492",
+          "4932",
+          "494",
+          "496"
+        ]
+      }
+    },
+    "afib": {
+      "original": {},
+      "include_flutter_source": {
+        "icd9_prefixes": [
+          "42731",
+          "42732"
+        ]
+      }
+    }
+  },
+  "grouping_cohorts": "held fixed in targeted sensitivities",
+  "focus_phenotypes": [
+    "i_stroke",
+    "copd",
+    "ami",
+    "ckd",
+    "hf"
+  ],
+  "cluster_variance": "overlap-aware influence sum; separate one-way patient/hospital estimates; normal 95% CI",
+  "software": {
+    "python": "3.10.12",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6"
+  },
+  "script_sha256": "327957edafc1bea83a635e2fc9c60ada3e066cddf22b0ffcc5c5e776556c7ea7",
+  "helper_sha256": "0e63a8929b09f3e7e80b0eaef352828e5dfcbdea50cc3378e79cf1fb91669c79",
+  "inputs": {
+    "config": {
+      "path": "<LOCAL_ANALYSIS_ROOT>/phenotypes_ijmi.json",
+      "sha256": "1dd1235a4c56002f3f9e38f79b265fdb82fdbda5e42904467573f03f50c42e35"
+    },
+    "mimic_diagnoses": {
+      "path": "<LOCAL_MIMIC_IV_ROOT>/hosp/diagnoses_icd.csv.gz",
+      "sha256": "47665a41b2a3ad990d6f314062d5bd6d29d467b0fd402dd94662044ec8b073d2"
+    },
+    "mimic_dictionary": {
+      "path": "<LOCAL_MIMIC_IV_ROOT>/hosp/d_icd_diagnoses.csv.gz",
+      "sha256": "a81065bf45ccf74f589bec855bbb0a07b5c014907b34ff76fe20583a2c87cc79"
+    },
+    "mimic_features": {
+      "path": "<LOCAL_ANALYSIS_ROOT>/cache/admission_features.parquet",
+      "sha256": "feb4ed5cf470b423adde58381e1c228d27a451f8378e36393908ed5049f3b8f1"
+    },
+    "mimic_memberships": {
+      "path": "<LOCAL_ANALYSIS_ROOT>/cache/cohort_membership.parquet",
+      "sha256": "e939553fe4e3642ec3259deb01e40cf789dcd66308e825d07df3921597b08645"
+    },
+    "eicu_features": {
+      "path": "<LOCAL_ANALYSIS_ROOT>/eicu_external/cache/eicu_hospital_features.parquet",
+      "sha256": "92f70a937c1b406d84d471e3e6d958277bdc4644f12142d567ece84f96eee8d8"
+    },
+    "eicu_diagnoses": {
+      "path": "<LOCAL_ANALYSIS_ROOT>/eicu_external/cache/cleaned_icd9_source.parquet",
+      "sha256": "8ec8df3cb18f3657576fb37a3ab11bb94701b2da75398510dc589779817469d3"
+    },
+    "eicu_memberships": {
+      "path": "<LOCAL_ANALYSIS_ROOT>/eicu_external/results/eicu_cohort_membership.parquet",
+      "sha256": "cb9358cba38052897e0cfbd58baf3d0ff2f66e57d8a6d332adb8865867b58183"
+    },
+    "eicu_patient": {
+      "path": "<LOCAL_ANALYSIS_ROOT>/eicu_external/data/patient.csv.gz",
+      "sha256": "2acf25f75144c5fc8a2a5b68c6741edac2dc7ca51021127f73e12f7428dc392b"
+    },
+    "eicu_all_tokens": {
+      "path": "<LOCAL_ANALYSIS_ROOT>/eicu_external/token_sensitivity/cache/cleaned_icd9_source_all_tokens.parquet",
+      "sha256": "df96c7221a699f08e56bd51c9c05bb722dba099a9fd2fbd36031d6737052bac4"
+    },
+    "gem": {
+      "path": "<LOCAL_MAPPING_ROOT>/icd9toicd10cmgem.csv",
+      "sha256": "a4da8e8a59b3f7c69e7310f3da44a38cf28c0fd01fd3e35dd66bd2f46e711f7f"
+    },
+    "ccsr": {
+      "path": "<LOCAL_MAPPING_ROOT>/DXCCSR_v2025-1.csv",
+      "sha256": "5c458b82496e56baea12bd086edeb12fafb1a85b636d5c508c3216fd02f5c804"
+    },
+    "original_mimic_effects": {
+      "path": "<LOCAL_ANALYSIS_ROOT>/results/downstream_pairwise_effects.csv",
+      "sha256": "6b9e569410b1a7fa685805adc46ef7ae553d05d8ef14a8d3238662920fa87516"
+    },
+    "original_eicu_effects": {
+      "path": "<LOCAL_ANALYSIS_ROOT>/eicu_external/results/eicu_downstream_effects.csv",
+      "sha256": "046d81bb7078e206915be80f67c58febd7b3f2c30ff89cdffce862120cff7779"
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "analysis": "post_hoc_stroke_boundary_sensitivity",
+  "definitions": {
+    "legacy_broad": {
+      "rule9": "broad",
+      "prefix10": [
+        "I63"
+      ]
+    },
+    "exclude_43310": {
+      "rule9": "exclude_43310",
+      "prefix10": [
+        "I63"
+      ]
+    },
+    "infarction_specific": {
+      "rule9": "specific",
+      "prefix10": [
+        "I63"
+      ]
+    },
+    "infarction_plus_436_fixed_target": {
+      "rule9": "specific_plus_436",
+      "prefix10": [
+        "I63"
+      ]
+    },
+    "infarction_or_unspecified_aligned": {
+      "rule9": "specific_plus_436",
+      "prefix10": [
+        "I63",
+        "I64"
+      ]
+    }
+  },
+  "exact_icd9_infarction_codes": [
+    "43301",
+    "43311",
+    "43321",
+    "43331",
+    "43381",
+    "43391",
+    "43401",
+    "43411",
+    "43491"
+  ],
+  "references": {
+    "official_code_descriptions": "https://www.cms.gov/quarterlyproviderupdates/downloads/CMS1500F.pdf",
+    "clinical_algorithm_context": "https://doi.org/10.1136/bmjopen-2016-013785"
+  },
+  "frozen_analysis_overwritten": false,
+  "patient_identifiers_in_outputs": false,
+  "baseline_membership_exactly_replicated": true,
+  "units": {
+    "MIMIC": "hospital_admission",
+    "eICU": "adult_hospitalization"
+  },
+  "native_rule": "any qualifying diagnosis, unchanged diagnosis-position policy",
+  "uncertainty": "descriptive overlap-aware mean differences; iid, patient-clustered and eICU hospital-clustered normal-approximation CI",
+  "jaccard_uncertainty": "point estimates only in this targeted boundary analysis",
+  "site_threshold": 50,
+  "software": {
+    "python": "3.10.12",
+    "pandas": "2.3.3",
+    "numpy": "2.2.6"
+  },
+  "script_sha256": "0e63a8929b09f3e7e80b0eaef352828e5dfcbdea50cc3378e79cf1fb91669c79",
+  "inputs": {
+    "mimic_diagnoses": {
+      "path": "<LOCAL_MIMIC_IV_ROOT>/hosp/diagnoses_icd.csv.gz",
+      "sha256": "47665a41b2a3ad990d6f314062d5bd6d29d467b0fd402dd94662044ec8b073d2"
+    },
+    "mimic_features": {
+      "path": "<LOCAL_ANALYSIS_ROOT>/cache/admission_features.parquet",
+      "sha256": "feb4ed5cf470b423adde58381e1c228d27a451f8378e36393908ed5049f3b8f1"
+    },
+    "mimic_membership": {
+      "path": "<LOCAL_ANALYSIS_ROOT>/cache/cohort_membership.parquet",
+      "sha256": "e939553fe4e3642ec3259deb01e40cf789dcd66308e825d07df3921597b08645"
+    },
+    "eicu_diagnoses": {
+      "path": "<LOCAL_ANALYSIS_ROOT>/eicu_external/cache/cleaned_icd9_source.parquet",
+      "sha256": "8ec8df3cb18f3657576fb37a3ab11bb94701b2da75398510dc589779817469d3"
+    },
+    "eicu_features": {
+      "path": "<LOCAL_ANALYSIS_ROOT>/eicu_external/cache/eicu_hospital_features.parquet",
+      "sha256": "92f70a937c1b406d84d471e3e6d958277bdc4644f12142d567ece84f96eee8d8"
+    },
+    "eicu_membership": {
+      "path": "<LOCAL_ANALYSIS_ROOT>/eicu_external/results/eicu_cohort_membership.parquet",
+      "sha256": "cb9358cba38052897e0cfbd58baf3d0ff2f66e57d8a6d332adb8865867b58183"
+    },
+    "eicu_patient": {
+      "path": "<LOCAL_ANALYSIS_ROOT>/eicu_external/data/patient.csv.gz",
+      "sha256": "2acf25f75144c5fc8a2a5b68c6741edac2dc7ca51021127f73e12f7428dc392b"
+    },
+    "gem": {
+      "path": "<LOCAL_MAPPING_ROOT>/icd9toicd10cmgem.csv",
+      "sha256": "a4da8e8a59b3f7c69e7310f3da44a38cf28c0fd01fd3e35dd66bd2f46e711f7f"
+    },
+    "phenotype_config": {
+      "path": "<LOCAL_ANALYSIS_ROOT>/phenotypes_ijmi.json",
+      "sha256": "1dd1235a4c56002f3f9e38f79b265fdb82fdbda5e42904467573f03f50c42e35"
+    }
+  }
+}

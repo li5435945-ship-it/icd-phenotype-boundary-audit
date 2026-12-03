@@ -1,0 +1,19 @@
+phenotype_id,phenotype,eligible_hospitals,median_site_jaccard,q1_site_jaccard,q3_site_jaccard,min_site_jaccard,max_site_jaccard,hospitals_below_0_90,proportion_hospitals_below_0_90
+afib,Atrial fibrillation,94,0.9580399061032864,0.9434442270058708,0.9711190078037903,0.8676470588235294,1.0,2,0.02127659574468085
+aki,Acute kidney injury,103,1.0,1.0,1.0,1.0,1.0,0,0.0
+ami,Acute myocardial infarction,64,1.0,1.0,1.0,1.0,1.0,0,0.0
+asthma,Asthma,10,1.0,1.0,1.0,1.0,1.0,0,0.0
+cirrhosis,Cirrhosis and hepatic fibrosis,2,1.0,1.0,1.0,1.0,1.0,0,0.0
+ckd,Chronic kidney disease,71,1.0,1.0,1.0,1.0,1.0,0,0.0
+copd,Chronic obstructive pulmonary disease,91,1.0,0.9932071474624666,1.0,0.9375,1.0,0,0.0
+dm,Diabetes mellitus,41,1.0,1.0,1.0,0.9803921568627451,1.0,0,0.0
+epilepsy,Epilepsy,38,1.0,1.0,1.0,1.0,1.0,0,0.0
+gi_bleed,Gastrointestinal hemorrhage,63,1.0,1.0,1.0,1.0,1.0,0,0.0
+hf,Heart failure,97,1.0,0.9866666666666667,1.0,0.8956521739130435,1.0,1,0.010309278350515464
+htn,Essential hypertension,98,1.0,1.0,1.0,1.0,1.0,0,0.0
+i_stroke,Cerebral infarction (ischemic stroke),41,0.5119047619047619,0.42245989304812837,0.6896551724137931,0.20853080568720378,0.9,40,0.975609756097561
+mdd,Major depressive disorder,11,0.0,0.0,0.0,0.0,0.0,11,1.0
+pe,Pulmonary embolism,8,1.0,0.9962686567164178,1.0,0.9821428571428571,1.0,0,0.0
+pneumonia,Pneumonia excluding tuberculosis,107,1.0,1.0,1.0,0.9813664596273292,1.0,0,0.0
+sepsis,Sepsis,110,0.9101351351351352,0.8545171570443933,0.9486074270557029,0.5421686746987951,1.0,50,0.45454545454545453
+uti,Urinary tract infection,19,1.0,1.0,1.0,1.0,1.0,0,0.0

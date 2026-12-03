@@ -1,0 +1,181 @@
+phenotype_id,phenotype,path,cohort_n,comparator,measure,difference_path_minus_native,standard_error,ci_low,ci_high,ci_method
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,native,age,-0.8231477456740492,0.06676276946764079,-0.9540027738306252,-0.6922927175174733,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,native,diagnosis_count,0.51608122329176,0.041870194308579654,0.43401564244694385,0.5981468041365761,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,native,charlson_quan,0.15536712778156714,0.010219530914840277,0.13533684718848019,0.1753974083746541,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,native,hospital_los_days,1.0994267351150206,0.044173755416634916,1.0128461744984163,1.186007295731625,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,native,female,0.018073782159674923,0.002621555433010538,0.012935533510974269,0.023212030808375576,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,native,icu_admission,0.05536522218293172,0.0025552240710101214,0.05035698300375188,0.06037346136211155,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,native,hospital_mortality,0.020143524228874984,0.001088126460442224,0.018010796366408226,0.022276252091341743,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,native,icu_mortality,0.010381920155124388,0.0015196366251323846,0.0074034323698649145,0.013360407940383862,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),gem_forward,9022,native,readmission_30d,-0.009718072468866412,0.0021516369717315214,-0.013935280933460194,-0.00550086400427263,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,native,age,0.5755305959828689,0.05187336097438853,0.4738588084730674,0.6772023834926705,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,native,diagnosis_count,0.21710932427151874,0.034675177825580036,0.14914597573338187,0.28507267280965565,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,native,charlson_quan,-0.01138629619561815,0.008913551041902284,-0.028856856237746628,0.006084263846510327,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,native,hospital_los_days,-0.5387017802130627,0.036929617830177286,-0.6110838311602101,-0.46631972926591525,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,native,female,-0.013930507356296529,0.002092712319820455,-0.01803222350314462,-0.009828791209448438,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,native,icu_admission,-0.03395703365498676,0.0019938702985790474,-0.03786501944020169,-0.030049047869771823,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,native,hospital_mortality,-0.012727936850057756,0.0008001930965782254,-0.014296315319351077,-0.011159558380764434,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,native,icu_mortality,-0.008306657004224463,0.0013458923951823506,-0.01094460609878187,-0.0056687079096670555,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),gem_fbm,15274,native,readmission_30d,0.004659662847606438,0.001687241078800536,0.0013526703331573878,0.00796665536205549,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,native,age,-0.5800498030701675,0.08660347006158789,-0.7497926043908798,-0.4103070017494552,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,native,diagnosis_count,1.4157355751688527,0.055337075487230644,1.3072749072138807,1.5241962431238247,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,native,charlson_quan,0.1960125706783966,0.013826614874823982,0.16891240552374162,0.2231127358330516,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,native,hospital_los_days,0.34664713315143914,0.05653262842292141,0.23584318144251318,0.4574510848603651,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,native,female,0.014125254947015442,0.003423844467756939,0.007414519790211842,0.020835990103819042,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,native,icu_admission,-0.027606768792502345,0.003200072842550514,-0.033878911563901354,-0.021334626021103337,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,native,hospital_mortality,-0.0019896132681862383,0.0012756822139912323,-0.004489950407609054,0.0005107238712365771,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,native,icu_mortality,0.00350176962361963,0.002261849250931642,-0.0009314549082063885,0.007934994155445648,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),phecode,13874,native,readmission_30d,0.019194672590082812,0.002955556463661352,0.013401781921306562,0.024987563258859063,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,native,age,-0.8862205167207406,0.07587368080502936,-1.0349329310985982,-0.7375081023428831,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,native,diagnosis_count,0.7091555332230222,0.046654617226532386,0.6177124834590186,0.8005985829870257,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,native,charlson_quan,0.1415854478387315,0.0111697385577512,0.11969276026553916,0.16347813541192385,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,native,hospital_los_days,1.2082023964279092,0.05490627476496904,1.1005860978885698,1.3158186949672486,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,native,female,0.016016005017606638,0.002856266419906664,0.010417722834589577,0.0216142872006237,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,native,icu_admission,0.08130538023542933,0.002834340582188212,0.07575007269434043,0.08686068777651822,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,native,hospital_mortality,0.024236792599734908,0.0014069076063414608,0.021479253691305645,0.02699433150816417,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,native,icu_mortality,0.010294441713423627,0.0021484442144948206,0.006083491053013779,0.014505392373833475,overlap-aware influence-function normal CI
+i_stroke,Cerebral infarction (ischemic stroke),ccsr,9967,native,readmission_30d,-0.008016961766668135,0.002314966095242559,-0.012554295313343549,-0.0034796282199927196,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,native,age,-0.2789232309733194,0.021001168897586086,-0.3200855220125881,-0.23776093993405067,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,native,diagnosis_count,-0.23787061364070894,0.011694136243123135,-0.26079112067723026,-0.2149501066041876,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,native,charlson_quan,-0.057640972216337794,0.0029594090675877606,-0.0634414139888098,-0.05184053044386578,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,native,hospital_los_days,-0.10218685791215965,0.010748696645952419,-0.12325430333822639,-0.0811194124860929,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,native,female,0.015494096754796016,0.0007773858823938983,0.013970420425303975,0.017017773084288056,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,native,icu_admission,-0.003392655764128727,0.0006626864997425323,-0.00469152130362409,-0.002093790224633364,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,native,hospital_mortality,-0.001759354049180123,0.0002661625275826012,-0.002281032603242021,-0.0012376754951182246,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,native,icu_mortality,-0.0027608686062851745,0.0007991122884958717,-0.004327128691737083,-0.001194608520833266,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,gem_forward,50902,native,readmission_30d,0.0004516313245323811,0.0006751234889665634,-0.0008716107138420832,0.0017748733629068454,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,native,age,-0.2789232309733194,0.021001168897586086,-0.3200855220125881,-0.23776093993405067,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,native,diagnosis_count,-0.23787061364070894,0.011694136243123135,-0.26079112067723026,-0.2149501066041876,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,native,charlson_quan,-0.057640972216337794,0.0029594090675877606,-0.0634414139888098,-0.05184053044386578,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,native,hospital_los_days,-0.10218685791215965,0.010748696645952419,-0.12325430333822639,-0.0811194124860929,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,native,female,0.015494096754796016,0.0007773858823938983,0.013970420425303975,0.017017773084288056,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,native,icu_admission,-0.003392655764128727,0.0006626864997425323,-0.00469152130362409,-0.002093790224633364,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,native,hospital_mortality,-0.001759354049180123,0.0002661625275826012,-0.002281032603242021,-0.0012376754951182246,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,native,icu_mortality,-0.0027608686062851745,0.0007991122884958717,-0.004327128691737083,-0.001194608520833266,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,gem_fbm,50902,native,readmission_30d,0.0004516313245323811,0.0006751234889665634,-0.0008716107138420832,0.0017748733629068454,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,phecode,49145,native,age,-0.3103529070300084,0.021620625800209976,-0.35272933359841996,-0.26797648046159683,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,phecode,49145,native,diagnosis_count,-0.20933724372034845,0.012141546450926157,-0.23313467476416372,-0.1855398126765332,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,phecode,49145,native,charlson_quan,-0.03930401070092593,0.00305920768390021,-0.04530005776137034,-0.03330796364048152,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,phecode,49145,native,hospital_los_days,-0.11822926885109464,0.01117087298636009,-0.1401241799043604,-0.09633435779782887,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,phecode,49145,native,female,0.011391012318267058,0.0007984921291691341,0.009825967745095554,0.01295605689143856,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,phecode,49145,native,icu_admission,-0.0028498945265344466,0.0006822575635948311,-0.004187119351180315,-0.0015126697018885778,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,phecode,49145,native,hospital_mortality,-0.001583101355576176,0.00027643488711806866,-0.002124913734327591,-0.0010412889768247615,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,phecode,49145,native,icu_mortality,-0.0023410578830164314,0.0008248483833684228,-0.00395776071441854,-0.0007243550516143227,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,phecode,49145,native,readmission_30d,0.001226287815028454,0.0006953625478243877,-0.00013662277870734587,0.002589198408764254,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,ccsr,50901,native,age,-0.2791442411019318,0.02100264389828384,-0.32030942314256816,-0.2379790590612955,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,ccsr,50901,native,diagnosis_count,-0.23800162478947584,0.011694973297450981,-0.2609237724524798,-0.2150794771264719,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,ccsr,50901,native,charlson_quan,-0.05767720971212542,0.0029596558045133473,-0.06347813508897159,-0.05187628433527926,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,ccsr,50901,native,hospital_los_days,-0.1022148708104682,0.010748665241668927,-0.12328225468413931,-0.0811474869367971,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,ccsr,50901,native,female,0.015484182679236347,0.0007774690288418143,0.013960343382706391,0.017008021975766303,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,ccsr,50901,native,icu_admission,-0.00338743762648841,0.0006627117143702427,-0.004686352586654086,-0.002088522666322734,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,ccsr,50901,native,hospital_mortality,-0.0017585080315981952,0.00026616199624307117,-0.0022801855442346145,-0.0012368305189617759,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,ccsr,50901,native,icu_mortality,-0.0027608686062851745,0.0007991122884958717,-0.004327128691737083,-0.001194608520833266,overlap-aware influence-function normal CI
+copd,Chronic obstructive pulmonary disease,ccsr,50901,native,readmission_30d,0.0004358441050117401,0.000675354122477054,-0.0008878499750432857,0.001759538185066766,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,gem_forward,16537,native,age,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,gem_forward,16537,native,diagnosis_count,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,gem_forward,16537,native,charlson_quan,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,gem_forward,16537,native,hospital_los_days,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,gem_forward,16537,native,female,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,gem_forward,16537,native,icu_admission,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,gem_forward,16537,native,hospital_mortality,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,gem_forward,16537,native,icu_mortality,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,gem_forward,16537,native,readmission_30d,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,gem_fbm,16537,native,age,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,gem_fbm,16537,native,diagnosis_count,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,gem_fbm,16537,native,charlson_quan,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,gem_fbm,16537,native,hospital_los_days,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,gem_fbm,16537,native,female,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,gem_fbm,16537,native,icu_admission,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,gem_fbm,16537,native,hospital_mortality,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,gem_fbm,16537,native,icu_mortality,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,gem_fbm,16537,native,readmission_30d,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,phecode,16509,native,age,0.003313604667127379,0.0038372980661984277,-0.004207499542621539,0.010834708876876296,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,phecode,16509,native,diagnosis_count,0.0021393261306563716,0.0023899650929204426,-0.002545005451467696,0.006823657712780439,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,phecode,16509,native,charlson_quan,-0.00016119595442543044,0.0005585757084861975,-0.0012560043430583775,0.0009336124342075166,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,phecode,16509,native,hospital_los_days,0.004590093604955214,0.001959485893651822,0.0007495012533976428,0.008430685956512786,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,phecode,16509,native,female,-0.00013793301344755537,0.000161819496038766,-0.00045509922568353673,0.00017923319878842598,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,phecode,16509,native,icu_admission,0.00030363430835533833,0.00016019477730165173,-1.0347455155899042e-05,0.0006176160718665757,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,phecode,16509,native,hospital_mortality,9.778053997883118e-05,6.230320036549903e-05,-2.4333732737546906e-05,0.00021989481269520927,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,phecode,16509,native,icu_mortality,2.702517354721823e-05,0.00011434970312186984,-0.00019710024457164665,0.0002511505916660831,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,phecode,16509,native,readmission_30d,-0.00030334437597895336,0.00017733184395137282,-0.0006509147901236441,4.4226038165737355e-05,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,ccsr,16537,native,age,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,ccsr,16537,native,diagnosis_count,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,ccsr,16537,native,charlson_quan,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,ccsr,16537,native,hospital_los_days,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,ccsr,16537,native,female,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,ccsr,16537,native,icu_admission,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,ccsr,16537,native,hospital_mortality,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,ccsr,16537,native,icu_mortality,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ami,Acute myocardial infarction,ccsr,16537,native,readmission_30d,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,gem_forward,82860,native,age,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,gem_forward,82860,native,diagnosis_count,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,gem_forward,82860,native,charlson_quan,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,gem_forward,82860,native,hospital_los_days,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,gem_forward,82860,native,female,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,gem_forward,82860,native,icu_admission,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,gem_forward,82860,native,hospital_mortality,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,gem_forward,82860,native,icu_mortality,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,gem_forward,82860,native,readmission_30d,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,gem_fbm,82860,native,age,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,gem_fbm,82860,native,diagnosis_count,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,gem_fbm,82860,native,charlson_quan,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,gem_fbm,82860,native,hospital_los_days,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,gem_fbm,82860,native,female,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,gem_fbm,82860,native,icu_admission,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,gem_fbm,82860,native,hospital_mortality,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,gem_fbm,82860,native,icu_mortality,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,gem_fbm,82860,native,readmission_30d,0.0,0.0,0.0,0.0,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,phecode,83436,native,age,-0.0485511318556604,0.00474159106836089,-0.057844650349647746,-0.039257613361673056,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,phecode,83436,native,diagnosis_count,0.00552246612622298,0.0026238683263304276,0.00037968420661534195,0.01066524804583062,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,phecode,83436,native,charlson_quan,-0.004480136084219488,0.0006413953335296825,-0.005737270937937666,-0.0032230012305013104,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,phecode,83436,native,hospital_los_days,0.01829947800128906,0.0038240531559319713,0.010804333815662396,0.025794622186915722,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,phecode,83436,native,female,0.00047995785918758527,0.00014555202683857614,0.00019467588658397605,0.0007652398317911945,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,phecode,83436,native,icu_admission,0.00018374639779059065,0.0001243076251007325,-5.989654740684504e-05,0.00042738934298802635,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,phecode,83436,native,hospital_mortality,0.00017899916889647927,7.194296887887303e-05,3.7990949893888136e-05,0.00032000738789907037,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,phecode,83436,native,icu_mortality,0.0004058833770568121,0.0002479931291761052,-8.018315612835412e-05,0.0008919499102419783,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,phecode,83436,native,readmission_30d,0.00010655690390920514,0.0001295724355101024,-0.00014740506969059555,0.00036051887750900583,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,ccsr,83442,native,age,-0.049827710545244486,0.004802437006145036,-0.05924048707728875,-0.04041493401320022,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,ccsr,83442,native,diagnosis_count,0.005131924335618265,0.002632443660218885,-2.766523841074911e-05,0.01029151390964728,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,ccsr,83442,native,charlson_quan,-0.004535342105060902,0.0006428246804929758,-0.005795278478827135,-0.0032754057312946692,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,ccsr,83442,native,hospital_los_days,0.018428611515567184,0.0038437510090373597,0.010894859537853959,0.02596236349328041,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,ccsr,83442,native,female,0.0005103893400630333,0.00014648986756343973,0.00022326919963869138,0.0007975094804873752,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,ccsr,83442,native,icu_admission,0.0001680450256948962,0.00012447210027867348,-7.592029085130381e-05,0.00041201034224109623,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,ccsr,83442,native,hospital_mortality,0.00017610692427531133,7.195070174529336e-05,3.508354885453635e-05,0.0003171302996960863,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,ccsr,83442,native,icu_mortality,0.0004058833770568121,0.0002479931291761052,-8.018315612835412e-05,0.0008919499102419783,overlap-aware influence-function normal CI
+ckd,Chronic kidney disease,ccsr,83442,native,readmission_30d,8.726663944502722e-05,0.00012981119841236878,-0.00016716330944321558,0.00034169658833327,overlap-aware influence-function normal CI
+hf,Heart failure,gem_forward,80762,native,age,0.0007159673178591675,0.00037569305418373646,-2.039106834095597e-05,0.0014523257040592909,overlap-aware influence-function normal CI
+hf,Heart failure,gem_forward,80762,native,diagnosis_count,0.00021099210804109703,0.0002481360363878863,-0.0002753545232791601,0.0006973387393613541,overlap-aware influence-function normal CI
+hf,Heart failure,gem_forward,80762,native,charlson_quan,2.211439321886388e-05,2.9164938557871098e-05,-3.504888635456347e-05,7.927767279229123e-05,overlap-aware influence-function normal CI
+hf,Heart failure,gem_forward,80762,native,hospital_los_days,0.00012150957105205862,0.0001523042238802274,-0.00017700670775318706,0.0004200258498573043,overlap-aware influence-function normal CI
+hf,Heart failure,gem_forward,80762,native,female,2.6285086150545922e-05,1.3142517458785235e-05,5.25751931326861e-07,5.204442036976498e-05,overlap-aware influence-function normal CI
+hf,Heart failure,gem_forward,80762,native,icu_admission,1.0866922735053297e-05,1.3521942835196594e-05,-1.5636085221932027e-05,3.736993069203862e-05,overlap-aware influence-function normal CI
+hf,Heart failure,gem_forward,80762,native,hospital_mortality,9.915400040569344e-06,1.1813798658193557e-05,-1.3239645329490027e-05,3.3070445410628716e-05,overlap-aware influence-function normal CI
+hf,Heart failure,gem_forward,80762,native,icu_mortality,3.3825301606019154e-05,3.931472411781956e-05,-4.323155766490719e-05,0.0001108821608769455,overlap-aware influence-function normal CI
+hf,Heart failure,gem_forward,80762,native,readmission_30d,1.641532440677107e-05,1.424883686031222e-05,-1.151239583944088e-05,4.434304465298302e-05,overlap-aware influence-function normal CI
+hf,Heart failure,gem_fbm,80762,native,age,0.0007159673178591675,0.00037569305418373646,-2.039106834095597e-05,0.0014523257040592909,overlap-aware influence-function normal CI
+hf,Heart failure,gem_fbm,80762,native,diagnosis_count,0.00021099210804109703,0.0002481360363878863,-0.0002753545232791601,0.0006973387393613541,overlap-aware influence-function normal CI
+hf,Heart failure,gem_fbm,80762,native,charlson_quan,2.211439321886388e-05,2.9164938557871098e-05,-3.504888635456347e-05,7.927767279229123e-05,overlap-aware influence-function normal CI
+hf,Heart failure,gem_fbm,80762,native,hospital_los_days,0.00012150957105205862,0.0001523042238802274,-0.00017700670775318706,0.0004200258498573043,overlap-aware influence-function normal CI
+hf,Heart failure,gem_fbm,80762,native,female,2.6285086150545922e-05,1.3142517458785235e-05,5.25751931326861e-07,5.204442036976498e-05,overlap-aware influence-function normal CI
+hf,Heart failure,gem_fbm,80762,native,icu_admission,1.0866922735053297e-05,1.3521942835196594e-05,-1.5636085221932027e-05,3.736993069203862e-05,overlap-aware influence-function normal CI
+hf,Heart failure,gem_fbm,80762,native,hospital_mortality,9.915400040569344e-06,1.1813798658193557e-05,-1.3239645329490027e-05,3.3070445410628716e-05,overlap-aware influence-function normal CI
+hf,Heart failure,gem_fbm,80762,native,icu_mortality,3.3825301606019154e-05,3.931472411781956e-05,-4.323155766490719e-05,0.0001108821608769455,overlap-aware influence-function normal CI
+hf,Heart failure,gem_fbm,80762,native,readmission_30d,1.641532440677107e-05,1.424883686031222e-05,-1.151239583944088e-05,4.434304465298302e-05,overlap-aware influence-function normal CI
+hf,Heart failure,phecode,80933,native,age,0.0004510418860235177,0.0024416282867310247,-0.004334549555969291,0.005236633328016326,overlap-aware influence-function normal CI
+hf,Heart failure,phecode,80933,native,diagnosis_count,-0.00507819643969043,0.0011398128047093213,-0.0073122295369207,-0.0028441633424601603,overlap-aware influence-function normal CI
+hf,Heart failure,phecode,80933,native,charlson_quan,-0.0009589708172277334,0.00028115284219624277,-0.0015100303879323693,-0.00040791124652309757,overlap-aware influence-function normal CI
+hf,Heart failure,phecode,80933,native,hospital_los_days,0.0012672067888832572,0.0011418641684967565,-0.0009708469813703856,0.0035052605591369,overlap-aware influence-function normal CI
+hf,Heart failure,phecode,80933,native,female,0.000332053434154711,8.318111072264422e-05,0.00016901845713832833,0.0004950884111710937,overlap-aware influence-function normal CI
+hf,Heart failure,phecode,80933,native,icu_admission,0.00010992432764572735,7.7463762773288e-05,-4.1904647389917117e-05,0.0002617533026813718,overlap-aware influence-function normal CI
+hf,Heart failure,phecode,80933,native,hospital_mortality,5.2938292054618974e-05,4.308103878103693e-05,-3.150054395621341e-05,0.00013737712806545136,overlap-aware influence-function normal CI
+hf,Heart failure,phecode,80933,native,icu_mortality,1.0120634073074175e-05,0.00010935073499795063,-0.00020420680652290905,0.0002244480746690574,overlap-aware influence-function normal CI
+hf,Heart failure,phecode,80933,native,readmission_30d,0.00010434031185577175,7.60919873528431e-05,-4.479998335580072e-05,0.00025348060706734425,overlap-aware influence-function normal CI
+hf,Heart failure,ccsr,80965,native,age,-0.003963591759898577,0.0028163884877565417,-0.009483713195901399,0.0015565296761042447,overlap-aware influence-function normal CI
+hf,Heart failure,ccsr,80965,native,diagnosis_count,-0.00589974081907485,0.0012272251888238975,-0.008305102189169689,-0.0034943794489800113,overlap-aware influence-function normal CI
+hf,Heart failure,ccsr,80965,native,charlson_quan,-0.002054274861355676,0.0003555811680857806,-0.002751213950803806,-0.001357335771907546,overlap-aware influence-function normal CI
+hf,Heart failure,ccsr,80965,native,hospital_los_days,0.00016482489844715786,0.0012204475299756388,-0.002227252260305094,0.00255690205719941,overlap-aware influence-function normal CI
+hf,Heart failure,ccsr,80965,native,female,0.00025760229244692345,8.988505777617903e-05,8.142757920561255e-05,0.0004337770056882344,overlap-aware influence-function normal CI
+hf,Heart failure,ccsr,80965,native,icu_admission,0.00017189626283919957,8.556773220419279e-05,4.183507718981709e-06,0.0003396090179594174,overlap-aware influence-function normal CI
+hf,Heart failure,ccsr,80965,native,hospital_mortality,3.3233558889275705e-05,4.321724983955234e-05,-5.1472250796246886e-05,0.0001179393685747983,overlap-aware influence-function normal CI
+hf,Heart failure,ccsr,80965,native,icu_mortality,-6.177355886674563e-05,0.00011103087690233557,-0.00027939407759532337,0.0001558469598618321,overlap-aware influence-function normal CI
+hf,Heart failure,ccsr,80965,native,readmission_30d,4.064709238721376e-05,7.984953046242414e-05,-0.00011585798731913755,0.00019715217209356506,overlap-aware influence-function normal CI
